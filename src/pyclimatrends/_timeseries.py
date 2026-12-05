@@ -2,22 +2,28 @@
 from __future__ import annotations
 
 import datetime as _dt
-import json
 import sys
-import urllib.parse
-import urllib.request
 import warnings
 
 import numpy as np
 import pandas as pd
 
-__all__ = ["get_timeseries", "ClimaArray", "coerce2date"]
+__all__ = ["get_timeseries", "ClimaArray", "coerce2date", "from_environment_data"]
+
+ENVIRONMENT_DATA = "https://github.com/AgrDataSci/environment-data"
 
 _EPOCH = np.datetime64("1970-01-01", "D")
 
 
 def _message(text):
     print(text, file=sys.stderr)
+
+
+def _no_coordinates():
+    raise TypeError(
+        "pyclimatrends does not fetch data for coordinates, unlike the R package with "
+        "nasapower. Get daily data for the points with the environment layer of maniva "
+        f"({ENVIRONMENT_DATA}), then pass them through from_environment_data().")
 
 
 def coerce2date(x):
@@ -101,14 +107,8 @@ def _is_date_label(v):
 
 
 def classify(object):
-    """Which R method applies: default, matrix, array, sf or lonlat."""
-    try:
-        import geopandas as gpd  # noqa
-
-        if isinstance(object, gpd.GeoDataFrame):
-            return "sf"
-    except ImportError:
-        pass
+    """Which R method applies: default, matrix, array or lonlat (coordinates,
+    which pyclimatrends does not fetch)."""
     if isinstance(object, ClimaArray):
         return "array"
     if isinstance(object, (tuple, list)) and len(object) == 2 and all(
@@ -136,19 +136,59 @@ def as_clima_array(object, dates=None):
     return ClimaArray(object, dates)
 
 
-def lonlat_from_sf(object):
-    """Coordinates of points, or of polygon centroids, as a lon/lat frame."""
-    geom = object.geometry
-    types = set(geom.geom_type)
-    if types <= {"Point"}:
-        xy = np.column_stack([geom.x, geom.y])
-    elif types <= {"Polygon", "MultiPolygon"}:
-        c = geom.centroid
-        xy = np.column_stack([c.x, c.y])
-    else:
-        raise ValueError("The sf geometry type is not supported. Please provide a sf object of "
-                         "geometry type 'POINT' or 'POLYGON'\n")
-    return pd.DataFrame(xy, columns=["lon", "lat"], index=np.arange(1, len(xy) + 1))
+def from_environment_data(data, id="id", date="date", value=None):
+    """Turn the long output of maniva's environment-data into the input of
+    the index functions.
+
+    environment-data (https://github.com/AgrDataSci/environment-data)
+    returns one row per point and day. Rainfall from CHIRPS
+    (``precip_mm``) or any single variable becomes a data frame of points
+    by days with dates as column names, the matrix input of ``rainfall``.
+    Temperature from CHIRTS-ERA5 (``tmax_c`` and ``tmin_c``) becomes a
+    :class:`ClimaArray`, the array input of ``temperature``, ``GDD``,
+    ``ETo``, ``crop_sensitive`` and ``late_frost``.
+
+    Parameters
+    ----------
+    data : DataFrame or path to a parquet or CSV file
+    id, date : str
+        Columns of the point and the day.
+    value : str or (str, str), optional
+        Column of the values, or the columns of maximum and minimum
+        temperature. By default ``("tmax_c", "tmin_c")`` when present, then
+        ``"precip_mm"``.
+
+    Returns
+    -------
+    DataFrame or ClimaArray, with points in the order of first appearance
+    and every day from the first to the last date (missing days are NaN).
+    """
+    if isinstance(data, (str, bytes)) or hasattr(data, "__fspath__"):
+        path = str(data)
+        data = pd.read_parquet(path) if path.endswith(".parquet") else pd.read_csv(path)
+    if value is None:
+        if {"tmax_c", "tmin_c"} <= set(data.columns):
+            value = ("tmax_c", "tmin_c")
+        elif "precip_mm" in data.columns:
+            value = "precip_mm"
+        else:
+            raise ValueError("give `value`, the column (or tmax and tmin columns) to use")
+    ids = list(pd.unique(data[id]))
+    d = pd.to_datetime(data[date]).dt.normalize()
+    days = pd.date_range(d.min(), d.max(), freq="D")
+    cols = [str(x.date()) for x in days]
+
+    def wide(col):
+        w = (data.assign(**{date: d}).pivot_table(index=id, columns=date, values=col,
+                                                   aggfunc="first", dropna=False)
+             .reindex(index=ids, columns=days))
+        w.columns = cols
+        return w
+
+    if isinstance(value, str):
+        return wide(value)
+    tmax, tmin = wide(value[0]), wide(value[1])
+    return ClimaArray(np.stack([tmax.to_numpy(float), tmin.to_numpy(float)], axis=2), cols, ids)
 
 
 def st_span(day_one, span=None, last_day=None, days_before=0):
@@ -211,35 +251,28 @@ def _matrix_timeseries(values, dates, day_one, span=None, last_day=None, days_be
     return st_ts(values, dates, sts["begin"], sts["span"])
 
 
-def get_timeseries(object, day_one, span=None, last_day=None, as_matrix=False,
-                   data_from="nasapower", pars=None, days_before=0, dates=None, **kwargs):
+def get_timeseries(object, day_one, span=None, last_day=None, days_before=0, dates=None):
     """Time series of each point from a start date (``get_timeseries`` in R).
 
     Parameters
     ----------
-    object : DataFrame, ClimaArray, array or GeoDataFrame
-        A matrix of values (points x days, with dates as column names), an
-        array of maximum and minimum temperature (:class:`ClimaArray`), or
-        coordinates (lon, lat) to fetch data from NASA POWER.
+    object : DataFrame or ClimaArray
+        A matrix of values (points x days, with dates as column names) or an
+        array of maximum and minimum temperature (:class:`ClimaArray`). See
+        :func:`from_environment_data`. Coordinates are not fetched.
     day_one : date or list of dates
         First day of each time series.
     span : int or list of int, optional
         Length of each time series, in days.
     last_day : date, optional
         Last day of the time series, instead of ``span``.
-    as_matrix : bool
-        For data from NASA POWER, return the wide matrices.
-    pars : list of str
-        NASA POWER parameters, such as ``"PRECTOTCORR"``, ``"T2M_MAX"`` and
-        ``"T2M_MIN"``.
     days_before : int
         Days to include before ``day_one``.
 
     Returns
     -------
     A list of data frames with columns id, date and value: one for a
-    matrix, two (maximum then minimum temperature) for an array, and one
-    per parameter, named, for NASA POWER.
+    matrix, two (maximum then minimum temperature) for an array.
     """
     kind = classify(object)
     if kind == "matrix":
@@ -249,68 +282,6 @@ def get_timeseries(object, day_one, span=None, last_day=None, as_matrix=False,
         ca = as_clima_array(object, dates)
         return [_matrix_timeseries(ca.values[:, :, k], ca.dates, day_one, span, last_day,
                                    days_before) for k in (0, 1)]
-    if kind == "sf":
-        lonlat = lonlat_from_sf(object)
-    elif kind == "lonlat":
-        lonlat = pd.DataFrame(np.asarray(object, dtype=float))
-    else:
-        raise TypeError("object must be a matrix, an array, coordinates or an sf object")
-    sts = st_span(day_one, span, last_day, days_before)
-    if data_from != "nasapower":
-        raise ValueError("only data.from = 'nasapower' is available")
-    data = nasapower(sts["dates"], lonlat, pars, **kwargs)
-    if as_matrix:
-        return data
-    return {p: st_ts(m.to_numpy(float), list(m.columns), sts["begin"], sts["span"])
-            for p, m in data.items()}
-
-
-# ---------------------------------------------------------------------------
-# NASA POWER
-# ---------------------------------------------------------------------------
-POWER_URL = "https://power.larc.nasa.gov/api/temporal/daily/point"
-
-
-def _power_point(lon, lat, par, start, end, community="ag"):
-    query = urllib.parse.urlencode({
-        "parameters": par, "community": community.upper(), "longitude": f"{lon:.4f}",
-        "latitude": f"{lat:.4f}", "start": start.replace("-", ""), "end": end.replace("-", ""),
-        "format": "JSON"})
-    with urllib.request.urlopen(f"{POWER_URL}?{query}", timeout=120) as r:
-        js = json.load(r)
-    values = js["properties"]["parameter"][par]
-    return {f"{k[:4]}-{k[4:6]}-{k[6:]}": (np.nan if v is None or v <= -999 else float(v))
-            for k, v in values.items()}
-
-
-def nasapower(dates, lonlat, pars, community="ag", temporal_average="daily"):
-    """Daily data from NASA POWER for each point (``.nasapower``).
-
-    Each point takes the value of the NASA POWER grid cell it falls in,
-    which is the nearest cell, as in the R package. Missing values (-999)
-    become NaN.
-
-    Returns a dict, one wide data frame (points x days) per parameter.
-    """
-    _message("Getting climate data from NASA POWER \n")
-    if not pars:
-        raise ValueError("argument 'pars' is required to fetch data from NASA POWER")
-    if temporal_average != "daily":
-        raise ValueError("only daily data are available")
-    if isinstance(pars, str):
-        pars = [pars]
-    d = coerce2date(dates)
-    alldays = [str(x) for x in np.arange(d[0], d[1] + 1)]
-    lonlat = np.asarray(lonlat, dtype=float)
-    out = {}
-    for p in pars:
-        m = np.full((len(lonlat), len(alldays)), np.nan)
-        cache = {}
-        for i, (lon, lat) in enumerate(lonlat):
-            key = (round(lon, 4), round(lat, 4))
-            if key not in cache:
-                cache[key] = _power_point(lon, lat, p, alldays[0], alldays[-1], community)
-            vals = cache[key]
-            m[i] = [vals.get(day, np.nan) for day in alldays]
-        out[p] = pd.DataFrame(m, columns=alldays, index=np.arange(1, len(lonlat) + 1))
-    return out
+    if kind == "lonlat":
+        _no_coordinates()
+    raise TypeError("object must be a matrix or an array")

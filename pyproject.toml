@@ -14,12 +14,13 @@ dependencies = ["numpy>=1.22", "pandas>=1.4"]
 keywords = ["climate", "agroclimatology", "growing degree-days", "evapotranspiration", "tricot", "maniva"]
 
 [project.optional-dependencies]
-sf = ["geopandas>=0.12"]
+parquet = ["pyarrow>=10"]
 test = ["pytest"]
 
 [project.urls]
 Homepage = "https://github.com/AgrDataSci/pyclimatrends"
 "R package" = "https://github.com/AgrDataSci/climatrends"
+"Environment data" = "https://github.com/AgrDataSci/environment-data"
 
 [tool.setuptools.packages.find]
 where = ["src"]
@@ -29,4 +30,3 @@ pyclimatrends = ["data/*"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
-markers = ["online: needs internet access to NASA POWER"]

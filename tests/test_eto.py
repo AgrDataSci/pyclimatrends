@@ -4,7 +4,7 @@ import pandas as pd
 import pytest
 
 from pyclimatrends import ETo
-from conftest import needs_power, same
+from conftest import same
 
 E = [4.752, 4.898, 4.66, 3.948, 4.536, 4.231, 4.535, 4.39, 4.412, 4.124]
 
@@ -15,16 +15,17 @@ def test_give_correct_values(temp, d, ref):
     same(ev, ref["eto_test"])
 
 
-@needs_power
-def test_nasapower_with_default_method():
-    ll = pd.DataFrame({"lon": [-84.1, -83.6, -83.9], "lat": [9.9, 10.2, 10.0]})
-    r = ETo(ll, day_one="2013-10-28", last_day="2013-11-17")
-    assert len(r) == 3 and (r["ETo"] > 0).all()
+def test_coordinates_point_to_environment_data():
+    # R fetches NASA POWER here; pyclimatrends takes data from maniva's
+    # environment-data instead
+    ll = pd.DataFrame({"lon": [-84.1, -83.6], "lat": [9.9, 10.2]})
+    with pytest.raises(TypeError, match="environment-data"):
+        ETo(ll, day_one="2013-10-28", last_day="2013-11-17")
 
 
 def test_error_more_than_2_columns(d):
     xy = pd.DataFrame(np.ones((10, 4)))
-    with pytest.raises(ValueError):
+    with pytest.raises(TypeError):
         ETo(xy, day_one=d, span=10, lat=[0] * 10)
 
 

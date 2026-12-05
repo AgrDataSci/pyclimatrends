@@ -25,7 +25,7 @@ pyclimatrends is part of the analysis layer of [maniva](https://github.com/AgrDa
 pip install git+https://github.com/AgrDataSci/pyclimatrends
 ```
 
-It needs numpy and pandas. geopandas is optional, for points given as an `sf`-like GeoDataFrame.
+It needs numpy and pandas, and pyarrow to read parquet files (`pyclimatrends[parquet]`).
 
 ## Use
 
@@ -39,31 +39,37 @@ temperature(i["tmax"], i["tmin"], dates=i["dates"], timeseries=True, intervals=3
 GDD(i["tmax"], i["tmin"], tbase=2, equation="b")
 ```
 
-A data frame of `lon` and `lat` fetches daily data from NASA POWER, as R does through the nasapower package.
+## Climate data for points
 
-```python
-import pandas as pd
-from pyclimatrends import rainfall
+pyclimatrends does not download data. Daily rainfall and temperature for farms and trial sites come from [environment-data](https://github.com/AgrDataSci/environment-data), the environment layer of maniva, with CHIRPS, CHIRTS-ERA5 and AgERA5. `from_environment_data()` reads its output into the inputs of the index functions.
 
-lonlat = pd.DataFrame({"lon": [-73.3, -74.5], "lat": [-6.1, -6.2]})
-rainfall(lonlat, day_one="2018-11-01", last_day="2018-12-31")
+```sh
+uv run environment-data/skills/chirps-rainfall/scripts/fetch.py points.csv rain.parquet \
+    --date-col planting_date --days 45
+```
+
+```py
+from pyclimatrends import from_environment_data, rainfall
+
+rain = from_environment_data("rain.parquet")
+rainfall(rain, day_one=planting_dates, span=45)
 ```
 
 The vignette in [docs/overview.md](docs/overview.md) runs every example of the R Overview vignette and shows how to build climate covariates for each plot of a tricot trial. [docs/r-to-python.md](docs/r-to-python.md) lists each R function with its Python counterpart.
 
 ## What is ported
 
-All nine exported functions of climatrends: `temperature`, `rainfall`, `GDD`, `ETo`, `crop_sensitive`, `late_frost`, `get_timeseries`, `cumrain` and `cumdrought`, with the example data `innlandet`, `temp_dat`, `rain_dat`, `lonlatsf` and `commonbean`.
+All nine exported functions of climatrends, `temperature`, `rainfall`, `GDD`, `ETo`, `crop_sensitive`, `late_frost`, `get_timeseries`, `cumrain` and `cumdrought`, with the example data `innlandet`, `temp_dat`, `rain_dat`, `lonlatsf` and `commonbean`. `from_environment_data()` is new, to read the output of environment-data.
 
 ## How it differs from R
 
 - Points by days by two layers, an array in R, are a `ClimaArray` in Python.
-- NASA POWER is read through its public API, with no extra package. R uses nasapower.
-- Results are pandas data frames. With a GeoDataFrame and `as_sf=True` the indices join its columns, as `as.sf` does in R.
+- Coordinates are not fetched. In R a data frame of `lon` and `lat`, or an `sf` object, fetches NASA POWER through nasapower. Here data come from environment-data, so `pars`, `as.sf` and `data.from` are dropped, and a data frame of coordinates raises an error that points to it.
+- Results are pandas data frames.
 
 ## Validation
 
-`tests/` runs the examples of the help pages, the Overview vignette and the tests of the R package against values from R (`tests/fixtures/make_fixtures.R`). Tests that call NASA POWER skip when it is out of reach.
+`tests/` runs the examples of the help pages, the Overview vignette and the tests of the R package against values from R (`tests/fixtures/make_fixtures.R`). The R tests that call NASA POWER check instead that coordinates point to environment-data, and `tests/test_environment_data.py` checks that its output gives the same indices as the R example data.
 
 ```bash
 pip install -e ".[test]"

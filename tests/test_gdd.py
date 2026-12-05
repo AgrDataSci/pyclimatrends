@@ -4,7 +4,7 @@ import pandas as pd
 import pytest
 
 from pyclimatrends import GDD, get_timeseries
-from conftest import needs_power, same
+from conftest import same
 
 
 def test_right_values_array_method(temp, d, ref):
@@ -20,19 +20,13 @@ def test_return_gdd(temp, d, ref):
          ref["gdd_daily_test"])
 
 
-@needs_power
-def test_nasapower_works():
-    xy = pd.DataFrame({"lon": [-84.1, -83.6, 36.8], "lat": [9.9, 10.2, -1.3]})
-    dg = GDD(xy, day_one="2013-10-28", last_day="2013-11-27", degree_days=30, tbase=5,
-             return_as="ndays")
-    ts = get_timeseries(xy, day_one="2013-10-28", last_day="2013-11-27",
-                        pars=["T2M_MAX", "T2M_MIN"])
-    expected = []
-    for i in (1, 2, 3):
-        tmax = ts["T2M_MAX"].query("id == @i")["value"]
-        tmin = ts["T2M_MIN"].query("id == @i")["value"]
-        expected.append(GDD(tmax, tmin, tbase=5, degree_days=30, return_as="ndays")["gdd"][0])
-    assert list(dg["gdd"]) == expected
+def test_coordinates_point_to_environment_data():
+    # R fetches NASA POWER here; pyclimatrends takes data from maniva's
+    # environment-data instead
+    ll = pd.DataFrame({"lon": [-84.1, -83.6], "lat": [9.9, 10.2]})
+    with pytest.raises(TypeError, match="environment-data"):
+        GDD(ll, day_one="2013-10-28", last_day="2013-11-27", degree_days=30, tbase=5,
+            return_as="ndays")
 
 
 def test_missing_degree_days_return_as_ndays(temp, d):

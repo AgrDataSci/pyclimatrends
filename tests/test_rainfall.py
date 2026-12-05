@@ -3,9 +3,9 @@ import numpy as np
 import pandas as pd
 import pytest
 
-from pyclimatrends import get_timeseries, rainfall
+from pyclimatrends import rainfall
 from pyclimatrends.datasets import rain_dat
-from conftest import needs_power, same
+from conftest import same
 
 
 def test_rain_local_ok(rain, ref):
@@ -17,16 +17,12 @@ def test_rain_local_ok(rain, ref):
     assert np.allclose(r["SDII"], sdii)
 
 
-@needs_power
-def test_nasapower_ok():
+def test_coordinates_point_to_environment_data():
+    # R fetches NASA POWER here; pyclimatrends takes data from maniva's
+    # environment-data instead
     ll = pd.DataFrame({"lon": [-84.1, -83.6], "lat": [9.9, 10.2]})
-    r = rainfall(ll, day_one="2013-01-01", last_day="2013-01-10")
-    ts = get_timeseries(ll, day_one="2013-01-01", last_day="2013-01-10",
-                        pars="PRECTOTCORR")["PRECTOTCORR"]
-    expected = pd.concat([rainfall(x["value"].to_numpy()) for _, x in ts.groupby("id")])
-    assert len(r) == len(ll)
-    assert np.allclose(r.to_numpy(float), expected.to_numpy(float))
-    assert (r["Rtotal"] >= 0).all()
+    with pytest.raises(TypeError, match="environment-data"):
+        rainfall(ll, day_one="2013-01-01", last_day="2013-01-10")
 
 
 def test_larger_span():

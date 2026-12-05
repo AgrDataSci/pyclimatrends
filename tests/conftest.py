@@ -3,7 +3,6 @@ package and the reference values computed in R
 (tests/fixtures/make_fixtures.R)."""
 import json
 import pathlib
-import socket
 
 import numpy as np
 import pandas as pd
@@ -50,13 +49,3 @@ def same(py, r, atol=1e-8):
         else:
             assert np.allclose(a.astype(float), b.astype(float), atol=atol, equal_nan=True), c
 
-
-def online():
-    try:
-        socket.create_connection(("power.larc.nasa.gov", 443), timeout=5).close()
-        return True
-    except OSError:
-        return False
-
-
-needs_power = pytest.mark.skipif(not online(), reason="NASA POWER not reachable")

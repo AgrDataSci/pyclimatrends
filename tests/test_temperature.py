@@ -4,7 +4,7 @@ import pandas as pd
 import pytest
 
 from pyclimatrends import temperature
-from conftest import needs_power, same
+from conftest import same
 
 
 def test_local_ok(temp, ref):
@@ -22,9 +22,9 @@ def test_timeseries(temp, ref):
     same(x, ref["temp_local_ts_ok"])
 
 
-@needs_power
-def test_sf_method_works():
-    gpd = pytest.importorskip("geopandas")
-    xy = gpd.GeoDataFrame(geometry=gpd.points_from_xy([-84.1, -83.6], [9.9, 10.2]))
-    r = temperature(xy, day_one="2013-10-28", span=25, pars=["T10M_MAX", "T10M_MIN"])
-    assert len(r) == 2
+def test_coordinates_point_to_environment_data():
+    # R fetches NASA POWER here; pyclimatrends takes data from maniva's
+    # environment-data instead
+    ll = pd.DataFrame({"lon": [-84.1, -83.6], "lat": [9.9, 10.2]})
+    with pytest.raises(TypeError, match="environment-data"):
+        temperature(ll, day_one="2013-10-28", span=25)

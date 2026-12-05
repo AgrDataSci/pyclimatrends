@@ -9,9 +9,10 @@ name:
   names (the matrix method, rainfall only),
 * an array of maximum and minimum temperature, a :class:`ClimaArray` (the
   array method),
-* coordinates, a data frame with two columns (lon, lat), or a geopandas
-  GeoDataFrame (the data.frame and sf methods), which fetch the data from
-  NASA POWER.
+* coordinates are not fetched. Get daily data for points with the
+  environment layer of maniva (https://github.com/AgrDataSci/environment-data)
+  and turn its output into a matrix or a ClimaArray with
+  :func:`from_environment_data`.
 """
 from __future__ import annotations
 
@@ -23,7 +24,7 @@ import numpy as np
 import pandas as pd
 
 from ._timeseries import (ClimaArray, as_clima_array, classify, coerce2date, get_timeseries,
-                          lonlat_from_sf, _message)
+                          _message, _no_coordinates)
 
 __all__ = ["rainfall", "temperature", "GDD", "ETo", "crop_sensitive", "late_frost",
            "cumrain", "cumdrought"]
@@ -190,7 +191,7 @@ def _series_frame(object, dates):
 
 
 def rainfall(object, day_one=None, span=None, last_day=None, timeseries=False,
-             intervals=None, dates=None, pars=None, as_sf=True, days_before=None, **kwargs):
+             intervals=None, dates=None, days_before=None):
     """Precipitation indices (``rainfall`` in R).
 
     Returns MLDS (longest dry spell, days with rain < 1 mm), MLWS (longest
@@ -201,8 +202,8 @@ def rainfall(object, day_one=None, span=None, last_day=None, timeseries=False,
 
     Parameters
     ----------
-    object : vector, DataFrame of rain with dates as columns, coordinates or
-        GeoDataFrame
+    object : vector, or DataFrame of rain with points as rows and dates as
+        columns (see :func:`from_environment_data`)
     day_one, span, last_day :
         First day and length of the period (not for vectors).
     timeseries : bool
@@ -210,10 +211,6 @@ def rainfall(object, day_one=None, span=None, last_day=None, timeseries=False,
     intervals : int
     dates : list, optional
         Dates of the values of a vector, used with ``timeseries``.
-    pars : str, optional
-        NASA POWER parameter. ``"PRECTOTCORR"`` by default.
-    as_sf : bool
-        For a GeoDataFrame, add the indices to it.
     """
     kind = classify(object)
     if kind == "default":
@@ -228,21 +225,7 @@ def rainfall(object, day_one=None, span=None, last_day=None, timeseries=False,
         rain = get_timeseries(object, day_one, span=span, last_day=last_day,
                               days_before=days_before)[0]
         return _rainfall_indices(rain, timeseries, intervals)
-    if kind == "lonlat" and np.asarray(object).shape[1] != 2:
-        raise ValueError("Subscript out of bounds. In rainfall.data.frame(), only lonlat should "
-                         "be provided. \n")
-    pars = "PRECTOTCORR" if pars is None else pars
-    rain = list(get_timeseries(object, day_one, span=span, last_day=last_day, pars=[pars],
-                               **kwargs).values())[0]
-    ind = _rainfall_indices(rain, timeseries, intervals)
-    if kind == "sf":
-        if as_sf and not timeseries:
-            return pd.concat([object.reset_index(drop=True), ind.reset_index(drop=True)], axis=1)
-        if not as_sf and timeseries:
-            xy = lonlat_from_sf(object)
-            xy["id"] = np.arange(1, len(xy) + 1)
-            return xy.merge(ind, on="id", how="right")
-    return ind
+    _no_coordinates()
 
 
 # temperature ----------------------------------------------------------------
@@ -307,8 +290,8 @@ def _temp_frame(object, tmin, dates=None):
                          "date": pd.to_datetime(d)})
 
 
-def _temp_series(object, day_one, span, last_day, pars, dates=None, to_end=False, **kwargs):
-    """Long frame with id, date, tmax and tmin for array, lonlat and sf input.
+def _temp_series(object, day_one, span, last_day, dates=None, to_end=False, days_before=None):
+    """Long frame with id, date, tmax and tmin for array input.
 
     With ``to_end`` an array without span or last day runs to its last day,
     as the array methods of GDD, ETo and late_frost do in R.
@@ -321,21 +304,17 @@ def _temp_series(object, day_one, span, last_day, pars, dates=None, to_end=False
             do = ca.dates.index(str(d1.max()))
             span = len(ca.dates) - do
         ts = get_timeseries(ca, day_one, span=span, last_day=last_day,
-                            days_before=kwargs.get("days_before"))
+                            days_before=days_before)
         t1, t2 = ts
     else:
-        if kind == "lonlat" and np.asarray(object).shape[1] != 2:
-            raise ValueError("Subscript out of bounds. Only lonlat should be provided. \n")
-        pars = ["T2M_MAX", "T2M_MIN"] if pars is None else list(pars)
-        ts = get_timeseries(object, day_one, span=span, last_day=last_day, pars=pars, **kwargs)
-        t1, t2 = ts[pars[0]], ts[pars[1]]
+        _no_coordinates()
     out = t1.rename(columns={"value": "tmax"})
     out["tmin"] = t2["value"].to_numpy()
     return out
 
 
 def temperature(object, tmin=None, day_one=None, span=None, last_day=None, timeseries=False,
-                intervals=None, dates=None, pars=None, as_sf=True, **kwargs):
+                intervals=None, dates=None, days_before=None):
     """Temperature indices (``temperature`` in R).
 
     Returns maxDT and minDT (highest and lowest day temperature), maxNT and
@@ -347,8 +326,8 @@ def temperature(object, tmin=None, day_one=None, span=None, last_day=None, times
 
     Parameters
     ----------
-    object : vector of maximum temperature, ClimaArray, coordinates or
-        GeoDataFrame
+    object : vector of maximum temperature, or ClimaArray (see
+        :func:`from_environment_data`)
     tmin : vector of minimum temperature, for the default method
     """
     kind = classify(object)
@@ -360,16 +339,8 @@ def temperature(object, tmin=None, day_one=None, span=None, last_day=None, times
             _message("Intervals set with no visible dates, returning NAs\n")
             ind["date"] = pd.NaT
         return ind
-    temp = _temp_series(object, day_one, span, last_day, pars, dates=dates, **kwargs)
-    ind = _temperature_indices(temp, timeseries, intervals)
-    if kind == "sf":
-        if as_sf and not timeseries:
-            return pd.concat([object.reset_index(drop=True), ind.reset_index(drop=True)], axis=1)
-        if not as_sf and timeseries:
-            xy = lonlat_from_sf(object)
-            xy["id"] = np.arange(1, len(xy) + 1)
-            return xy.merge(ind, on="id", how="right")
-    return ind
+    temp = _temp_series(object, day_one, span, last_day, dates=dates, days_before=days_before)
+    return _temperature_indices(temp, timeseries, intervals)
 
 
 # growing degree-days ---------------------------------------------------------
@@ -411,14 +382,14 @@ def gdd(tmax, tmin, tbase, tbase_max=45, degree_days=None, equation="default",
 
 
 def GDD(object, tmin=None, day_one=None, tbase=10, span=None, last_day=None,
-        equation="default", return_as="acc", degree_days=None, tbase_max=None, pars=None,
-        dates=None, as_sf=True, **kwargs):
+        equation="default", return_as="acc", degree_days=None, tbase_max=None,
+        dates=None):
     """Growing degree-days (``GDD`` in R).
 
     Parameters
     ----------
-    object : vector of maximum temperature, ClimaArray, coordinates or
-        GeoDataFrame
+    object : vector of maximum temperature, or ClimaArray (see
+        :func:`from_environment_data`)
     tmin : vector of minimum temperature, for the default method
     tbase : float
         Base temperature.
@@ -437,7 +408,7 @@ def GDD(object, tmin=None, day_one=None, tbase=10, span=None, last_day=None,
         return pd.DataFrame({"gdd": np.atleast_1d(res)})
     if return_as == "ndays" and degree_days is None:
         raise ValueError("Please provide a value for the argument 'degree.days' \n")
-    temp = _temp_series(object, day_one, span, last_day, pars, dates=dates, to_end=True, **kwargs)
+    temp = _temp_series(object, day_one, span, last_day, dates=dates, to_end=True)
     frames = []
     for i, x in temp.groupby("id", sort=True):
         g = gdd(x["tmax"], x["tmin"], tbase=tbase, tbase_max=tbase_max, degree_days=degree_days,
@@ -446,10 +417,7 @@ def GDD(object, tmin=None, day_one=None, tbase=10, span=None, last_day=None,
             frames.append(pd.DataFrame({"gdd": [g]}))
         else:
             frames.append(pd.DataFrame({"id": i, "dates": x["date"].to_numpy(), "gdd": g}))
-    out = pd.concat(frames, ignore_index=True)
-    if kind == "sf" and as_sf and return_as == "ndays":
-        return pd.concat([object.reset_index(drop=True), out], axis=1)
-    return out
+    return pd.concat(frames, ignore_index=True)
 
 
 # evapotranspiration -----------------------------------------------------------
@@ -487,7 +455,7 @@ def _eto(temp, Kc=1, p=0.27):
 
 
 def ETo(object, tmin=None, day_one=None, Kc=1, lat=None, month=None, p=None, span=None,
-        last_day=None, pars=None, dates=None, as_sf=True, **kwargs):
+        last_day=None, dates=None):
     """Reference evapotranspiration, Blaney-Criddle method (``ETo`` in R).
 
     ETo = p * (0.46 * Tmean + 8) * Kc, where p is the mean daily percentage
@@ -496,8 +464,8 @@ def ETo(object, tmin=None, day_one=None, Kc=1, lat=None, month=None, p=None, spa
 
     Parameters
     ----------
-    object : vector of maximum temperature, ClimaArray, coordinates or
-        GeoDataFrame
+    object : vector of maximum temperature, or ClimaArray (see
+        :func:`from_environment_data`)
     tmin : vector of minimum temperature, for the default method
     Kc : float
         Crop factor.
@@ -522,22 +490,9 @@ def ETo(object, tmin=None, day_one=None, Kc=1, lat=None, month=None, p=None, spa
             p = _p_daytime(lat, m)
         if p is None:
             p = 0.27
-        temp = _temp_series(object, day_one, span, last_day, pars, dates=dates, to_end=True)
+        temp = _temp_series(object, day_one, span, last_day, dates=dates, to_end=True)
         return _eto(temp, Kc, p)
-    if kind == "sf":
-        lat_ = lonlat_from_sf(object)["lat"].to_numpy()
-    else:
-        arr = np.asarray(object, float)
-        if arr.shape[1] != 2:
-            raise ValueError("Subscript out of bounds. In ETo.default(), only lonlat should be "
-                             "provided. \n")
-        lat_ = arr[:, 1]
-    p = _p_daytime(lat_, m)
-    temp = _temp_series(object, day_one, span, last_day, pars, **kwargs)
-    res = _eto(temp, Kc, p)
-    if kind == "sf" and as_sf:
-        return pd.concat([object.reset_index(drop=True), res], axis=1)
-    return res
+    _no_coordinates()
 
 
 # crop sensitive indices -------------------------------------------------------
@@ -605,7 +560,7 @@ def _crop_sensitive(temp, hts_mean_threshold=None, hts_max_threshold=None, hse_t
 def crop_sensitive(object, tmin=None, day_one=None, span=None, last_day=None,
                    hts_mean_threshold=None, hts_max_threshold=None, hse_threshold=None,
                    cdi_mean_threshold=None, cdi_max_threshold=None, lethal_threshold=None,
-                   pars=None, dates=None, as_sf=True, **kwargs):
+                   dates=None):
     """Crop sensitive temperature indices (``crop_sensitive`` in R).
 
     hts_mean and hts_max are the share of days with mean or maximum
@@ -622,11 +577,8 @@ def crop_sensitive(object, tmin=None, day_one=None, span=None, last_day=None,
         temp = pd.DataFrame({"id": 1, "tmax": np.asarray(object, float),
                              "tmin": np.asarray(tmin, float)})
         return _crop_sensitive(temp, **thr)
-    temp = _temp_series(object, day_one, span, last_day, pars, dates=dates, **kwargs)
-    res = _crop_sensitive(temp, **thr)
-    if kind == "sf" and as_sf:
-        return pd.concat([object.reset_index(drop=True), res.reset_index(drop=True)], axis=1)
-    return res
+    temp = _temp_series(object, day_one, span, last_day, dates=dates)
+    return _crop_sensitive(temp, **thr)
 
 
 # late frost -------------------------------------------------------------------
@@ -656,7 +608,7 @@ def _latefrost(tmax, tmin, dates, tbase, tfrost, equation="b"):
 
 
 def late_frost(object, tmin=None, day_one=None, tbase=4, tfrost=-2, span=None, last_day=None,
-               equation="b", dates=None, pars=None, **kwargs):
+               equation="b", dates=None):
     """Late spring frost events (``late_frost`` in R).
 
     Splits the season into frost events (minimum temperature at or below
@@ -668,8 +620,7 @@ def late_frost(object, tmin=None, day_one=None, tbase=4, tfrost=-2, span=None, l
     if kind == "default":
         d = coerce2date(dates) if dates is not None else np.full(len(object), np.datetime64("NaT"))
         return _latefrost(object, tmin, pd.to_datetime(d), tbase, tfrost, equation)
-    temp = _temp_series(object, day_one, span, last_day, pars, dates=dates, to_end=True,
-                        **kwargs)
+    temp = _temp_series(object, day_one, span, last_day, dates=dates, to_end=True)
     frames = []
     for i, x in temp.groupby("id", sort=True):
         lf = _latefrost(x["tmax"].to_numpy(), x["tmin"].to_numpy(), x["date"].to_numpy(), tbase,

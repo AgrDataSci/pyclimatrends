@@ -19,7 +19,10 @@ agents that cannot run R can compute climate covariates in Python.
 - Tests mirror `tests/testthat` of the R package, one Python file per R
   file. Keep the test names close to the R ones.
 - The code is MIT, as the R package.
-- Tests that call NASA POWER carry the `online` marker and skip offline.
+- pyclimatrends does not fetch data. Daily weather for points comes from
+  environment-data (https://github.com/AgrDataSci/environment-data), the
+  environment layer of maniva, read with `from_environment_data()`. Do not
+  add NASA POWER or other downloads here.
 - Write maniva and tricot in lowercase, always, also at the start of a
   sentence. tricot stands for triadic comparison of technology options.
 - Maps use the Equal Earth projection (EPSG:8857).

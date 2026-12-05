@@ -11,8 +11,22 @@ Every index function takes the same kinds of input as in R.
 - A `ClimaArray` of points by days by two layers (maximum and minimum
   temperature), the Python form of the R array, with `day_one` and `span`
   or `last_day`.
-- A data frame with `lon` and `lat` columns. The data then come from NASA
-  POWER, as in R through the nasapower package.
+
+In R, a data frame of `lon` and `lat` also fetches the data from NASA POWER.
+pyclimatrends does not fetch data. Daily rainfall and temperature for
+points come from [environment-data](https://github.com/AgrDataSci/environment-data),
+the environment layer of maniva, and `from_environment_data()` turns its
+output into the matrix or the `ClimaArray` these functions take.
+
+```sh
+# points.csv has the columns id, lat, lon
+uv run environment-data/skills/chirps-rainfall/scripts/fetch.py points.csv rain.parquet \
+    --start 2018-11-01 --end 2018-12-31
+uv run environment-data/skills/chirts-temperature/scripts/fetch.py points.csv temp.parquet \
+    --start 2018-11-01 --end 2018-12-31
+```
+
+Code blocks marked `py` below read such files, so they need the fetch first.
 
 ## Temperature
 
@@ -48,12 +62,12 @@ gdd
 the number of days to reach a heat sum. The Korean pine needs 105 degree-days
 above 5 °C to start photosynthesis.
 
-```python
-# needs internet
-import pandas as pd
+```py
+from pyclimatrends import from_environment_data
 
-lonlat = pd.DataFrame({"lon": [129.19], "lat": [36.39]})
-GDD(lonlat, day_one="2019-04-01", last_day="2019-10-01", tbase=5,
+# temp.parquet from chirts-temperature for a point at lon 129.19, lat 36.39
+temp = from_environment_data("temp.parquet")
+GDD(temp, day_one="2019-04-01", last_day="2019-10-01", tbase=5,
     degree_days=105, return_as="ndays")
 ```
 
@@ -69,27 +83,39 @@ lf
 
 ## Rainfall
 
-Rainfall indices from NASA POWER for two points in Peru. A matrix of CHIRPS
-rainfall, points by days, works the same way.
+Rainfall indices for ten points from a matrix of CHIRPS rainfall, points by
+days with dates as column names.
 
 ```python
-# needs internet
-lonlat = pd.DataFrame({"lon": [-73.3, -74.5], "lat": [-6.1, -6.2]})
-rain = rainfall(lonlat, day_one="2018-11-01", last_day="2018-12-31")
+from pyclimatrends.datasets import rain_dat
+
+rain = rainfall(rain_dat(), day_one="2013-10-27", span=11)
 rain
+```
+
+The same for two points in Peru, with rainfall from environment-data.
+
+```py
+rain = from_environment_data("rain.parquet")
+rainfall(rain, day_one="2018-11-01", last_day="2018-12-31")
 ```
 
 ## Crop sensitive indices
 
-Heat stress, frost and cold indices for five points in Sinop, Brazil.
+Heat stress, frost and cold indices for each point.
 Thresholds change with the `*_threshold` arguments, such as
 `hts_max_threshold=[35, 38]`.
 
 ```python
-# needs internet
-from pyclimatrends.datasets import lonlatsf
+crop_sensitive(temp_dat(), day_one="2013-10-27", last_day="2013-11-04")
+```
 
-crop_sensitive(lonlatsf(), day_one="2018-12-01", last_day="2019-01-31")
+For the five points of `datasets.lonlatsf()` in Sinop, Brazil, fetch their
+temperature with environment-data and pass it the same way.
+
+```py
+temp = from_environment_data("temp.parquet")
+crop_sensitive(temp, day_one="2018-12-01", last_day="2019-01-31")
 ```
 
 ## Reference evapotranspiration
@@ -126,4 +152,7 @@ covars.head()
 ```
 
 These covariates join the rankings in pygosset and pyPlackettLuce, for a
-Plackett-Luce tree that splits plots by climate.
+Plackett-Luce tree that splits plots by climate. For a new trial, fetch
+each plot's window from its own planting date with environment-data
+(`--date-col planting_date --days 45`) and read it with
+`from_environment_data()`.

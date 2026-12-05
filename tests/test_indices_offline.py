@@ -69,21 +69,6 @@ def test_array_methods_use_the_last_day_when_no_span_is_given():
     assert len(g) == 6
 
 
-def test_sf_points_and_polygons_give_the_right_coordinates():
-    gpd = pytest.importorskip("geopandas")
-    from shapely.geometry import Polygon
-
-    from pyclimatrends._timeseries import lonlat_from_sf
-
-    p = gpd.GeoDataFrame({"value": [100, 200]},
-                         geometry=gpd.points_from_xy([10.5, 11.25], [60.1, 59.8]))
-    xy = lonlat_from_sf(p)
-    assert list(xy["lon"]) == [10.5, 11.25]
-    assert list(xy["lat"]) == [60.1, 59.8]
-    pol = gpd.GeoDataFrame({"value": [5]}, geometry=[Polygon([(0, 0), (2, 0), (2, 2), (0, 2)])])
-    assert list(lonlat_from_sf(pol).iloc[0]) == [1, 1]
-
-
 def test_a_missing_day_breaks_dry_and_wet_spells():
     assert rainfall([0, 0, np.nan, 0, 0, 5])["MLDS"].iloc[0] == 2
     assert rainfall([5, 5, np.nan, 5, 0])["MLWS"].iloc[0] == 2

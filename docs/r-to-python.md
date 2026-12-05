@@ -13,6 +13,7 @@ Dots in argument names become underscores (`day.one` becomes `day_one`).
 | `late_frost()` | `late_frost()` |
 | `get_timeseries()` | `get_timeseries()` |
 | `cumrain()`, `cumdrought()` | `cumrain()`, `cumdrought()` |
+| `rainfall(lonlat, ...)` with NASA POWER | `rainfall(from_environment_data("rain.parquet"), ...)` |
 | `data("innlandet")` | `datasets.innlandet()` |
 | `data("temp_dat")`, `data("rain_dat")` | `datasets.temp_dat()`, `datasets.rain_dat()` |
 | `data("lonlatsf")`, `data("commonbean")` | `datasets.lonlatsf()`, `datasets.commonbean()` |
@@ -21,6 +22,11 @@ An R array of points by days by two layers becomes a `ClimaArray`. Build
 one from two data frames with `ClimaArray.from_frames(tmax, tmin)`, whose
 columns are dates and rows points.
 
-A data frame of `lon` and `lat` fetches NASA POWER through its public API,
-with no extra package. An `sf` object of points works too when geopandas is
-installed.
+In R, a data frame of `lon` and `lat` or an `sf` object fetches NASA POWER
+through the nasapower package. pyclimatrends does not fetch data. Get daily
+rainfall and temperature for points with
+[environment-data](https://github.com/AgrDataSci/environment-data), the
+environment layer of maniva, and read its output with
+`from_environment_data()`, which returns the matrix or the `ClimaArray` the
+index functions take. The `pars`, `as.sf` and `data.from` arguments are
+therefore dropped.
