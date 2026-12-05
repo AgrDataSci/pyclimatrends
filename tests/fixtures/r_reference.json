@@ -1,0 +1,8198 @@
+{
+  "test_d": ["2013-10-28", "2013-10-28", "2013-10-28", "2013-10-28", "2013-10-28", "2013-10-29", "2013-10-29", "2013-10-29", "2013-10-29", "2013-10-29"],
+  "rain_local_ok": [
+    {
+      "MLDS": 10,
+      "MLWS": 1,
+      "R10mm": 0,
+      "R20mm": 0,
+      "Rx1day": 2.41,
+      "Rx5day": 2.41,
+      "R95p": 2.41,
+      "R99p": 2.41,
+      "Rtotal": 2.41,
+      "SDII": 2.41
+    },
+    {
+      "MLDS": 10,
+      "MLWS": 1,
+      "R10mm": 0,
+      "R20mm": 0,
+      "Rx1day": 2.87,
+      "Rx5day": 2.87,
+      "R95p": 2.87,
+      "R99p": 2.87,
+      "Rtotal": 2.87,
+      "SDII": 2.87
+    },
+    {
+      "MLDS": 15,
+      "MLWS": 0,
+      "R10mm": 0,
+      "R20mm": 0,
+      "Rx1day": 0,
+      "Rx5day": 0,
+      "R95p": 0,
+      "R99p": 0,
+      "Rtotal": 0,
+      "SDII": 0
+    },
+    {
+      "MLDS": 15,
+      "MLWS": 0,
+      "R10mm": 0,
+      "R20mm": 0,
+      "Rx1day": 0,
+      "Rx5day": 0,
+      "R95p": 0,
+      "R99p": 0,
+      "Rtotal": 0,
+      "SDII": 0
+    },
+    {
+      "MLDS": 15,
+      "MLWS": 0,
+      "R10mm": 0,
+      "R20mm": 0,
+      "Rx1day": 0,
+      "Rx5day": 0,
+      "R95p": 0,
+      "R99p": 0,
+      "Rtotal": 0,
+      "SDII": 0
+    },
+    {
+      "MLDS": 15,
+      "MLWS": 0,
+      "R10mm": 0,
+      "R20mm": 0,
+      "Rx1day": 0,
+      "Rx5day": 0,
+      "R95p": 0,
+      "R99p": 0,
+      "Rtotal": 0,
+      "SDII": 0
+    },
+    {
+      "MLDS": 15,
+      "MLWS": 0,
+      "R10mm": 0,
+      "R20mm": 0,
+      "Rx1day": 0,
+      "Rx5day": 0,
+      "R95p": 0,
+      "R99p": 0,
+      "Rtotal": 0,
+      "SDII": 0
+    },
+    {
+      "MLDS": 15,
+      "MLWS": 0,
+      "R10mm": 0,
+      "R20mm": 0,
+      "Rx1day": 0,
+      "Rx5day": 0,
+      "R95p": 0,
+      "R99p": 0,
+      "Rtotal": 0,
+      "SDII": 0
+    },
+    {
+      "MLDS": 15,
+      "MLWS": 0,
+      "R10mm": 0,
+      "R20mm": 0,
+      "Rx1day": 0,
+      "Rx5day": 0,
+      "R95p": 0,
+      "R99p": 0,
+      "Rtotal": 0,
+      "SDII": 0
+    },
+    {
+      "MLDS": 15,
+      "MLWS": 0,
+      "R10mm": 0,
+      "R20mm": 0,
+      "Rx1day": 0,
+      "Rx5day": 0,
+      "R95p": 0,
+      "R99p": 0,
+      "Rtotal": 0,
+      "SDII": 0
+    }
+  ],
+  "temp_local_ok": [
+    {
+      "maxDT": 33.7,
+      "minDT": 33.1,
+      "maxNT": 8.4,
+      "minNT": 8.1,
+      "DTR": 25.12,
+      "SU": 15,
+      "TR": 0,
+      "CFD": 0,
+      "WSDI": 2,
+      "CSDI": 3,
+      "T10p": 8.2,
+      "T90p": 33.56
+    },
+    {
+      "maxDT": 34.9,
+      "minDT": 34.5,
+      "maxNT": 9.5,
+      "minNT": 8.9,
+      "DTR": 25.6466666666667,
+      "SU": 15,
+      "TR": 0,
+      "CFD": 0,
+      "WSDI": 6,
+      "CSDI": 4,
+      "T10p": 8.9,
+      "T90p": 34.9
+    },
+    {
+      "maxDT": 32.9,
+      "minDT": 31.6,
+      "maxNT": 8.5,
+      "minNT": 8,
+      "DTR": 23.8,
+      "SU": 15,
+      "TR": 0,
+      "CFD": 0,
+      "WSDI": 2,
+      "CSDI": 4,
+      "T10p": 8,
+      "T90p": 32.48
+    },
+    {
+      "maxDT": 28.8,
+      "minDT": 26.9,
+      "maxNT": 2.7,
+      "minNT": 1.5,
+      "DTR": 25.5333333333333,
+      "SU": 0,
+      "TR": 0,
+      "CFD": 0,
+      "WSDI": 2,
+      "CSDI": 2,
+      "T10p": 1.54,
+      "T90p": 27.94
+    },
+    {
+      "maxDT": 33,
+      "minDT": 31.9,
+      "maxNT": 6.6,
+      "minNT": 5.6,
+      "DTR": 26.2533333333333,
+      "SU": 15,
+      "TR": 0,
+      "CFD": 0,
+      "WSDI": 2,
+      "CSDI": 4,
+      "T10p": 5.7,
+      "T90p": 32.72
+    },
+    {
+      "maxDT": 28.7,
+      "minDT": 26.9,
+      "maxNT": 6.6,
+      "minNT": 5.9,
+      "DTR": 21.1133333333333,
+      "SU": 0,
+      "TR": 0,
+      "CFD": 0,
+      "WSDI": 2,
+      "CSDI": 2,
+      "T10p": 5.94,
+      "T90p": 27.98
+    },
+    {
+      "maxDT": 33,
+      "minDT": 31.9,
+      "maxNT": 6.6,
+      "minNT": 5.6,
+      "DTR": 26.2533333333333,
+      "SU": 15,
+      "TR": 0,
+      "CFD": 0,
+      "WSDI": 2,
+      "CSDI": 4,
+      "T10p": 5.7,
+      "T90p": 32.72
+    },
+    {
+      "maxDT": 32.2,
+      "minDT": 30.9,
+      "maxNT": 5.3,
+      "minNT": 4.5,
+      "DTR": 26.4733333333333,
+      "SU": 15,
+      "TR": 0,
+      "CFD": 0,
+      "WSDI": 2,
+      "CSDI": 3,
+      "T10p": 4.6,
+      "T90p": 31.78
+    },
+    {
+      "maxDT": 32.8,
+      "minDT": 31.2,
+      "maxNT": 5.7,
+      "minNT": 4.3,
+      "DTR": 27.1,
+      "SU": 15,
+      "TR": 0,
+      "CFD": 0,
+      "WSDI": 2,
+      "CSDI": 4,
+      "T10p": 4.3,
+      "T90p": 32.48
+    },
+    {
+      "maxDT": 29.8,
+      "minDT": 28,
+      "maxNT": 4.9,
+      "minNT": 2.7,
+      "DTR": 24.8533333333333,
+      "SU": 0,
+      "TR": 0,
+      "CFD": 0,
+      "WSDI": 2,
+      "CSDI": 2,
+      "T10p": 2.74,
+      "T90p": 29.08
+    }
+  ],
+  "temp_local_ts_ok": [
+    {
+      "id": 1,
+      "date": "2013-10-27",
+      "index": "maxDT",
+      "value": 33.5
+    },
+    {
+      "id": 1,
+      "date": "2013-10-27",
+      "index": "minDT",
+      "value": 33.1
+    },
+    {
+      "id": 1,
+      "date": "2013-10-27",
+      "index": "maxNT",
+      "value": 8.3
+    },
+    {
+      "id": 1,
+      "date": "2013-10-27",
+      "index": "minNT",
+      "value": 8.1
+    },
+    {
+      "id": 1,
+      "date": "2013-10-27",
+      "index": "DTR",
+      "value": 25.1428571428571
+    },
+    {
+      "id": 1,
+      "date": "2013-10-27",
+      "index": "SU",
+      "value": 7
+    },
+    {
+      "id": 1,
+      "date": "2013-10-27",
+      "index": "TR",
+      "value": 0
+    },
+    {
+      "id": 1,
+      "date": "2013-10-27",
+      "index": "CFD",
+      "value": 0
+    },
+    {
+      "id": 1,
+      "date": "2013-10-27",
+      "index": "WSDI",
+      "value": 4
+    },
+    {
+      "id": 1,
+      "date": "2013-10-27",
+      "index": "CSDI",
+      "value": 1
+    },
+    {
+      "id": 1,
+      "date": "2013-10-27",
+      "index": "T10p",
+      "value": 8.16
+    },
+    {
+      "id": 1,
+      "date": "2013-10-27",
+      "index": "T90p",
+      "value": 33.5
+    },
+    {
+      "id": 1,
+      "date": "2013-11-03",
+      "index": "maxDT",
+      "value": 33.6
+    },
+    {
+      "id": 1,
+      "date": "2013-11-03",
+      "index": "minDT",
+      "value": 33.4
+    },
+    {
+      "id": 1,
+      "date": "2013-11-03",
+      "index": "maxNT",
+      "value": 8.4
+    },
+    {
+      "id": 1,
+      "date": "2013-11-03",
+      "index": "minNT",
+      "value": 8.3
+    },
+    {
+      "id": 1,
+      "date": "2013-11-03",
+      "index": "DTR",
+      "value": 25.0714285714286
+    },
+    {
+      "id": 1,
+      "date": "2013-11-03",
+      "index": "SU",
+      "value": 7
+    },
+    {
+      "id": 1,
+      "date": "2013-11-03",
+      "index": "TR",
+      "value": 0
+    },
+    {
+      "id": 1,
+      "date": "2013-11-03",
+      "index": "CFD",
+      "value": 0
+    },
+    {
+      "id": 1,
+      "date": "2013-11-03",
+      "index": "WSDI",
+      "value": 1
+    },
+    {
+      "id": 1,
+      "date": "2013-11-03",
+      "index": "CSDI",
+      "value": 1
+    },
+    {
+      "id": 1,
+      "date": "2013-11-03",
+      "index": "T10p",
+      "value": 8.36
+    },
+    {
+      "id": 1,
+      "date": "2013-11-03",
+      "index": "T90p",
+      "value": 33.54
+    },
+    {
+      "id": 2,
+      "date": "2013-10-27",
+      "index": "maxDT",
+      "value": 34.9
+    },
+    {
+      "id": 2,
+      "date": "2013-10-27",
+      "index": "minDT",
+      "value": 34.5
+    },
+    {
+      "id": 2,
+      "date": "2013-10-27",
+      "index": "maxNT",
+      "value": 9.5
+    },
+    {
+      "id": 2,
+      "date": "2013-10-27",
+      "index": "minNT",
+      "value": 9.3
+    },
+    {
+      "id": 2,
+      "date": "2013-10-27",
+      "index": "DTR",
+      "value": 25.4285714285714
+    },
+    {
+      "id": 2,
+      "date": "2013-10-27",
+      "index": "SU",
+      "value": 7
+    },
+    {
+      "id": 2,
+      "date": "2013-10-27",
+      "index": "TR",
+      "value": 0
+    },
+    {
+      "id": 2,
+      "date": "2013-10-27",
+      "index": "CFD",
+      "value": 0
+    },
+    {
+      "id": 2,
+      "date": "2013-10-27",
+      "index": "WSDI",
+      "value": 4
+    },
+    {
+      "id": 2,
+      "date": "2013-10-27",
+      "index": "CSDI",
+      "value": 2
+    },
+    {
+      "id": 2,
+      "date": "2013-10-27",
+      "index": "T10p",
+      "value": 9.3
+    },
+    {
+      "id": 2,
+      "date": "2013-10-27",
+      "index": "T90p",
+      "value": 34.9
+    },
+    {
+      "id": 2,
+      "date": "2013-11-03",
+      "index": "maxDT",
+      "value": 34.9
+    },
+    {
+      "id": 2,
+      "date": "2013-11-03",
+      "index": "minDT",
+      "value": 34.8
+    },
+    {
+      "id": 2,
+      "date": "2013-11-03",
+      "index": "maxNT",
+      "value": 9.2
+    },
+    {
+      "id": 2,
+      "date": "2013-11-03",
+      "index": "minNT",
+      "value": 8.9
+    },
+    {
+      "id": 2,
+      "date": "2013-11-03",
+      "index": "DTR",
+      "value": 25.8285714285714
+    },
+    {
+      "id": 2,
+      "date": "2013-11-03",
+      "index": "SU",
+      "value": 7
+    },
+    {
+      "id": 2,
+      "date": "2013-11-03",
+      "index": "TR",
+      "value": 0
+    },
+    {
+      "id": 2,
+      "date": "2013-11-03",
+      "index": "CFD",
+      "value": 0
+    },
+    {
+      "id": 2,
+      "date": "2013-11-03",
+      "index": "WSDI",
+      "value": 2
+    },
+    {
+      "id": 2,
+      "date": "2013-11-03",
+      "index": "CSDI",
+      "value": 3
+    },
+    {
+      "id": 2,
+      "date": "2013-11-03",
+      "index": "T10p",
+      "value": 8.9
+    },
+    {
+      "id": 2,
+      "date": "2013-11-03",
+      "index": "T90p",
+      "value": 34.9
+    },
+    {
+      "id": 3,
+      "date": "2013-10-27",
+      "index": "maxDT",
+      "value": 32
+    },
+    {
+      "id": 3,
+      "date": "2013-10-27",
+      "index": "minDT",
+      "value": 31.6
+    },
+    {
+      "id": 3,
+      "date": "2013-10-27",
+      "index": "maxNT",
+      "value": 8.5
+    },
+    {
+      "id": 3,
+      "date": "2013-10-27",
+      "index": "minNT",
+      "value": 8.3
+    },
+    {
+      "id": 3,
+      "date": "2013-10-27",
+      "index": "DTR",
+      "value": 23.4
+    },
+    {
+      "id": 3,
+      "date": "2013-10-27",
+      "index": "SU",
+      "value": 7
+    },
+    {
+      "id": 3,
+      "date": "2013-10-27",
+      "index": "TR",
+      "value": 0
+    },
+    {
+      "id": 3,
+      "date": "2013-10-27",
+      "index": "CFD",
+      "value": 0
+    },
+    {
+      "id": 3,
+      "date": "2013-10-27",
+      "index": "WSDI",
+      "value": 2
+    },
+    {
+      "id": 3,
+      "date": "2013-10-27",
+      "index": "CSDI",
+      "value": 1
+    },
+    {
+      "id": 3,
+      "date": "2013-10-27",
+      "index": "T10p",
+      "value": 8.36
+    },
+    {
+      "id": 3,
+      "date": "2013-10-27",
+      "index": "T90p",
+      "value": 32
+    },
+    {
+      "id": 3,
+      "date": "2013-11-03",
+      "index": "maxDT",
+      "value": 32.6
+    },
+    {
+      "id": 3,
+      "date": "2013-11-03",
+      "index": "minDT",
+      "value": 32
+    },
+    {
+      "id": 3,
+      "date": "2013-11-03",
+      "index": "maxNT",
+      "value": 8.2
+    },
+    {
+      "id": 3,
+      "date": "2013-11-03",
+      "index": "minNT",
+      "value": 8
+    },
+    {
+      "id": 3,
+      "date": "2013-11-03",
+      "index": "DTR",
+      "value": 24.0428571428571
+    },
+    {
+      "id": 3,
+      "date": "2013-11-03",
+      "index": "SU",
+      "value": 7
+    },
+    {
+      "id": 3,
+      "date": "2013-11-03",
+      "index": "TR",
+      "value": 0
+    },
+    {
+      "id": 3,
+      "date": "2013-11-03",
+      "index": "CFD",
+      "value": 0
+    },
+    {
+      "id": 3,
+      "date": "2013-11-03",
+      "index": "WSDI",
+      "value": 1
+    },
+    {
+      "id": 3,
+      "date": "2013-11-03",
+      "index": "CSDI",
+      "value": 3
+    },
+    {
+      "id": 3,
+      "date": "2013-11-03",
+      "index": "T10p",
+      "value": 8
+    },
+    {
+      "id": 3,
+      "date": "2013-11-03",
+      "index": "T90p",
+      "value": 32.42
+    },
+    {
+      "id": 4,
+      "date": "2013-10-27",
+      "index": "maxDT",
+      "value": 27.7
+    },
+    {
+      "id": 4,
+      "date": "2013-10-27",
+      "index": "minDT",
+      "value": 27.1
+    },
+    {
+      "id": 4,
+      "date": "2013-10-27",
+      "index": "maxNT",
+      "value": 1.7
+    },
+    {
+      "id": 4,
+      "date": "2013-10-27",
+      "index": "minNT",
+      "value": 1.5
+    },
+    {
+      "id": 4,
+      "date": "2013-10-27",
+      "index": "DTR",
+      "value": 25.7142857142857
+    },
+    {
+      "id": 4,
+      "date": "2013-10-27",
+      "index": "SU",
+      "value": 0
+    },
+    {
+      "id": 4,
+      "date": "2013-10-27",
+      "index": "TR",
+      "value": 0
+    },
+    {
+      "id": 4,
+      "date": "2013-10-27",
+      "index": "CFD",
+      "value": 0
+    },
+    {
+      "id": 4,
+      "date": "2013-10-27",
+      "index": "WSDI",
+      "value": 1
+    },
+    {
+      "id": 4,
+      "date": "2013-10-27",
+      "index": "CSDI",
+      "value": 2
+    },
+    {
+      "id": 4,
+      "date": "2013-10-27",
+      "index": "T10p",
+      "value": 1.5
+    },
+    {
+      "id": 4,
+      "date": "2013-10-27",
+      "index": "T90p",
+      "value": 27.58
+    },
+    {
+      "id": 4,
+      "date": "2013-11-03",
+      "index": "maxDT",
+      "value": 28.1
+    },
+    {
+      "id": 4,
+      "date": "2013-11-03",
+      "index": "minDT",
+      "value": 26.9
+    },
+    {
+      "id": 4,
+      "date": "2013-11-03",
+      "index": "maxNT",
+      "value": 2.4
+    },
+    {
+      "id": 4,
+      "date": "2013-11-03",
+      "index": "minNT",
+      "value": 1.7
+    },
+    {
+      "id": 4,
+      "date": "2013-11-03",
+      "index": "DTR",
+      "value": 25.2714285714286
+    },
+    {
+      "id": 4,
+      "date": "2013-11-03",
+      "index": "SU",
+      "value": 0
+    },
+    {
+      "id": 4,
+      "date": "2013-11-03",
+      "index": "TR",
+      "value": 0
+    },
+    {
+      "id": 4,
+      "date": "2013-11-03",
+      "index": "CFD",
+      "value": 0
+    },
+    {
+      "id": 4,
+      "date": "2013-11-03",
+      "index": "WSDI",
+      "value": 1
+    },
+    {
+      "id": 4,
+      "date": "2013-11-03",
+      "index": "CSDI",
+      "value": 2
+    },
+    {
+      "id": 4,
+      "date": "2013-11-03",
+      "index": "T10p",
+      "value": 1.7
+    },
+    {
+      "id": 4,
+      "date": "2013-11-03",
+      "index": "T90p",
+      "value": 27.68
+    },
+    {
+      "id": 5,
+      "date": "2013-10-27",
+      "index": "maxDT",
+      "value": 33
+    },
+    {
+      "id": 5,
+      "date": "2013-10-27",
+      "index": "minDT",
+      "value": 32.3
+    },
+    {
+      "id": 5,
+      "date": "2013-10-27",
+      "index": "maxNT",
+      "value": 5.9
+    },
+    {
+      "id": 5,
+      "date": "2013-10-27",
+      "index": "minNT",
+      "value": 5.6
+    },
+    {
+      "id": 5,
+      "date": "2013-10-27",
+      "index": "DTR",
+      "value": 26.7857142857143
+    },
+    {
+      "id": 5,
+      "date": "2013-10-27",
+      "index": "SU",
+      "value": 7
+    },
+    {
+      "id": 5,
+      "date": "2013-10-27",
+      "index": "TR",
+      "value": 0
+    },
+    {
+      "id": 5,
+      "date": "2013-10-27",
+      "index": "CFD",
+      "value": 0
+    },
+    {
+      "id": 5,
+      "date": "2013-10-27",
+      "index": "WSDI",
+      "value": 1
+    },
+    {
+      "id": 5,
+      "date": "2013-10-27",
+      "index": "CSDI",
+      "value": 1
+    },
+    {
+      "id": 5,
+      "date": "2013-10-27",
+      "index": "T10p",
+      "value": 5.66
+    },
+    {
+      "id": 5,
+      "date": "2013-10-27",
+      "index": "T90p",
+      "value": 32.88
+    },
+    {
+      "id": 5,
+      "date": "2013-11-03",
+      "index": "maxDT",
+      "value": 32.2
+    },
+    {
+      "id": 5,
+      "date": "2013-11-03",
+      "index": "minDT",
+      "value": 32
+    },
+    {
+      "id": 5,
+      "date": "2013-11-03",
+      "index": "maxNT",
+      "value": 6.5
+    },
+    {
+      "id": 5,
+      "date": "2013-11-03",
+      "index": "minNT",
+      "value": 6
+    },
+    {
+      "id": 5,
+      "date": "2013-11-03",
+      "index": "DTR",
+      "value": 25.8571428571429
+    },
+    {
+      "id": 5,
+      "date": "2013-11-03",
+      "index": "SU",
+      "value": 7
+    },
+    {
+      "id": 5,
+      "date": "2013-11-03",
+      "index": "TR",
+      "value": 0
+    },
+    {
+      "id": 5,
+      "date": "2013-11-03",
+      "index": "CFD",
+      "value": 0
+    },
+    {
+      "id": 5,
+      "date": "2013-11-03",
+      "index": "WSDI",
+      "value": 2
+    },
+    {
+      "id": 5,
+      "date": "2013-11-03",
+      "index": "CSDI",
+      "value": 1
+    },
+    {
+      "id": 5,
+      "date": "2013-11-03",
+      "index": "T10p",
+      "value": 6.06
+    },
+    {
+      "id": 5,
+      "date": "2013-11-03",
+      "index": "T90p",
+      "value": 32.2
+    },
+    {
+      "id": 6,
+      "date": "2013-10-27",
+      "index": "maxDT",
+      "value": 27.8
+    },
+    {
+      "id": 6,
+      "date": "2013-10-27",
+      "index": "minDT",
+      "value": 27.1
+    },
+    {
+      "id": 6,
+      "date": "2013-10-27",
+      "index": "maxNT",
+      "value": 6.2
+    },
+    {
+      "id": 6,
+      "date": "2013-10-27",
+      "index": "minNT",
+      "value": 5.9
+    },
+    {
+      "id": 6,
+      "date": "2013-10-27",
+      "index": "DTR",
+      "value": 21.3
+    },
+    {
+      "id": 6,
+      "date": "2013-10-27",
+      "index": "SU",
+      "value": 0
+    },
+    {
+      "id": 6,
+      "date": "2013-10-27",
+      "index": "TR",
+      "value": 0
+    },
+    {
+      "id": 6,
+      "date": "2013-10-27",
+      "index": "CFD",
+      "value": 0
+    },
+    {
+      "id": 6,
+      "date": "2013-10-27",
+      "index": "WSDI",
+      "value": 1
+    },
+    {
+      "id": 6,
+      "date": "2013-10-27",
+      "index": "CSDI",
+      "value": 2
+    },
+    {
+      "id": 6,
+      "date": "2013-10-27",
+      "index": "T10p",
+      "value": 5.9
+    },
+    {
+      "id": 6,
+      "date": "2013-10-27",
+      "index": "T90p",
+      "value": 27.68
+    },
+    {
+      "id": 6,
+      "date": "2013-11-03",
+      "index": "maxDT",
+      "value": 28.1
+    },
+    {
+      "id": 6,
+      "date": "2013-11-03",
+      "index": "minDT",
+      "value": 26.9
+    },
+    {
+      "id": 6,
+      "date": "2013-11-03",
+      "index": "maxNT",
+      "value": 6.5
+    },
+    {
+      "id": 6,
+      "date": "2013-11-03",
+      "index": "minNT",
+      "value": 6.3
+    },
+    {
+      "id": 6,
+      "date": "2013-11-03",
+      "index": "DTR",
+      "value": 20.7857142857143
+    },
+    {
+      "id": 6,
+      "date": "2013-11-03",
+      "index": "SU",
+      "value": 0
+    },
+    {
+      "id": 6,
+      "date": "2013-11-03",
+      "index": "TR",
+      "value": 0
+    },
+    {
+      "id": 6,
+      "date": "2013-11-03",
+      "index": "CFD",
+      "value": 0
+    },
+    {
+      "id": 6,
+      "date": "2013-11-03",
+      "index": "WSDI",
+      "value": 1
+    },
+    {
+      "id": 6,
+      "date": "2013-11-03",
+      "index": "CSDI",
+      "value": 2
+    },
+    {
+      "id": 6,
+      "date": "2013-11-03",
+      "index": "T10p",
+      "value": 6.3
+    },
+    {
+      "id": 6,
+      "date": "2013-11-03",
+      "index": "T90p",
+      "value": 27.68
+    },
+    {
+      "id": 7,
+      "date": "2013-10-27",
+      "index": "maxDT",
+      "value": 33
+    },
+    {
+      "id": 7,
+      "date": "2013-10-27",
+      "index": "minDT",
+      "value": 32.3
+    },
+    {
+      "id": 7,
+      "date": "2013-10-27",
+      "index": "maxNT",
+      "value": 5.9
+    },
+    {
+      "id": 7,
+      "date": "2013-10-27",
+      "index": "minNT",
+      "value": 5.6
+    },
+    {
+      "id": 7,
+      "date": "2013-10-27",
+      "index": "DTR",
+      "value": 26.7857142857143
+    },
+    {
+      "id": 7,
+      "date": "2013-10-27",
+      "index": "SU",
+      "value": 7
+    },
+    {
+      "id": 7,
+      "date": "2013-10-27",
+      "index": "TR",
+      "value": 0
+    },
+    {
+      "id": 7,
+      "date": "2013-10-27",
+      "index": "CFD",
+      "value": 0
+    },
+    {
+      "id": 7,
+      "date": "2013-10-27",
+      "index": "WSDI",
+      "value": 1
+    },
+    {
+      "id": 7,
+      "date": "2013-10-27",
+      "index": "CSDI",
+      "value": 1
+    },
+    {
+      "id": 7,
+      "date": "2013-10-27",
+      "index": "T10p",
+      "value": 5.66
+    },
+    {
+      "id": 7,
+      "date": "2013-10-27",
+      "index": "T90p",
+      "value": 32.88
+    },
+    {
+      "id": 7,
+      "date": "2013-11-03",
+      "index": "maxDT",
+      "value": 32.2
+    },
+    {
+      "id": 7,
+      "date": "2013-11-03",
+      "index": "minDT",
+      "value": 32
+    },
+    {
+      "id": 7,
+      "date": "2013-11-03",
+      "index": "maxNT",
+      "value": 6.5
+    },
+    {
+      "id": 7,
+      "date": "2013-11-03",
+      "index": "minNT",
+      "value": 6
+    },
+    {
+      "id": 7,
+      "date": "2013-11-03",
+      "index": "DTR",
+      "value": 25.8571428571429
+    },
+    {
+      "id": 7,
+      "date": "2013-11-03",
+      "index": "SU",
+      "value": 7
+    },
+    {
+      "id": 7,
+      "date": "2013-11-03",
+      "index": "TR",
+      "value": 0
+    },
+    {
+      "id": 7,
+      "date": "2013-11-03",
+      "index": "CFD",
+      "value": 0
+    },
+    {
+      "id": 7,
+      "date": "2013-11-03",
+      "index": "WSDI",
+      "value": 2
+    },
+    {
+      "id": 7,
+      "date": "2013-11-03",
+      "index": "CSDI",
+      "value": 1
+    },
+    {
+      "id": 7,
+      "date": "2013-11-03",
+      "index": "T10p",
+      "value": 6.06
+    },
+    {
+      "id": 7,
+      "date": "2013-11-03",
+      "index": "T90p",
+      "value": 32.2
+    },
+    {
+      "id": 8,
+      "date": "2013-10-27",
+      "index": "maxDT",
+      "value": 32.2
+    },
+    {
+      "id": 8,
+      "date": "2013-10-27",
+      "index": "minDT",
+      "value": 31.1
+    },
+    {
+      "id": 8,
+      "date": "2013-10-27",
+      "index": "maxNT",
+      "value": 4.7
+    },
+    {
+      "id": 8,
+      "date": "2013-10-27",
+      "index": "minNT",
+      "value": 4.5
+    },
+    {
+      "id": 8,
+      "date": "2013-10-27",
+      "index": "DTR",
+      "value": 26.8571428571429
+    },
+    {
+      "id": 8,
+      "date": "2013-10-27",
+      "index": "SU",
+      "value": 7
+    },
+    {
+      "id": 8,
+      "date": "2013-10-27",
+      "index": "TR",
+      "value": 0
+    },
+    {
+      "id": 8,
+      "date": "2013-10-27",
+      "index": "CFD",
+      "value": 0
+    },
+    {
+      "id": 8,
+      "date": "2013-10-27",
+      "index": "WSDI",
+      "value": 1
+    },
+    {
+      "id": 8,
+      "date": "2013-10-27",
+      "index": "CSDI",
+      "value": 1
+    },
+    {
+      "id": 8,
+      "date": "2013-10-27",
+      "index": "T10p",
+      "value": 4.56
+    },
+    {
+      "id": 8,
+      "date": "2013-10-27",
+      "index": "T90p",
+      "value": 32.02
+    },
+    {
+      "id": 8,
+      "date": "2013-11-03",
+      "index": "maxDT",
+      "value": 31.1
+    },
+    {
+      "id": 8,
+      "date": "2013-11-03",
+      "index": "minDT",
+      "value": 31
+    },
+    {
+      "id": 8,
+      "date": "2013-11-03",
+      "index": "maxNT",
+      "value": 5.1
+    },
+    {
+      "id": 8,
+      "date": "2013-11-03",
+      "index": "minNT",
+      "value": 4.7
+    },
+    {
+      "id": 8,
+      "date": "2013-11-03",
+      "index": "DTR",
+      "value": 26.2142857142857
+    },
+    {
+      "id": 8,
+      "date": "2013-11-03",
+      "index": "SU",
+      "value": 7
+    },
+    {
+      "id": 8,
+      "date": "2013-11-03",
+      "index": "TR",
+      "value": 0
+    },
+    {
+      "id": 8,
+      "date": "2013-11-03",
+      "index": "CFD",
+      "value": 0
+    },
+    {
+      "id": 8,
+      "date": "2013-11-03",
+      "index": "WSDI",
+      "value": 4
+    },
+    {
+      "id": 8,
+      "date": "2013-11-03",
+      "index": "CSDI",
+      "value": 1
+    },
+    {
+      "id": 8,
+      "date": "2013-11-03",
+      "index": "T10p",
+      "value": 4.76
+    },
+    {
+      "id": 8,
+      "date": "2013-11-03",
+      "index": "T90p",
+      "value": 31.1
+    },
+    {
+      "id": 9,
+      "date": "2013-10-27",
+      "index": "maxDT",
+      "value": 32.8
+    },
+    {
+      "id": 9,
+      "date": "2013-10-27",
+      "index": "minDT",
+      "value": 31.7
+    },
+    {
+      "id": 9,
+      "date": "2013-10-27",
+      "index": "maxNT",
+      "value": 4.5
+    },
+    {
+      "id": 9,
+      "date": "2013-10-27",
+      "index": "minNT",
+      "value": 4.3
+    },
+    {
+      "id": 9,
+      "date": "2013-10-27",
+      "index": "DTR",
+      "value": 27.8
+    },
+    {
+      "id": 9,
+      "date": "2013-10-27",
+      "index": "SU",
+      "value": 7
+    },
+    {
+      "id": 9,
+      "date": "2013-10-27",
+      "index": "TR",
+      "value": 0
+    },
+    {
+      "id": 9,
+      "date": "2013-10-27",
+      "index": "CFD",
+      "value": 0
+    },
+    {
+      "id": 9,
+      "date": "2013-10-27",
+      "index": "WSDI",
+      "value": 1
+    },
+    {
+      "id": 9,
+      "date": "2013-10-27",
+      "index": "CSDI",
+      "value": 4
+    },
+    {
+      "id": 9,
+      "date": "2013-10-27",
+      "index": "T10p",
+      "value": 4.3
+    },
+    {
+      "id": 9,
+      "date": "2013-10-27",
+      "index": "T90p",
+      "value": 32.68
+    },
+    {
+      "id": 9,
+      "date": "2013-11-03",
+      "index": "maxDT",
+      "value": 31.7
+    },
+    {
+      "id": 9,
+      "date": "2013-11-03",
+      "index": "minDT",
+      "value": 31.3
+    },
+    {
+      "id": 9,
+      "date": "2013-11-03",
+      "index": "maxNT",
+      "value": 5.4
+    },
+    {
+      "id": 9,
+      "date": "2013-11-03",
+      "index": "minNT",
+      "value": 4.6
+    },
+    {
+      "id": 9,
+      "date": "2013-11-03",
+      "index": "DTR",
+      "value": 26.6285714285714
+    },
+    {
+      "id": 9,
+      "date": "2013-11-03",
+      "index": "SU",
+      "value": 7
+    },
+    {
+      "id": 9,
+      "date": "2013-11-03",
+      "index": "TR",
+      "value": 0
+    },
+    {
+      "id": 9,
+      "date": "2013-11-03",
+      "index": "CFD",
+      "value": 0
+    },
+    {
+      "id": 9,
+      "date": "2013-11-03",
+      "index": "WSDI",
+      "value": 1
+    },
+    {
+      "id": 9,
+      "date": "2013-11-03",
+      "index": "CSDI",
+      "value": 2
+    },
+    {
+      "id": 9,
+      "date": "2013-11-03",
+      "index": "T10p",
+      "value": 4.6
+    },
+    {
+      "id": 9,
+      "date": "2013-11-03",
+      "index": "T90p",
+      "value": 31.64
+    },
+    {
+      "id": 10,
+      "date": "2013-10-27",
+      "index": "maxDT",
+      "value": 28.9
+    },
+    {
+      "id": 10,
+      "date": "2013-10-27",
+      "index": "minDT",
+      "value": 28.2
+    },
+    {
+      "id": 10,
+      "date": "2013-10-27",
+      "index": "maxNT",
+      "value": 3.4
+    },
+    {
+      "id": 10,
+      "date": "2013-10-27",
+      "index": "minNT",
+      "value": 2.7
+    },
+    {
+      "id": 10,
+      "date": "2013-10-27",
+      "index": "DTR",
+      "value": 25.4714285714286
+    },
+    {
+      "id": 10,
+      "date": "2013-10-27",
+      "index": "SU",
+      "value": 0
+    },
+    {
+      "id": 10,
+      "date": "2013-10-27",
+      "index": "TR",
+      "value": 0
+    },
+    {
+      "id": 10,
+      "date": "2013-10-27",
+      "index": "CFD",
+      "value": 0
+    },
+    {
+      "id": 10,
+      "date": "2013-10-27",
+      "index": "WSDI",
+      "value": 1
+    },
+    {
+      "id": 10,
+      "date": "2013-10-27",
+      "index": "CSDI",
+      "value": 2
+    },
+    {
+      "id": 10,
+      "date": "2013-10-27",
+      "index": "T10p",
+      "value": 2.7
+    },
+    {
+      "id": 10,
+      "date": "2013-10-27",
+      "index": "T90p",
+      "value": 28.78
+    },
+    {
+      "id": 10,
+      "date": "2013-11-03",
+      "index": "maxDT",
+      "value": 29.2
+    },
+    {
+      "id": 10,
+      "date": "2013-11-03",
+      "index": "minDT",
+      "value": 28
+    },
+    {
+      "id": 10,
+      "date": "2013-11-03",
+      "index": "maxNT",
+      "value": 4.7
+    },
+    {
+      "id": 10,
+      "date": "2013-11-03",
+      "index": "minNT",
+      "value": 3.5
+    },
+    {
+      "id": 10,
+      "date": "2013-11-03",
+      "index": "DTR",
+      "value": 24.2285714285714
+    },
+    {
+      "id": 10,
+      "date": "2013-11-03",
+      "index": "SU",
+      "value": 0
+    },
+    {
+      "id": 10,
+      "date": "2013-11-03",
+      "index": "TR",
+      "value": 0
+    },
+    {
+      "id": 10,
+      "date": "2013-11-03",
+      "index": "CFD",
+      "value": 0
+    },
+    {
+      "id": 10,
+      "date": "2013-11-03",
+      "index": "WSDI",
+      "value": 1
+    },
+    {
+      "id": 10,
+      "date": "2013-11-03",
+      "index": "CSDI",
+      "value": 1
+    },
+    {
+      "id": 10,
+      "date": "2013-11-03",
+      "index": "T10p",
+      "value": 3.62
+    },
+    {
+      "id": 10,
+      "date": "2013-11-03",
+      "index": "T90p",
+      "value": 28.78
+    }
+  ],
+  "eto_test": [
+    {
+      "ETo": 4.752054
+    },
+    {
+      "ETo": 4.897989
+    },
+    {
+      "ETo": 4.659525
+    },
+    {
+      "ETo": 3.947859
+    },
+    {
+      "ETo": 4.535946
+    },
+    {
+      "ETo": 4.231035
+    },
+    {
+      "ETo": 4.535325
+    },
+    {
+      "ETo": 4.390011
+    },
+    {
+      "ETo": 4.412367
+    },
+    {
+      "ETo": 4.124223
+    }
+  ],
+  "gdd_ndays_test": [
+    {
+      "gdd": 4
+    },
+    {
+      "gdd": 3
+    },
+    {
+      "gdd": 4
+    },
+    {
+      "gdd": 10
+    },
+    {
+      "gdd": 4
+    },
+    {
+      "gdd": 6
+    },
+    {
+      "gdd": 4
+    },
+    {
+      "gdd": 5
+    },
+    {
+      "gdd": 5
+    },
+    {
+      "gdd": 7
+    }
+  ],
+  "gdd_daily_test": [
+    {
+      "id": 1,
+      "dates": "2013-10-28",
+      "gdd": 10.7
+    },
+    {
+      "id": 1,
+      "dates": "2013-10-29",
+      "gdd": 10.8
+    },
+    {
+      "id": 1,
+      "dates": "2013-10-30",
+      "gdd": 10.9
+    },
+    {
+      "id": 1,
+      "dates": "2013-10-31",
+      "gdd": 10.9
+    },
+    {
+      "id": 1,
+      "dates": "2013-11-01",
+      "gdd": 10.9
+    },
+    {
+      "id": 2,
+      "dates": "2013-10-28",
+      "gdd": 11.95
+    },
+    {
+      "id": 2,
+      "dates": "2013-10-29",
+      "gdd": 12.1
+    },
+    {
+      "id": 2,
+      "dates": "2013-10-30",
+      "gdd": 12.2
+    },
+    {
+      "id": 2,
+      "dates": "2013-10-31",
+      "gdd": 12.15
+    },
+    {
+      "id": 2,
+      "dates": "2013-11-01",
+      "gdd": 12.1
+    }
+  ],
+  "vig_temp1": [
+    {
+      "maxDT": 15.13,
+      "minDT": -14.86,
+      "maxNT": 6.77,
+      "minNT": -19.25,
+      "DTR": 6.0693956043956,
+      "SU": 0,
+      "TR": 0,
+      "CFD": 115,
+      "WSDI": 4,
+      "CSDI": 5,
+      "T10p": -15.81,
+      "T90p": 9.093
+    }
+  ],
+  "vig_temp2": [
+    {
+      "id": 1,
+      "date": "2019-01-01",
+      "index": "maxDT",
+      "value": -0.15
+    },
+    {
+      "id": 1,
+      "date": "2019-01-01",
+      "index": "minDT",
+      "value": -14.86
+    },
+    {
+      "id": 1,
+      "date": "2019-01-01",
+      "index": "maxNT",
+      "value": -3.41
+    },
+    {
+      "id": 1,
+      "date": "2019-01-01",
+      "index": "minNT",
+      "value": -18.67
+    },
+    {
+      "id": 1,
+      "date": "2019-01-01",
+      "index": "DTR",
+      "value": 4.35233333333333
+    },
+    {
+      "id": 1,
+      "date": "2019-01-01",
+      "index": "SU",
+      "value": 0
+    },
+    {
+      "id": 1,
+      "date": "2019-01-01",
+      "index": "TR",
+      "value": 0
+    },
+    {
+      "id": 1,
+      "date": "2019-01-01",
+      "index": "CFD",
+      "value": 30
+    },
+    {
+      "id": 1,
+      "date": "2019-01-01",
+      "index": "WSDI",
+      "value": 2
+    },
+    {
+      "id": 1,
+      "date": "2019-01-01",
+      "index": "CSDI",
+      "value": 1
+    },
+    {
+      "id": 1,
+      "date": "2019-01-01",
+      "index": "T10p",
+      "value": -17.598
+    },
+    {
+      "id": 1,
+      "date": "2019-01-01",
+      "index": "T90p",
+      "value": -2.577
+    },
+    {
+      "id": 1,
+      "date": "2019-01-31",
+      "index": "maxDT",
+      "value": 1.39
+    },
+    {
+      "id": 1,
+      "date": "2019-01-31",
+      "index": "minDT",
+      "value": -13.51
+    },
+    {
+      "id": 1,
+      "date": "2019-01-31",
+      "index": "maxNT",
+      "value": -3.21
+    },
+    {
+      "id": 1,
+      "date": "2019-01-31",
+      "index": "minNT",
+      "value": -19.25
+    },
+    {
+      "id": 1,
+      "date": "2019-01-31",
+      "index": "DTR",
+      "value": 6.249
+    },
+    {
+      "id": 1,
+      "date": "2019-01-31",
+      "index": "SU",
+      "value": 0
+    },
+    {
+      "id": 1,
+      "date": "2019-01-31",
+      "index": "TR",
+      "value": 0
+    },
+    {
+      "id": 1,
+      "date": "2019-01-31",
+      "index": "CFD",
+      "value": 30
+    },
+    {
+      "id": 1,
+      "date": "2019-01-31",
+      "index": "WSDI",
+      "value": 1
+    },
+    {
+      "id": 1,
+      "date": "2019-01-31",
+      "index": "CSDI",
+      "value": 3
+    },
+    {
+      "id": 1,
+      "date": "2019-01-31",
+      "index": "T10p",
+      "value": -16.532
+    },
+    {
+      "id": 1,
+      "date": "2019-01-31",
+      "index": "T90p",
+      "value": 0.914
+    },
+    {
+      "id": 1,
+      "date": "2019-03-02",
+      "index": "maxDT",
+      "value": 0.66
+    },
+    {
+      "id": 1,
+      "date": "2019-03-02",
+      "index": "minDT",
+      "value": -10.18
+    },
+    {
+      "id": 1,
+      "date": "2019-03-02",
+      "index": "maxNT",
+      "value": -2.68
+    },
+    {
+      "id": 1,
+      "date": "2019-03-02",
+      "index": "minNT",
+      "value": -18.43
+    },
+    {
+      "id": 1,
+      "date": "2019-03-02",
+      "index": "DTR",
+      "value": 6.97233333333333
+    },
+    {
+      "id": 1,
+      "date": "2019-03-02",
+      "index": "SU",
+      "value": 0
+    },
+    {
+      "id": 1,
+      "date": "2019-03-02",
+      "index": "TR",
+      "value": 0
+    },
+    {
+      "id": 1,
+      "date": "2019-03-02",
+      "index": "CFD",
+      "value": 30
+    },
+    {
+      "id": 1,
+      "date": "2019-03-02",
+      "index": "WSDI",
+      "value": 2
+    },
+    {
+      "id": 1,
+      "date": "2019-03-02",
+      "index": "CSDI",
+      "value": 2
+    },
+    {
+      "id": 1,
+      "date": "2019-03-02",
+      "index": "T10p",
+      "value": -15.97
+    },
+    {
+      "id": 1,
+      "date": "2019-03-02",
+      "index": "T90p",
+      "value": -0.318999999999999
+    },
+    {
+      "id": 1,
+      "date": "2019-04-01",
+      "index": "maxDT",
+      "value": 5.59
+    },
+    {
+      "id": 1,
+      "date": "2019-04-01",
+      "index": "minDT",
+      "value": -5.29
+    },
+    {
+      "id": 1,
+      "date": "2019-04-01",
+      "index": "maxNT",
+      "value": 2.58
+    },
+    {
+      "id": 1,
+      "date": "2019-04-01",
+      "index": "minNT",
+      "value": -15.92
+    },
+    {
+      "id": 1,
+      "date": "2019-04-01",
+      "index": "DTR",
+      "value": 7.14866666666667
+    },
+    {
+      "id": 1,
+      "date": "2019-04-01",
+      "index": "SU",
+      "value": 0
+    },
+    {
+      "id": 1,
+      "date": "2019-04-01",
+      "index": "TR",
+      "value": 0
+    },
+    {
+      "id": 1,
+      "date": "2019-04-01",
+      "index": "CFD",
+      "value": 25
+    },
+    {
+      "id": 1,
+      "date": "2019-04-01",
+      "index": "WSDI",
+      "value": 2
+    },
+    {
+      "id": 1,
+      "date": "2019-04-01",
+      "index": "CSDI",
+      "value": 2
+    },
+    {
+      "id": 1,
+      "date": "2019-04-01",
+      "index": "T10p",
+      "value": -14.585
+    },
+    {
+      "id": 1,
+      "date": "2019-04-01",
+      "index": "T90p",
+      "value": 3.32
+    },
+    {
+      "id": 1,
+      "date": "2019-05-01",
+      "index": "maxDT",
+      "value": 11.62
+    },
+    {
+      "id": 1,
+      "date": "2019-05-01",
+      "index": "minDT",
+      "value": -5.41
+    },
+    {
+      "id": 1,
+      "date": "2019-05-01",
+      "index": "maxNT",
+      "value": 5.43
+    },
+    {
+      "id": 1,
+      "date": "2019-05-01",
+      "index": "minNT",
+      "value": -10.67
+    },
+    {
+      "id": 1,
+      "date": "2019-05-01",
+      "index": "DTR",
+      "value": 5.39666666666667
+    },
+    {
+      "id": 1,
+      "date": "2019-05-01",
+      "index": "SU",
+      "value": 0
+    },
+    {
+      "id": 1,
+      "date": "2019-05-01",
+      "index": "TR",
+      "value": 0
+    },
+    {
+      "id": 1,
+      "date": "2019-05-01",
+      "index": "CFD",
+      "value": 15
+    },
+    {
+      "id": 1,
+      "date": "2019-05-01",
+      "index": "WSDI",
+      "value": 2
+    },
+    {
+      "id": 1,
+      "date": "2019-05-01",
+      "index": "CSDI",
+      "value": 2
+    },
+    {
+      "id": 1,
+      "date": "2019-05-01",
+      "index": "T10p",
+      "value": -10.27
+    },
+    {
+      "id": 1,
+      "date": "2019-05-01",
+      "index": "T90p",
+      "value": 8.637
+    },
+    {
+      "id": 1,
+      "date": "2019-05-31",
+      "index": "maxDT",
+      "value": 14.26
+    },
+    {
+      "id": 1,
+      "date": "2019-05-31",
+      "index": "minDT",
+      "value": 1.53
+    },
+    {
+      "id": 1,
+      "date": "2019-05-31",
+      "index": "maxNT",
+      "value": 6.77
+    },
+    {
+      "id": 1,
+      "date": "2019-05-31",
+      "index": "minNT",
+      "value": -2.36
+    },
+    {
+      "id": 1,
+      "date": "2019-05-31",
+      "index": "DTR",
+      "value": 6.163
+    },
+    {
+      "id": 1,
+      "date": "2019-05-31",
+      "index": "SU",
+      "value": 0
+    },
+    {
+      "id": 1,
+      "date": "2019-05-31",
+      "index": "TR",
+      "value": 0
+    },
+    {
+      "id": 1,
+      "date": "2019-05-31",
+      "index": "CFD",
+      "value": 3
+    },
+    {
+      "id": 1,
+      "date": "2019-05-31",
+      "index": "WSDI",
+      "value": 2
+    },
+    {
+      "id": 1,
+      "date": "2019-05-31",
+      "index": "CSDI",
+      "value": 3
+    },
+    {
+      "id": 1,
+      "date": "2019-05-31",
+      "index": "T10p",
+      "value": 0.195
+    },
+    {
+      "id": 1,
+      "date": "2019-05-31",
+      "index": "T90p",
+      "value": 11.14
+    }
+  ],
+  "vig_gdd": [
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0.66
+    },
+    {
+      "gdd": 0.66
+    },
+    {
+      "gdd": 0.66
+    },
+    {
+      "gdd": 1.32
+    },
+    {
+      "gdd": 1.595
+    },
+    {
+      "gdd": 1.72
+    },
+    {
+      "gdd": 1.72
+    },
+    {
+      "gdd": 1.855
+    },
+    {
+      "gdd": 1.995
+    },
+    {
+      "gdd": 3.79
+    },
+    {
+      "gdd": 5.27
+    },
+    {
+      "gdd": 5.89
+    },
+    {
+      "gdd": 5.89
+    },
+    {
+      "gdd": 5.89
+    },
+    {
+      "gdd": 5.89
+    },
+    {
+      "gdd": 5.89
+    },
+    {
+      "gdd": 5.89
+    },
+    {
+      "gdd": 5.89
+    },
+    {
+      "gdd": 5.89
+    },
+    {
+      "gdd": 5.89
+    },
+    {
+      "gdd": 5.89
+    },
+    {
+      "gdd": 5.89
+    },
+    {
+      "gdd": 5.89
+    },
+    {
+      "gdd": 5.89
+    },
+    {
+      "gdd": 5.89
+    },
+    {
+      "gdd": 5.89
+    },
+    {
+      "gdd": 6.56
+    },
+    {
+      "gdd": 8.58
+    },
+    {
+      "gdd": 12.3
+    },
+    {
+      "gdd": 14.115
+    },
+    {
+      "gdd": 17.475
+    },
+    {
+      "gdd": 21.41
+    },
+    {
+      "gdd": 27.205
+    },
+    {
+      "gdd": 33.73
+    },
+    {
+      "gdd": 36.31
+    },
+    {
+      "gdd": 38.365
+    },
+    {
+      "gdd": 40.115
+    },
+    {
+      "gdd": 40.19
+    },
+    {
+      "gdd": 40.6
+    },
+    {
+      "gdd": 40.6
+    },
+    {
+      "gdd": 40.6
+    },
+    {
+      "gdd": 40.6
+    },
+    {
+      "gdd": 40.6
+    },
+    {
+      "gdd": 40.875
+    },
+    {
+      "gdd": 42.8
+    },
+    {
+      "gdd": 46.025
+    },
+    {
+      "gdd": 48.175
+    },
+    {
+      "gdd": 50.13
+    },
+    {
+      "gdd": 56.59
+    },
+    {
+      "gdd": 61.025
+    },
+    {
+      "gdd": 65.425
+    },
+    {
+      "gdd": 68.91
+    },
+    {
+      "gdd": 71.01
+    },
+    {
+      "gdd": 74.735
+    },
+    {
+      "gdd": 77.07
+    },
+    {
+      "gdd": 79.045
+    },
+    {
+      "gdd": 84
+    },
+    {
+      "gdd": 92.18
+    },
+    {
+      "gdd": 99.63
+    },
+    {
+      "gdd": 105.22
+    },
+    {
+      "gdd": 108.32
+    },
+    {
+      "gdd": 112.35
+    },
+    {
+      "gdd": 117.77
+    },
+    {
+      "gdd": 120.415
+    },
+    {
+      "gdd": 122.38
+    },
+    {
+      "gdd": 124.84
+    },
+    {
+      "gdd": 129.35
+    },
+    {
+      "gdd": 134.775
+    },
+    {
+      "gdd": 139.64
+    },
+    {
+      "gdd": 143.035
+    },
+    {
+      "gdd": 147.38
+    },
+    {
+      "gdd": 153.89
+    },
+    {
+      "gdd": 162.18
+    },
+    {
+      "gdd": 164.89
+    }
+  ],
+  "vig_latefrost": [
+    {
+      "date": "2019-01-01",
+      "gdd": 0,
+      "event": "frost",
+      "duration": 108
+    },
+    {
+      "date": "2019-04-19",
+      "gdd": 0.66,
+      "event": "warming",
+      "duration": 1
+    },
+    {
+      "date": "2019-04-20",
+      "gdd": 0,
+      "event": "frost",
+      "duration": 1
+    },
+    {
+      "date": "2019-04-21",
+      "gdd": 5.23,
+      "event": "warming",
+      "duration": 10
+    },
+    {
+      "date": "2019-05-01",
+      "gdd": 0,
+      "event": "frost",
+      "duration": 14
+    },
+    {
+      "date": "2019-05-15",
+      "gdd": 34.71,
+      "event": "warming",
+      "duration": 13
+    },
+    {
+      "date": "2019-05-28",
+      "gdd": 0,
+      "event": "frost",
+      "duration": 4
+    },
+    {
+      "date": "2019-06-01",
+      "gdd": 124.29,
+      "event": "warming",
+      "duration": 31
+    }
+  ],
+  "vig_eto": [
+    {
+      "ETo": 4.20960106666667
+    },
+    {
+      "ETo": 4.33925544
+    },
+    {
+      "ETo": 4.12674363636364
+    },
+    {
+      "ETo": 3.5008116
+    },
+    {
+      "ETo": 4.017962
+    },
+    {
+      "ETo": 3.74893376
+    },
+    {
+      "ETo": 4.01921236363637
+    },
+    {
+      "ETo": 3.89217541818182
+    },
+    {
+      "ETo": 3.91251466666667
+    },
+    {
+      "ETo": 3.6493548
+    }
+  ],
+  "ex_gdd_default": [
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 0
+    },
+    {
+      "gdd": 1.26
+    },
+    {
+      "gdd": 2.74
+    },
+    {
+      "gdd": 2.805
+    },
+    {
+      "gdd": 2.805
+    },
+    {
+      "gdd": 2.805
+    },
+    {
+      "gdd": 2.805
+    },
+    {
+      "gdd": 2.805
+    },
+    {
+      "gdd": 2.805
+    },
+    {
+      "gdd": 2.805
+    },
+    {
+      "gdd": 2.805
+    },
+    {
+      "gdd": 2.805
+    },
+    {
+      "gdd": 2.805
+    },
+    {
+      "gdd": 2.805
+    },
+    {
+      "gdd": 2.805
+    },
+    {
+      "gdd": 2.805
+    },
+    {
+      "gdd": 2.805
+    },
+    {
+      "gdd": 2.805
+    },
+    {
+      "gdd": 2.805
+    },
+    {
+      "gdd": 4.155
+    },
+    {
+      "gdd": 7.875
+    },
+    {
+      "gdd": 9.69
+    },
+    {
+      "gdd": 13.05
+    },
+    {
+      "gdd": 16.985
+    },
+    {
+      "gdd": 22.78
+    },
+    {
+      "gdd": 29.305
+    },
+    {
+      "gdd": 31.885
+    },
+    {
+      "gdd": 33.62
+    },
+    {
+      "gdd": 34.18
+    },
+    {
+      "gdd": 34.18
+    },
+    {
+      "gdd": 34.18
+    },
+    {
+      "gdd": 34.18
+    },
+    {
+      "gdd": 34.18
+    },
+    {
+      "gdd": 34.18
+    },
+    {
+      "gdd": 34.18
+    },
+    {
+      "gdd": 34.18
+    },
+    {
+      "gdd": 34.955
+    },
+    {
+      "gdd": 38.18
+    },
+    {
+      "gdd": 39.625
+    },
+    {
+      "gdd": 41.305
+    },
+    {
+      "gdd": 47.765
+    },
+    {
+      "gdd": 52.2
+    },
+    {
+      "gdd": 56.6
+    },
+    {
+      "gdd": 60.085
+    },
+    {
+      "gdd": 62.185
+    },
+    {
+      "gdd": 65.2
+    },
+    {
+      "gdd": 67.535
+    },
+    {
+      "gdd": 69.105
+    },
+    {
+      "gdd": 74.06
+    },
+    {
+      "gdd": 82.24
+    },
+    {
+      "gdd": 89.69
+    },
+    {
+      "gdd": 95.28
+    },
+    {
+      "gdd": 98.38
+    },
+    {
+      "gdd": 102.24
+    },
+    {
+      "gdd": 107.66
+    },
+    {
+      "gdd": 110.17
+    },
+    {
+      "gdd": 111.56
+    },
+    {
+      "gdd": 113.145
+    },
+    {
+      "gdd": 117.295
+    },
+    {
+      "gdd": 122.72
+    },
+    {
+      "gdd": 127.585
+    },
+    {
+      "gdd": 130.98
+    },
+    {
+      "gdd": 135.325
+    },
+    {
+      "gdd": 141.835
+    },
+    {
+      "gdd": 150.125
+    },
+    {
+      "gdd": 152.3
+    }
+  ],
+  "ex_gdd_ndays": [
+    {
+      "gdd": 8
+    },
+    {
+      "gdd": 8
+    },
+    {
+      "gdd": 8
+    },
+    {
+      "gdd": 10
+    },
+    {
+      "gdd": 8
+    },
+    {
+      "gdd": 10
+    },
+    {
+      "gdd": 8
+    },
+    {
+      "gdd": 8
+    },
+    {
+      "gdd": 8
+    },
+    {
+      "gdd": 9
+    }
+  ],
+  "ex_tmax": [44.6339855417609, 45.3517106436193, 43.0185289988294, 44.4729636358097, 45.5882564121857, 41.0050685871392, 39.9543437738903, 40.509097811766, 37.9234670340084, 41.0992506803013, 45.8134452397935, 42.8938895864412, 40.6270366073586, 43.6109078470618, 39.8819523425773, 44.2859571594745, 39.2572625172324, 43.1692191730253, 37.3985966718756, 40.1920722615905, 38.3690377771854, 40.0199591629207, 40.4052810911089, 41.5508148358203, 42.0611610501073, 46.665392243769, 46.2080498486757, 40.1094662728719, 40.6986813484691, 41.0056838467717, 37.5898229498416, 37.9701520181261, 43.7830207454972, 40.3654110133648, 37.8819890348241, 46.7946571581997, 37.0618632254191, 39.7509182924405, 39.4564859014936, 46.5189635641873, 37.4824567073956, 43.7616222659126, 43.0031257662922, 41.0789800928906, 37.3872808394954, 44.3434645170346, 43.445332870353, 44.7064747316763, 40.0675302748568, 46.6857442730106],
+  "ex_tmin": [33.597795085283, 32.3446646830998, 33.1153347315267, 33.1104441871867, 32.7954434147105, 32.1946306265891, 31.6044781545643, 32.9044279931113, 33.5831131914165, 33.1103431098163, 31.0128398071975, 31.2598899861332, 31.3739861082286, 33.8950927243568, 31.4669327621814, 32.6686884772498, 31.4801534675062, 32.797582594445, 32.6098196331877, 33.4572927725967, 31.0466921851039, 31.238483477151, 32.0620066190604, 32.6584186474793, 31.8801127341576, 33.4145442163572, 32.971258334117, 31.461493824143, 33.8159938615281, 32.6737948339432, 31.7180266247597, 33.7952225436457, 31.2346060213167, 32.780378812924, 33.2970825373195, 31.2368236053735, 32.1343732804526, 31.8600055249408, 31.9392568622716, 33.3256366953719, 33.6838469889481, 32.1005498843733, 31.711505001178, 31.2252430603839, 33.8281019669957, 33.8355884035118, 32.2634023546707, 32.9160379034001, 31.2734528617002, 33.4475394042674],
+  "ex_eto_default": [
+    {
+      "ETo": 6.51731340951708
+    }
+  ],
+  "ex_eto_array": [
+    {
+      "ETo": 4.37188968
+    },
+    {
+      "ETo": 4.50614988
+    },
+    {
+      "ETo": 4.286763
+    },
+    {
+      "ETo": 3.63203028
+    },
+    {
+      "ETo": 4.17307032
+    },
+    {
+      "ETo": 3.89312352
+    },
+    {
+      "ETo": 4.17307032
+    },
+    {
+      "ETo": 4.04280936
+    },
+    {
+      "ETo": 4.06337688
+    },
+    {
+      "ETo": 3.7897146
+    }
+  ],
+  "ex_crop_default": [
+    {
+      "hts_mean_32": 1,
+      "hts_mean_35": 0.94,
+      "hts_mean_38": 0.3,
+      "hts_max_36": 1,
+      "hts_max_39": 0.82,
+      "hts_max_42": 0.44,
+      "hse_31": 1,
+      "hse_ms_31": 50,
+      "cdi_mean_22": 15.1012826882699,
+      "cdi_mean_23": 14.1012826882699,
+      "cdi_mean_24": 13.1012826882699,
+      "cdi_max_27": 14.7383167249151,
+      "cdi_max_28": 13.7383167249151,
+      "cdi_max_29": 12.7383167249151,
+      "lethal_43": 0,
+      "lethal_46": 0,
+      "lethal_49": 0
+    }
+  ],
+  "ex_crop_array": [
+    {
+      "hts_mean_32": 0,
+      "hts_mean_35": 0,
+      "hts_mean_38": 0,
+      "hts_max_36": 0,
+      "hts_max_39": 0,
+      "hts_max_42": 0,
+      "hse_31": 1,
+      "hse_ms_31": 9,
+      "cdi_mean_22": 0,
+      "cdi_mean_23": 0,
+      "cdi_mean_24": 0,
+      "cdi_max_27": 6.4,
+      "cdi_max_28": 5.4,
+      "cdi_max_29": 4.4,
+      "lethal_43": 0,
+      "lethal_46": 0,
+      "lethal_49": 0
+    },
+    {
+      "hts_mean_32": 0,
+      "hts_mean_35": 0,
+      "hts_mean_38": 0,
+      "hts_max_36": 0,
+      "hts_max_39": 0,
+      "hts_max_42": 0,
+      "hse_31": 1,
+      "hse_ms_31": 9,
+      "cdi_mean_22": 0.06111111111111,
+      "cdi_mean_23": 0,
+      "cdi_mean_24": 0,
+      "cdi_max_27": 7.81111111111111,
+      "cdi_max_28": 6.81111111111111,
+      "cdi_max_29": 5.81111111111111,
+      "lethal_43": 0,
+      "lethal_46": 0,
+      "lethal_49": 0
+    },
+    {
+      "hts_mean_32": 0,
+      "hts_mean_35": 0,
+      "hts_mean_38": 0,
+      "hts_max_36": 0,
+      "hts_max_39": 0,
+      "hts_max_42": 0,
+      "hse_31": 1,
+      "hse_ms_31": 9,
+      "cdi_mean_22": 0,
+      "cdi_mean_23": 0,
+      "cdi_mean_24": 0,
+      "cdi_max_27": 4.87777777777778,
+      "cdi_max_28": 3.87777777777778,
+      "cdi_max_29": 2.87777777777778,
+      "lethal_43": 0,
+      "lethal_46": 0,
+      "lethal_49": 0
+    },
+    {
+      "hts_mean_32": 0,
+      "hts_mean_35": 0,
+      "hts_mean_38": 0,
+      "hts_max_36": 0,
+      "hts_max_39": 0,
+      "hts_max_42": 0,
+      "hse_31": 0,
+      "hse_ms_31": 0,
+      "cdi_mean_22": 0,
+      "cdi_mean_23": 0,
+      "cdi_mean_24": 0,
+      "cdi_max_27": 0.233333333333334,
+      "cdi_max_28": 0,
+      "cdi_max_29": 0,
+      "lethal_43": 0,
+      "lethal_46": 0,
+      "lethal_49": 0
+    },
+    {
+      "hts_mean_32": 0,
+      "hts_mean_35": 0,
+      "hts_mean_38": 0,
+      "hts_max_36": 0,
+      "hts_max_39": 0,
+      "hts_max_42": 0,
+      "hse_31": 1,
+      "hse_ms_31": 9,
+      "cdi_mean_22": 0,
+      "cdi_mean_23": 0,
+      "cdi_mean_24": 0,
+      "cdi_max_27": 5.46666666666667,
+      "cdi_max_28": 4.46666666666667,
+      "cdi_max_29": 3.46666666666667,
+      "lethal_43": 0,
+      "lethal_46": 0,
+      "lethal_49": 0
+    },
+    {
+      "hts_mean_32": 0,
+      "hts_mean_35": 0,
+      "hts_mean_38": 0,
+      "hts_max_36": 0,
+      "hts_max_39": 0,
+      "hts_max_42": 0,
+      "hse_31": 0,
+      "hse_ms_31": 0,
+      "cdi_mean_22": 0,
+      "cdi_mean_23": 0,
+      "cdi_mean_24": 0,
+      "cdi_max_27": 0.288888888888888,
+      "cdi_max_28": 0,
+      "cdi_max_29": 0,
+      "lethal_43": 0,
+      "lethal_46": 0,
+      "lethal_49": 0
+    },
+    {
+      "hts_mean_32": 0,
+      "hts_mean_35": 0,
+      "hts_mean_38": 0,
+      "hts_max_36": 0,
+      "hts_max_39": 0,
+      "hts_max_42": 0,
+      "hse_31": 1,
+      "hse_ms_31": 9,
+      "cdi_mean_22": 0,
+      "cdi_mean_23": 0,
+      "cdi_mean_24": 0,
+      "cdi_max_27": 5.46666666666667,
+      "cdi_max_28": 4.46666666666667,
+      "cdi_max_29": 3.46666666666667,
+      "lethal_43": 0,
+      "lethal_46": 0,
+      "lethal_49": 0
+    },
+    {
+      "hts_mean_32": 0,
+      "hts_mean_35": 0,
+      "hts_mean_38": 0,
+      "hts_max_36": 0,
+      "hts_max_39": 0,
+      "hts_max_42": 0,
+      "hse_31": 1,
+      "hse_ms_31": 9,
+      "cdi_mean_22": 0,
+      "cdi_mean_23": 0,
+      "cdi_mean_24": 0,
+      "cdi_max_27": 4.41111111111111,
+      "cdi_max_28": 3.41111111111111,
+      "cdi_max_29": 2.41111111111111,
+      "lethal_43": 0,
+      "lethal_46": 0,
+      "lethal_49": 0
+    },
+    {
+      "hts_mean_32": 0,
+      "hts_mean_35": 0,
+      "hts_mean_38": 0,
+      "hts_max_36": 0,
+      "hts_max_39": 0,
+      "hts_max_42": 0,
+      "hse_31": 1,
+      "hse_ms_31": 9,
+      "cdi_mean_22": 0,
+      "cdi_mean_23": 0,
+      "cdi_mean_24": 0,
+      "cdi_max_27": 5.04444444444444,
+      "cdi_max_28": 4.04444444444444,
+      "cdi_max_29": 3.04444444444444,
+      "lethal_43": 0,
+      "lethal_46": 0,
+      "lethal_49": 0
+    },
+    {
+      "hts_mean_32": 0,
+      "hts_mean_35": 0,
+      "hts_mean_38": 0,
+      "hts_max_36": 0,
+      "hts_max_39": 0,
+      "hts_max_42": 0,
+      "hse_31": 0,
+      "hse_ms_31": 0,
+      "cdi_mean_22": 0,
+      "cdi_mean_23": 0,
+      "cdi_mean_24": 0,
+      "cdi_max_27": 1.35555555555555,
+      "cdi_max_28": 0.355555555555554,
+      "cdi_max_29": 0,
+      "lethal_43": 0,
+      "lethal_46": 0,
+      "lethal_49": 0
+    }
+  ],
+  "ex_crop_array2": [
+    {
+      "hts_mean_24": 0,
+      "hts_max_31": 1,
+      "hts_max_33": 1,
+      "hse_31": 1,
+      "hse_ms_31": 9,
+      "cdi_mean_22": 0,
+      "cdi_mean_23": 0,
+      "cdi_mean_24": 0,
+      "cdi_max_27": 6.4,
+      "cdi_max_28": 5.4,
+      "cdi_max_29": 4.4,
+      "lethal_43": 0,
+      "lethal_46": 0,
+      "lethal_49": 0
+    },
+    {
+      "hts_mean_24": 0,
+      "hts_max_31": 1,
+      "hts_max_33": 1,
+      "hse_31": 1,
+      "hse_ms_31": 9,
+      "cdi_mean_22": 0.06111111111111,
+      "cdi_mean_23": 0,
+      "cdi_mean_24": 0,
+      "cdi_max_27": 7.81111111111111,
+      "cdi_max_28": 6.81111111111111,
+      "cdi_max_29": 5.81111111111111,
+      "lethal_43": 0,
+      "lethal_46": 0,
+      "lethal_49": 0
+    },
+    {
+      "hts_mean_24": 0,
+      "hts_max_31": 1,
+      "hts_max_33": 0,
+      "hse_31": 1,
+      "hse_ms_31": 9,
+      "cdi_mean_22": 0,
+      "cdi_mean_23": 0,
+      "cdi_mean_24": 0,
+      "cdi_max_27": 4.87777777777778,
+      "cdi_max_28": 3.87777777777778,
+      "cdi_max_29": 2.87777777777778,
+      "lethal_43": 0,
+      "lethal_46": 0,
+      "lethal_49": 0
+    },
+    {
+      "hts_mean_24": 0,
+      "hts_max_31": 0,
+      "hts_max_33": 0,
+      "hse_31": 0,
+      "hse_ms_31": 0,
+      "cdi_mean_22": 0,
+      "cdi_mean_23": 0,
+      "cdi_mean_24": 0,
+      "cdi_max_27": 0.233333333333334,
+      "cdi_max_28": 0,
+      "cdi_max_29": 0,
+      "lethal_43": 0,
+      "lethal_46": 0,
+      "lethal_49": 0
+    },
+    {
+      "hts_mean_24": 0,
+      "hts_max_31": 1,
+      "hts_max_33": 0,
+      "hse_31": 1,
+      "hse_ms_31": 9,
+      "cdi_mean_22": 0,
+      "cdi_mean_23": 0,
+      "cdi_mean_24": 0,
+      "cdi_max_27": 5.46666666666667,
+      "cdi_max_28": 4.46666666666667,
+      "cdi_max_29": 3.46666666666667,
+      "lethal_43": 0,
+      "lethal_46": 0,
+      "lethal_49": 0
+    },
+    {
+      "hts_mean_24": 0,
+      "hts_max_31": 0,
+      "hts_max_33": 0,
+      "hse_31": 0,
+      "hse_ms_31": 0,
+      "cdi_mean_22": 0,
+      "cdi_mean_23": 0,
+      "cdi_mean_24": 0,
+      "cdi_max_27": 0.288888888888888,
+      "cdi_max_28": 0,
+      "cdi_max_29": 0,
+      "lethal_43": 0,
+      "lethal_46": 0,
+      "lethal_49": 0
+    },
+    {
+      "hts_mean_24": 0,
+      "hts_max_31": 1,
+      "hts_max_33": 0,
+      "hse_31": 1,
+      "hse_ms_31": 9,
+      "cdi_mean_22": 0,
+      "cdi_mean_23": 0,
+      "cdi_mean_24": 0,
+      "cdi_max_27": 5.46666666666667,
+      "cdi_max_28": 4.46666666666667,
+      "cdi_max_29": 3.46666666666667,
+      "lethal_43": 0,
+      "lethal_46": 0,
+      "lethal_49": 0
+    },
+    {
+      "hts_mean_24": 0,
+      "hts_max_31": 1,
+      "hts_max_33": 0,
+      "hse_31": 1,
+      "hse_ms_31": 9,
+      "cdi_mean_22": 0,
+      "cdi_mean_23": 0,
+      "cdi_mean_24": 0,
+      "cdi_max_27": 4.41111111111111,
+      "cdi_max_28": 3.41111111111111,
+      "cdi_max_29": 2.41111111111111,
+      "lethal_43": 0,
+      "lethal_46": 0,
+      "lethal_49": 0
+    },
+    {
+      "hts_mean_24": 0,
+      "hts_max_31": 1,
+      "hts_max_33": 0,
+      "hse_31": 1,
+      "hse_ms_31": 9,
+      "cdi_mean_22": 0,
+      "cdi_mean_23": 0,
+      "cdi_mean_24": 0,
+      "cdi_max_27": 5.04444444444444,
+      "cdi_max_28": 4.04444444444444,
+      "cdi_max_29": 3.04444444444444,
+      "lethal_43": 0,
+      "lethal_46": 0,
+      "lethal_49": 0
+    },
+    {
+      "hts_mean_24": 0,
+      "hts_max_31": 0,
+      "hts_max_33": 0,
+      "hse_31": 0,
+      "hse_ms_31": 0,
+      "cdi_mean_22": 0,
+      "cdi_mean_23": 0,
+      "cdi_mean_24": 0,
+      "cdi_max_27": 1.35555555555555,
+      "cdi_max_28": 0.355555555555554,
+      "cdi_max_29": 0,
+      "lethal_43": 0,
+      "lethal_46": 0,
+      "lethal_49": 0
+    }
+  ],
+  "ex_rain_matrix": [
+    {
+      "MLDS": 10,
+      "MLWS": 1,
+      "R10mm": 0,
+      "R20mm": 0,
+      "Rx1day": 2.41,
+      "Rx5day": 2.41,
+      "R95p": 2.41,
+      "R99p": 2.41,
+      "Rtotal": 2.41,
+      "SDII": 2.41
+    },
+    {
+      "MLDS": 10,
+      "MLWS": 1,
+      "R10mm": 0,
+      "R20mm": 0,
+      "Rx1day": 2.87,
+      "Rx5day": 2.87,
+      "R95p": 2.87,
+      "R99p": 2.87,
+      "Rtotal": 2.87,
+      "SDII": 2.87
+    },
+    {
+      "MLDS": 11,
+      "MLWS": 0,
+      "R10mm": 0,
+      "R20mm": 0,
+      "Rx1day": 0,
+      "Rx5day": 0,
+      "R95p": 0,
+      "R99p": 0,
+      "Rtotal": 0,
+      "SDII": 0
+    },
+    {
+      "MLDS": 11,
+      "MLWS": 0,
+      "R10mm": 0,
+      "R20mm": 0,
+      "Rx1day": 0,
+      "Rx5day": 0,
+      "R95p": 0,
+      "R99p": 0,
+      "Rtotal": 0,
+      "SDII": 0
+    },
+    {
+      "MLDS": 11,
+      "MLWS": 0,
+      "R10mm": 0,
+      "R20mm": 0,
+      "Rx1day": 0,
+      "Rx5day": 0,
+      "R95p": 0,
+      "R99p": 0,
+      "Rtotal": 0,
+      "SDII": 0
+    },
+    {
+      "MLDS": 11,
+      "MLWS": 0,
+      "R10mm": 0,
+      "R20mm": 0,
+      "Rx1day": 0,
+      "Rx5day": 0,
+      "R95p": 0,
+      "R99p": 0,
+      "Rtotal": 0,
+      "SDII": 0
+    },
+    {
+      "MLDS": 11,
+      "MLWS": 0,
+      "R10mm": 0,
+      "R20mm": 0,
+      "Rx1day": 0,
+      "Rx5day": 0,
+      "R95p": 0,
+      "R99p": 0,
+      "Rtotal": 0,
+      "SDII": 0
+    },
+    {
+      "MLDS": 11,
+      "MLWS": 0,
+      "R10mm": 0,
+      "R20mm": 0,
+      "Rx1day": 0,
+      "Rx5day": 0,
+      "R95p": 0,
+      "R99p": 0,
+      "Rtotal": 0,
+      "SDII": 0
+    },
+    {
+      "MLDS": 11,
+      "MLWS": 0,
+      "R10mm": 0,
+      "R20mm": 0,
+      "Rx1day": 0,
+      "Rx5day": 0,
+      "R95p": 0,
+      "R99p": 0,
+      "Rtotal": 0,
+      "SDII": 0
+    },
+    {
+      "MLDS": 11,
+      "MLWS": 0,
+      "R10mm": 0,
+      "R20mm": 0,
+      "Rx1day": 0,
+      "Rx5day": 0,
+      "R95p": 0,
+      "R99p": 0,
+      "Rtotal": 0,
+      "SDII": 0
+    }
+  ],
+  "ex_rain_matrix_ts": [
+    {
+      "id": 1,
+      "date": "2013-10-27",
+      "index": "MLDS",
+      "value": 7
+    },
+    {
+      "id": 1,
+      "date": "2013-10-27",
+      "index": "MLWS",
+      "value": 0
+    },
+    {
+      "id": 1,
+      "date": "2013-10-27",
+      "index": "R10mm",
+      "value": 0
+    },
+    {
+      "id": 1,
+      "date": "2013-10-27",
+      "index": "R20mm",
+      "value": 0
+    },
+    {
+      "id": 1,
+      "date": "2013-10-27",
+      "index": "Rx1day",
+      "value": 0
+    },
+    {
+      "id": 1,
+      "date": "2013-10-27",
+      "index": "Rx5day",
+      "value": 0
+    },
+    {
+      "id": 1,
+      "date": "2013-10-27",
+      "index": "R95p",
+      "value": 0
+    },
+    {
+      "id": 1,
+      "date": "2013-10-27",
+      "index": "R99p",
+      "value": 0
+    },
+    {
+      "id": 1,
+      "date": "2013-10-27",
+      "index": "Rtotal",
+      "value": 0
+    },
+    {
+      "id": 1,
+      "date": "2013-10-27",
+      "index": "SDII",
+      "value": 0
+    },
+    {
+      "id": 1,
+      "date": "2013-11-03",
+      "index": "MLDS",
+      "value": 3
+    },
+    {
+      "id": 1,
+      "date": "2013-11-03",
+      "index": "MLWS",
+      "value": 1
+    },
+    {
+      "id": 1,
+      "date": "2013-11-03",
+      "index": "R10mm",
+      "value": 0
+    },
+    {
+      "id": 1,
+      "date": "2013-11-03",
+      "index": "R20mm",
+      "value": 0
+    },
+    {
+      "id": 1,
+      "date": "2013-11-03",
+      "index": "Rx1day",
+      "value": 2.41
+    },
+    {
+      "id": 1,
+      "date": "2013-11-03",
+      "index": "Rx5day",
+      "value": 2.41
+    },
+    {
+      "id": 1,
+      "date": "2013-11-03",
+      "index": "R95p",
+      "value": 2.41
+    },
+    {
+      "id": 1,
+      "date": "2013-11-03",
+      "index": "R99p",
+      "value": 2.41
+    },
+    {
+      "id": 1,
+      "date": "2013-11-03",
+      "index": "Rtotal",
+      "value": 2.41
+    },
+    {
+      "id": 1,
+      "date": "2013-11-03",
+      "index": "SDII",
+      "value": 2.41
+    },
+    {
+      "id": 2,
+      "date": "2013-10-27",
+      "index": "MLDS",
+      "value": 7
+    },
+    {
+      "id": 2,
+      "date": "2013-10-27",
+      "index": "MLWS",
+      "value": 0
+    },
+    {
+      "id": 2,
+      "date": "2013-10-27",
+      "index": "R10mm",
+      "value": 0
+    },
+    {
+      "id": 2,
+      "date": "2013-10-27",
+      "index": "R20mm",
+      "value": 0
+    },
+    {
+      "id": 2,
+      "date": "2013-10-27",
+      "index": "Rx1day",
+      "value": 0
+    },
+    {
+      "id": 2,
+      "date": "2013-10-27",
+      "index": "Rx5day",
+      "value": 0
+    },
+    {
+      "id": 2,
+      "date": "2013-10-27",
+      "index": "R95p",
+      "value": 0
+    },
+    {
+      "id": 2,
+      "date": "2013-10-27",
+      "index": "R99p",
+      "value": 0
+    },
+    {
+      "id": 2,
+      "date": "2013-10-27",
+      "index": "Rtotal",
+      "value": 0
+    },
+    {
+      "id": 2,
+      "date": "2013-10-27",
+      "index": "SDII",
+      "value": 0
+    },
+    {
+      "id": 2,
+      "date": "2013-11-03",
+      "index": "MLDS",
+      "value": 3
+    },
+    {
+      "id": 2,
+      "date": "2013-11-03",
+      "index": "MLWS",
+      "value": 1
+    },
+    {
+      "id": 2,
+      "date": "2013-11-03",
+      "index": "R10mm",
+      "value": 0
+    },
+    {
+      "id": 2,
+      "date": "2013-11-03",
+      "index": "R20mm",
+      "value": 0
+    },
+    {
+      "id": 2,
+      "date": "2013-11-03",
+      "index": "Rx1day",
+      "value": 2.87
+    },
+    {
+      "id": 2,
+      "date": "2013-11-03",
+      "index": "Rx5day",
+      "value": 2.87
+    },
+    {
+      "id": 2,
+      "date": "2013-11-03",
+      "index": "R95p",
+      "value": 2.87
+    },
+    {
+      "id": 2,
+      "date": "2013-11-03",
+      "index": "R99p",
+      "value": 2.87
+    },
+    {
+      "id": 2,
+      "date": "2013-11-03",
+      "index": "Rtotal",
+      "value": 2.87
+    },
+    {
+      "id": 2,
+      "date": "2013-11-03",
+      "index": "SDII",
+      "value": 2.87
+    },
+    {
+      "id": 3,
+      "date": "2013-10-27",
+      "index": "MLDS",
+      "value": 7
+    },
+    {
+      "id": 3,
+      "date": "2013-10-27",
+      "index": "MLWS",
+      "value": 0
+    },
+    {
+      "id": 3,
+      "date": "2013-10-27",
+      "index": "R10mm",
+      "value": 0
+    },
+    {
+      "id": 3,
+      "date": "2013-10-27",
+      "index": "R20mm",
+      "value": 0
+    },
+    {
+      "id": 3,
+      "date": "2013-10-27",
+      "index": "Rx1day",
+      "value": 0
+    },
+    {
+      "id": 3,
+      "date": "2013-10-27",
+      "index": "Rx5day",
+      "value": 0
+    },
+    {
+      "id": 3,
+      "date": "2013-10-27",
+      "index": "R95p",
+      "value": 0
+    },
+    {
+      "id": 3,
+      "date": "2013-10-27",
+      "index": "R99p",
+      "value": 0
+    },
+    {
+      "id": 3,
+      "date": "2013-10-27",
+      "index": "Rtotal",
+      "value": 0
+    },
+    {
+      "id": 3,
+      "date": "2013-10-27",
+      "index": "SDII",
+      "value": 0
+    },
+    {
+      "id": 3,
+      "date": "2013-11-03",
+      "index": "MLDS",
+      "value": 7
+    },
+    {
+      "id": 3,
+      "date": "2013-11-03",
+      "index": "MLWS",
+      "value": 0
+    },
+    {
+      "id": 3,
+      "date": "2013-11-03",
+      "index": "R10mm",
+      "value": 0
+    },
+    {
+      "id": 3,
+      "date": "2013-11-03",
+      "index": "R20mm",
+      "value": 0
+    },
+    {
+      "id": 3,
+      "date": "2013-11-03",
+      "index": "Rx1day",
+      "value": 0
+    },
+    {
+      "id": 3,
+      "date": "2013-11-03",
+      "index": "Rx5day",
+      "value": 0
+    },
+    {
+      "id": 3,
+      "date": "2013-11-03",
+      "index": "R95p",
+      "value": 0
+    },
+    {
+      "id": 3,
+      "date": "2013-11-03",
+      "index": "R99p",
+      "value": 0
+    },
+    {
+      "id": 3,
+      "date": "2013-11-03",
+      "index": "Rtotal",
+      "value": 0
+    },
+    {
+      "id": 3,
+      "date": "2013-11-03",
+      "index": "SDII",
+      "value": 0
+    },
+    {
+      "id": 4,
+      "date": "2013-10-27",
+      "index": "MLDS",
+      "value": 7
+    },
+    {
+      "id": 4,
+      "date": "2013-10-27",
+      "index": "MLWS",
+      "value": 0
+    },
+    {
+      "id": 4,
+      "date": "2013-10-27",
+      "index": "R10mm",
+      "value": 0
+    },
+    {
+      "id": 4,
+      "date": "2013-10-27",
+      "index": "R20mm",
+      "value": 0
+    },
+    {
+      "id": 4,
+      "date": "2013-10-27",
+      "index": "Rx1day",
+      "value": 0
+    },
+    {
+      "id": 4,
+      "date": "2013-10-27",
+      "index": "Rx5day",
+      "value": 0
+    },
+    {
+      "id": 4,
+      "date": "2013-10-27",
+      "index": "R95p",
+      "value": 0
+    },
+    {
+      "id": 4,
+      "date": "2013-10-27",
+      "index": "R99p",
+      "value": 0
+    },
+    {
+      "id": 4,
+      "date": "2013-10-27",
+      "index": "Rtotal",
+      "value": 0
+    },
+    {
+      "id": 4,
+      "date": "2013-10-27",
+      "index": "SDII",
+      "value": 0
+    },
+    {
+      "id": 4,
+      "date": "2013-11-03",
+      "index": "MLDS",
+      "value": 7
+    },
+    {
+      "id": 4,
+      "date": "2013-11-03",
+      "index": "MLWS",
+      "value": 0
+    },
+    {
+      "id": 4,
+      "date": "2013-11-03",
+      "index": "R10mm",
+      "value": 0
+    },
+    {
+      "id": 4,
+      "date": "2013-11-03",
+      "index": "R20mm",
+      "value": 0
+    },
+    {
+      "id": 4,
+      "date": "2013-11-03",
+      "index": "Rx1day",
+      "value": 0
+    },
+    {
+      "id": 4,
+      "date": "2013-11-03",
+      "index": "Rx5day",
+      "value": 0
+    },
+    {
+      "id": 4,
+      "date": "2013-11-03",
+      "index": "R95p",
+      "value": 0
+    },
+    {
+      "id": 4,
+      "date": "2013-11-03",
+      "index": "R99p",
+      "value": 0
+    },
+    {
+      "id": 4,
+      "date": "2013-11-03",
+      "index": "Rtotal",
+      "value": 0
+    },
+    {
+      "id": 4,
+      "date": "2013-11-03",
+      "index": "SDII",
+      "value": 0
+    },
+    {
+      "id": 5,
+      "date": "2013-10-27",
+      "index": "MLDS",
+      "value": 7
+    },
+    {
+      "id": 5,
+      "date": "2013-10-27",
+      "index": "MLWS",
+      "value": 0
+    },
+    {
+      "id": 5,
+      "date": "2013-10-27",
+      "index": "R10mm",
+      "value": 0
+    },
+    {
+      "id": 5,
+      "date": "2013-10-27",
+      "index": "R20mm",
+      "value": 0
+    },
+    {
+      "id": 5,
+      "date": "2013-10-27",
+      "index": "Rx1day",
+      "value": 0
+    },
+    {
+      "id": 5,
+      "date": "2013-10-27",
+      "index": "Rx5day",
+      "value": 0
+    },
+    {
+      "id": 5,
+      "date": "2013-10-27",
+      "index": "R95p",
+      "value": 0
+    },
+    {
+      "id": 5,
+      "date": "2013-10-27",
+      "index": "R99p",
+      "value": 0
+    },
+    {
+      "id": 5,
+      "date": "2013-10-27",
+      "index": "Rtotal",
+      "value": 0
+    },
+    {
+      "id": 5,
+      "date": "2013-10-27",
+      "index": "SDII",
+      "value": 0
+    },
+    {
+      "id": 5,
+      "date": "2013-11-03",
+      "index": "MLDS",
+      "value": 7
+    },
+    {
+      "id": 5,
+      "date": "2013-11-03",
+      "index": "MLWS",
+      "value": 0
+    },
+    {
+      "id": 5,
+      "date": "2013-11-03",
+      "index": "R10mm",
+      "value": 0
+    },
+    {
+      "id": 5,
+      "date": "2013-11-03",
+      "index": "R20mm",
+      "value": 0
+    },
+    {
+      "id": 5,
+      "date": "2013-11-03",
+      "index": "Rx1day",
+      "value": 0
+    },
+    {
+      "id": 5,
+      "date": "2013-11-03",
+      "index": "Rx5day",
+      "value": 0
+    },
+    {
+      "id": 5,
+      "date": "2013-11-03",
+      "index": "R95p",
+      "value": 0
+    },
+    {
+      "id": 5,
+      "date": "2013-11-03",
+      "index": "R99p",
+      "value": 0
+    },
+    {
+      "id": 5,
+      "date": "2013-11-03",
+      "index": "Rtotal",
+      "value": 0
+    },
+    {
+      "id": 5,
+      "date": "2013-11-03",
+      "index": "SDII",
+      "value": 0
+    },
+    {
+      "id": 6,
+      "date": "2013-10-27",
+      "index": "MLDS",
+      "value": 7
+    },
+    {
+      "id": 6,
+      "date": "2013-10-27",
+      "index": "MLWS",
+      "value": 0
+    },
+    {
+      "id": 6,
+      "date": "2013-10-27",
+      "index": "R10mm",
+      "value": 0
+    },
+    {
+      "id": 6,
+      "date": "2013-10-27",
+      "index": "R20mm",
+      "value": 0
+    },
+    {
+      "id": 6,
+      "date": "2013-10-27",
+      "index": "Rx1day",
+      "value": 0
+    },
+    {
+      "id": 6,
+      "date": "2013-10-27",
+      "index": "Rx5day",
+      "value": 0
+    },
+    {
+      "id": 6,
+      "date": "2013-10-27",
+      "index": "R95p",
+      "value": 0
+    },
+    {
+      "id": 6,
+      "date": "2013-10-27",
+      "index": "R99p",
+      "value": 0
+    },
+    {
+      "id": 6,
+      "date": "2013-10-27",
+      "index": "Rtotal",
+      "value": 0
+    },
+    {
+      "id": 6,
+      "date": "2013-10-27",
+      "index": "SDII",
+      "value": 0
+    },
+    {
+      "id": 6,
+      "date": "2013-11-03",
+      "index": "MLDS",
+      "value": 7
+    },
+    {
+      "id": 6,
+      "date": "2013-11-03",
+      "index": "MLWS",
+      "value": 0
+    },
+    {
+      "id": 6,
+      "date": "2013-11-03",
+      "index": "R10mm",
+      "value": 0
+    },
+    {
+      "id": 6,
+      "date": "2013-11-03",
+      "index": "R20mm",
+      "value": 0
+    },
+    {
+      "id": 6,
+      "date": "2013-11-03",
+      "index": "Rx1day",
+      "value": 0
+    },
+    {
+      "id": 6,
+      "date": "2013-11-03",
+      "index": "Rx5day",
+      "value": 0
+    },
+    {
+      "id": 6,
+      "date": "2013-11-03",
+      "index": "R95p",
+      "value": 0
+    },
+    {
+      "id": 6,
+      "date": "2013-11-03",
+      "index": "R99p",
+      "value": 0
+    },
+    {
+      "id": 6,
+      "date": "2013-11-03",
+      "index": "Rtotal",
+      "value": 0
+    },
+    {
+      "id": 6,
+      "date": "2013-11-03",
+      "index": "SDII",
+      "value": 0
+    },
+    {
+      "id": 7,
+      "date": "2013-10-27",
+      "index": "MLDS",
+      "value": 7
+    },
+    {
+      "id": 7,
+      "date": "2013-10-27",
+      "index": "MLWS",
+      "value": 0
+    },
+    {
+      "id": 7,
+      "date": "2013-10-27",
+      "index": "R10mm",
+      "value": 0
+    },
+    {
+      "id": 7,
+      "date": "2013-10-27",
+      "index": "R20mm",
+      "value": 0
+    },
+    {
+      "id": 7,
+      "date": "2013-10-27",
+      "index": "Rx1day",
+      "value": 0
+    },
+    {
+      "id": 7,
+      "date": "2013-10-27",
+      "index": "Rx5day",
+      "value": 0
+    },
+    {
+      "id": 7,
+      "date": "2013-10-27",
+      "index": "R95p",
+      "value": 0
+    },
+    {
+      "id": 7,
+      "date": "2013-10-27",
+      "index": "R99p",
+      "value": 0
+    },
+    {
+      "id": 7,
+      "date": "2013-10-27",
+      "index": "Rtotal",
+      "value": 0
+    },
+    {
+      "id": 7,
+      "date": "2013-10-27",
+      "index": "SDII",
+      "value": 0
+    },
+    {
+      "id": 7,
+      "date": "2013-11-03",
+      "index": "MLDS",
+      "value": 7
+    },
+    {
+      "id": 7,
+      "date": "2013-11-03",
+      "index": "MLWS",
+      "value": 0
+    },
+    {
+      "id": 7,
+      "date": "2013-11-03",
+      "index": "R10mm",
+      "value": 0
+    },
+    {
+      "id": 7,
+      "date": "2013-11-03",
+      "index": "R20mm",
+      "value": 0
+    },
+    {
+      "id": 7,
+      "date": "2013-11-03",
+      "index": "Rx1day",
+      "value": 0
+    },
+    {
+      "id": 7,
+      "date": "2013-11-03",
+      "index": "Rx5day",
+      "value": 0
+    },
+    {
+      "id": 7,
+      "date": "2013-11-03",
+      "index": "R95p",
+      "value": 0
+    },
+    {
+      "id": 7,
+      "date": "2013-11-03",
+      "index": "R99p",
+      "value": 0
+    },
+    {
+      "id": 7,
+      "date": "2013-11-03",
+      "index": "Rtotal",
+      "value": 0
+    },
+    {
+      "id": 7,
+      "date": "2013-11-03",
+      "index": "SDII",
+      "value": 0
+    },
+    {
+      "id": 8,
+      "date": "2013-10-27",
+      "index": "MLDS",
+      "value": 7
+    },
+    {
+      "id": 8,
+      "date": "2013-10-27",
+      "index": "MLWS",
+      "value": 0
+    },
+    {
+      "id": 8,
+      "date": "2013-10-27",
+      "index": "R10mm",
+      "value": 0
+    },
+    {
+      "id": 8,
+      "date": "2013-10-27",
+      "index": "R20mm",
+      "value": 0
+    },
+    {
+      "id": 8,
+      "date": "2013-10-27",
+      "index": "Rx1day",
+      "value": 0
+    },
+    {
+      "id": 8,
+      "date": "2013-10-27",
+      "index": "Rx5day",
+      "value": 0
+    },
+    {
+      "id": 8,
+      "date": "2013-10-27",
+      "index": "R95p",
+      "value": 0
+    },
+    {
+      "id": 8,
+      "date": "2013-10-27",
+      "index": "R99p",
+      "value": 0
+    },
+    {
+      "id": 8,
+      "date": "2013-10-27",
+      "index": "Rtotal",
+      "value": 0
+    },
+    {
+      "id": 8,
+      "date": "2013-10-27",
+      "index": "SDII",
+      "value": 0
+    },
+    {
+      "id": 8,
+      "date": "2013-11-03",
+      "index": "MLDS",
+      "value": 7
+    },
+    {
+      "id": 8,
+      "date": "2013-11-03",
+      "index": "MLWS",
+      "value": 0
+    },
+    {
+      "id": 8,
+      "date": "2013-11-03",
+      "index": "R10mm",
+      "value": 0
+    },
+    {
+      "id": 8,
+      "date": "2013-11-03",
+      "index": "R20mm",
+      "value": 0
+    },
+    {
+      "id": 8,
+      "date": "2013-11-03",
+      "index": "Rx1day",
+      "value": 0
+    },
+    {
+      "id": 8,
+      "date": "2013-11-03",
+      "index": "Rx5day",
+      "value": 0
+    },
+    {
+      "id": 8,
+      "date": "2013-11-03",
+      "index": "R95p",
+      "value": 0
+    },
+    {
+      "id": 8,
+      "date": "2013-11-03",
+      "index": "R99p",
+      "value": 0
+    },
+    {
+      "id": 8,
+      "date": "2013-11-03",
+      "index": "Rtotal",
+      "value": 0
+    },
+    {
+      "id": 8,
+      "date": "2013-11-03",
+      "index": "SDII",
+      "value": 0
+    },
+    {
+      "id": 9,
+      "date": "2013-10-27",
+      "index": "MLDS",
+      "value": 7
+    },
+    {
+      "id": 9,
+      "date": "2013-10-27",
+      "index": "MLWS",
+      "value": 0
+    },
+    {
+      "id": 9,
+      "date": "2013-10-27",
+      "index": "R10mm",
+      "value": 0
+    },
+    {
+      "id": 9,
+      "date": "2013-10-27",
+      "index": "R20mm",
+      "value": 0
+    },
+    {
+      "id": 9,
+      "date": "2013-10-27",
+      "index": "Rx1day",
+      "value": 0
+    },
+    {
+      "id": 9,
+      "date": "2013-10-27",
+      "index": "Rx5day",
+      "value": 0
+    },
+    {
+      "id": 9,
+      "date": "2013-10-27",
+      "index": "R95p",
+      "value": 0
+    },
+    {
+      "id": 9,
+      "date": "2013-10-27",
+      "index": "R99p",
+      "value": 0
+    },
+    {
+      "id": 9,
+      "date": "2013-10-27",
+      "index": "Rtotal",
+      "value": 0
+    },
+    {
+      "id": 9,
+      "date": "2013-10-27",
+      "index": "SDII",
+      "value": 0
+    },
+    {
+      "id": 9,
+      "date": "2013-11-03",
+      "index": "MLDS",
+      "value": 7
+    },
+    {
+      "id": 9,
+      "date": "2013-11-03",
+      "index": "MLWS",
+      "value": 0
+    },
+    {
+      "id": 9,
+      "date": "2013-11-03",
+      "index": "R10mm",
+      "value": 0
+    },
+    {
+      "id": 9,
+      "date": "2013-11-03",
+      "index": "R20mm",
+      "value": 0
+    },
+    {
+      "id": 9,
+      "date": "2013-11-03",
+      "index": "Rx1day",
+      "value": 0
+    },
+    {
+      "id": 9,
+      "date": "2013-11-03",
+      "index": "Rx5day",
+      "value": 0
+    },
+    {
+      "id": 9,
+      "date": "2013-11-03",
+      "index": "R95p",
+      "value": 0
+    },
+    {
+      "id": 9,
+      "date": "2013-11-03",
+      "index": "R99p",
+      "value": 0
+    },
+    {
+      "id": 9,
+      "date": "2013-11-03",
+      "index": "Rtotal",
+      "value": 0
+    },
+    {
+      "id": 9,
+      "date": "2013-11-03",
+      "index": "SDII",
+      "value": 0
+    },
+    {
+      "id": 10,
+      "date": "2013-10-27",
+      "index": "MLDS",
+      "value": 7
+    },
+    {
+      "id": 10,
+      "date": "2013-10-27",
+      "index": "MLWS",
+      "value": 0
+    },
+    {
+      "id": 10,
+      "date": "2013-10-27",
+      "index": "R10mm",
+      "value": 0
+    },
+    {
+      "id": 10,
+      "date": "2013-10-27",
+      "index": "R20mm",
+      "value": 0
+    },
+    {
+      "id": 10,
+      "date": "2013-10-27",
+      "index": "Rx1day",
+      "value": 0
+    },
+    {
+      "id": 10,
+      "date": "2013-10-27",
+      "index": "Rx5day",
+      "value": 0
+    },
+    {
+      "id": 10,
+      "date": "2013-10-27",
+      "index": "R95p",
+      "value": 0
+    },
+    {
+      "id": 10,
+      "date": "2013-10-27",
+      "index": "R99p",
+      "value": 0
+    },
+    {
+      "id": 10,
+      "date": "2013-10-27",
+      "index": "Rtotal",
+      "value": 0
+    },
+    {
+      "id": 10,
+      "date": "2013-10-27",
+      "index": "SDII",
+      "value": 0
+    },
+    {
+      "id": 10,
+      "date": "2013-11-03",
+      "index": "MLDS",
+      "value": 7
+    },
+    {
+      "id": 10,
+      "date": "2013-11-03",
+      "index": "MLWS",
+      "value": 0
+    },
+    {
+      "id": 10,
+      "date": "2013-11-03",
+      "index": "R10mm",
+      "value": 0
+    },
+    {
+      "id": 10,
+      "date": "2013-11-03",
+      "index": "R20mm",
+      "value": 0
+    },
+    {
+      "id": 10,
+      "date": "2013-11-03",
+      "index": "Rx1day",
+      "value": 0
+    },
+    {
+      "id": 10,
+      "date": "2013-11-03",
+      "index": "Rx5day",
+      "value": 0
+    },
+    {
+      "id": 10,
+      "date": "2013-11-03",
+      "index": "R95p",
+      "value": 0
+    },
+    {
+      "id": 10,
+      "date": "2013-11-03",
+      "index": "R99p",
+      "value": 0
+    },
+    {
+      "id": 10,
+      "date": "2013-11-03",
+      "index": "Rtotal",
+      "value": 0
+    },
+    {
+      "id": 10,
+      "date": "2013-11-03",
+      "index": "SDII",
+      "value": 0
+    }
+  ],
+  "ex_temp_array": [
+    {
+      "maxDT": 33.5,
+      "minDT": 33.1,
+      "maxNT": 8.4,
+      "minNT": 8.1,
+      "DTR": 25.1333333333333,
+      "SU": 9,
+      "TR": 0,
+      "CFD": 0,
+      "WSDI": 5,
+      "CSDI": 1,
+      "T10p": 8.18,
+      "T90p": 33.5
+    },
+    {
+      "maxDT": 34.9,
+      "minDT": 34.5,
+      "maxNT": 9.5,
+      "minNT": 9.1,
+      "DTR": 25.5,
+      "SU": 9,
+      "TR": 0,
+      "CFD": 0,
+      "WSDI": 6,
+      "CSDI": 1,
+      "T10p": 9.18,
+      "T90p": 34.9
+    },
+    {
+      "maxDT": 32,
+      "minDT": 31.6,
+      "maxNT": 8.5,
+      "minNT": 8.2,
+      "DTR": 23.4888888888889,
+      "SU": 9,
+      "TR": 0,
+      "CFD": 0,
+      "WSDI": 4,
+      "CSDI": 2,
+      "T10p": 8.2,
+      "T90p": 32
+    },
+    {
+      "maxDT": 27.7,
+      "minDT": 27,
+      "maxNT": 1.7,
+      "minNT": 1.5,
+      "DTR": 25.6222222222222,
+      "SU": 0,
+      "TR": 0,
+      "CFD": 0,
+      "WSDI": 1,
+      "CSDI": 2,
+      "T10p": 1.5,
+      "T90p": 27.54
+    },
+    {
+      "maxDT": 33,
+      "minDT": 32.2,
+      "maxNT": 6.1,
+      "minNT": 5.6,
+      "DTR": 26.6444444444444,
+      "SU": 9,
+      "TR": 0,
+      "CFD": 0,
+      "WSDI": 1,
+      "CSDI": 1,
+      "T10p": 5.68,
+      "T90p": 32.84
+    },
+    {
+      "maxDT": 27.8,
+      "minDT": 27,
+      "maxNT": 6.3,
+      "minNT": 5.9,
+      "DTR": 21.1777777777778,
+      "SU": 0,
+      "TR": 0,
+      "CFD": 0,
+      "WSDI": 1,
+      "CSDI": 2,
+      "T10p": 5.9,
+      "T90p": 27.64
+    },
+    {
+      "maxDT": 33,
+      "minDT": 32.2,
+      "maxNT": 6.1,
+      "minNT": 5.6,
+      "DTR": 26.6444444444444,
+      "SU": 9,
+      "TR": 0,
+      "CFD": 0,
+      "WSDI": 1,
+      "CSDI": 1,
+      "T10p": 5.68,
+      "T90p": 32.84
+    },
+    {
+      "maxDT": 32.2,
+      "minDT": 31.1,
+      "maxNT": 4.8,
+      "minNT": 4.5,
+      "DTR": 26.7444444444444,
+      "SU": 9,
+      "TR": 0,
+      "CFD": 0,
+      "WSDI": 1,
+      "CSDI": 1,
+      "T10p": 4.58,
+      "T90p": 31.96
+    },
+    {
+      "maxDT": 32.8,
+      "minDT": 31.6,
+      "maxNT": 4.6,
+      "minNT": 4.3,
+      "DTR": 27.6333333333333,
+      "SU": 9,
+      "TR": 0,
+      "CFD": 0,
+      "WSDI": 1,
+      "CSDI": 4,
+      "T10p": 4.3,
+      "T90p": 32.64
+    },
+    {
+      "maxDT": 28.9,
+      "minDT": 28.1,
+      "maxNT": 3.7,
+      "minNT": 2.7,
+      "DTR": 25.2555555555556,
+      "SU": 0,
+      "TR": 0,
+      "CFD": 0,
+      "WSDI": 1,
+      "CSDI": 2,
+      "T10p": 2.7,
+      "T90p": 28.74
+    }
+  ],
+  "ex_temp_array_ts": [
+    {
+      "id": 1,
+      "date": "2013-10-27",
+      "index": "maxDT",
+      "value": 33.5
+    },
+    {
+      "id": 1,
+      "date": "2013-10-27",
+      "index": "minDT",
+      "value": 33.1
+    },
+    {
+      "id": 1,
+      "date": "2013-10-27",
+      "index": "maxNT",
+      "value": 8.3
+    },
+    {
+      "id": 1,
+      "date": "2013-10-27",
+      "index": "minNT",
+      "value": 8.1
+    },
+    {
+      "id": 1,
+      "date": "2013-10-27",
+      "index": "DTR",
+      "value": 25.1
+    },
+    {
+      "id": 1,
+      "date": "2013-10-27",
+      "index": "SU",
+      "value": 4
+    },
+    {
+      "id": 1,
+      "date": "2013-10-27",
+      "index": "TR",
+      "value": 0
+    },
+    {
+      "id": 1,
+      "date": "2013-10-27",
+      "index": "CFD",
+      "value": 0
+    },
+    {
+      "id": 1,
+      "date": "2013-10-27",
+      "index": "WSDI",
+      "value": 1
+    },
+    {
+      "id": 1,
+      "date": "2013-10-27",
+      "index": "CSDI",
+      "value": 1
+    },
+    {
+      "id": 1,
+      "date": "2013-10-27",
+      "index": "T10p",
+      "value": 8.13
+    },
+    {
+      "id": 1,
+      "date": "2013-10-27",
+      "index": "T90p",
+      "value": 33.47
+    },
+    {
+      "id": 1,
+      "date": "2013-10-31",
+      "index": "maxDT",
+      "value": 33.5
+    },
+    {
+      "id": 1,
+      "date": "2013-10-31",
+      "index": "minDT",
+      "value": 33.5
+    },
+    {
+      "id": 1,
+      "date": "2013-10-31",
+      "index": "maxNT",
+      "value": 8.3
+    },
+    {
+      "id": 1,
+      "date": "2013-10-31",
+      "index": "minNT",
+      "value": 8.3
+    },
+    {
+      "id": 1,
+      "date": "2013-10-31",
+      "index": "DTR",
+      "value": 25.2
+    },
+    {
+      "id": 1,
+      "date": "2013-10-31",
+      "index": "SU",
+      "value": 4
+    },
+    {
+      "id": 1,
+      "date": "2013-10-31",
+      "index": "TR",
+      "value": 0
+    },
+    {
+      "id": 1,
+      "date": "2013-10-31",
+      "index": "CFD",
+      "value": 0
+    },
+    {
+      "id": 1,
+      "date": "2013-10-31",
+      "index": "WSDI",
+      "value": 4
+    },
+    {
+      "id": 1,
+      "date": "2013-10-31",
+      "index": "CSDI",
+      "value": 4
+    },
+    {
+      "id": 1,
+      "date": "2013-10-31",
+      "index": "T10p",
+      "value": 8.3
+    },
+    {
+      "id": 1,
+      "date": "2013-10-31",
+      "index": "T90p",
+      "value": 33.5
+    },
+    {
+      "id": 1,
+      "date": "2013-11-04",
+      "index": "maxDT",
+      "value": 33.4
+    },
+    {
+      "id": 1,
+      "date": "2013-11-04",
+      "index": "minDT",
+      "value": 33.4
+    },
+    {
+      "id": 1,
+      "date": "2013-11-04",
+      "index": "maxNT",
+      "value": 8.4
+    },
+    {
+      "id": 1,
+      "date": "2013-11-04",
+      "index": "minNT",
+      "value": 8.4
+    },
+    {
+      "id": 1,
+      "date": "2013-11-04",
+      "index": "DTR",
+      "value": 25
+    },
+    {
+      "id": 1,
+      "date": "2013-11-04",
+      "index": "SU",
+      "value": 4
+    },
+    {
+      "id": 1,
+      "date": "2013-11-04",
+      "index": "TR",
+      "value": 0
+    },
+    {
+      "id": 1,
+      "date": "2013-11-04",
+      "index": "CFD",
+      "value": 0
+    },
+    {
+      "id": 1,
+      "date": "2013-11-04",
+      "index": "WSDI",
+      "value": 4
+    },
+    {
+      "id": 1,
+      "date": "2013-11-04",
+      "index": "CSDI",
+      "value": 4
+    },
+    {
+      "id": 1,
+      "date": "2013-11-04",
+      "index": "T10p",
+      "value": 8.4
+    },
+    {
+      "id": 1,
+      "date": "2013-11-04",
+      "index": "T90p",
+      "value": 33.4
+    },
+    {
+      "id": 2,
+      "date": "2013-10-27",
+      "index": "maxDT",
+      "value": 34.9
+    },
+    {
+      "id": 2,
+      "date": "2013-10-27",
+      "index": "minDT",
+      "value": 34.5
+    },
+    {
+      "id": 2,
+      "date": "2013-10-27",
+      "index": "maxNT",
+      "value": 9.5
+    },
+    {
+      "id": 2,
+      "date": "2013-10-27",
+      "index": "minNT",
+      "value": 9.3
+    },
+    {
+      "id": 2,
+      "date": "2013-10-27",
+      "index": "DTR",
+      "value": 25.325
+    },
+    {
+      "id": 2,
+      "date": "2013-10-27",
+      "index": "SU",
+      "value": 4
+    },
+    {
+      "id": 2,
+      "date": "2013-10-27",
+      "index": "TR",
+      "value": 0
+    },
+    {
+      "id": 2,
+      "date": "2013-10-27",
+      "index": "CFD",
+      "value": 0
+    },
+    {
+      "id": 2,
+      "date": "2013-10-27",
+      "index": "WSDI",
+      "value": 1
+    },
+    {
+      "id": 2,
+      "date": "2013-10-27",
+      "index": "CSDI",
+      "value": 2
+    },
+    {
+      "id": 2,
+      "date": "2013-10-27",
+      "index": "T10p",
+      "value": 9.3
+    },
+    {
+      "id": 2,
+      "date": "2013-10-27",
+      "index": "T90p",
+      "value": 34.87
+    },
+    {
+      "id": 2,
+      "date": "2013-10-31",
+      "index": "maxDT",
+      "value": 34.9
+    },
+    {
+      "id": 2,
+      "date": "2013-10-31",
+      "index": "minDT",
+      "value": 34.9
+    },
+    {
+      "id": 2,
+      "date": "2013-10-31",
+      "index": "maxNT",
+      "value": 9.4
+    },
+    {
+      "id": 2,
+      "date": "2013-10-31",
+      "index": "minNT",
+      "value": 9.2
+    },
+    {
+      "id": 2,
+      "date": "2013-10-31",
+      "index": "DTR",
+      "value": 25.6
+    },
+    {
+      "id": 2,
+      "date": "2013-10-31",
+      "index": "SU",
+      "value": 4
+    },
+    {
+      "id": 2,
+      "date": "2013-10-31",
+      "index": "TR",
+      "value": 0
+    },
+    {
+      "id": 2,
+      "date": "2013-10-31",
+      "index": "CFD",
+      "value": 0
+    },
+    {
+      "id": 2,
+      "date": "2013-10-31",
+      "index": "WSDI",
+      "value": 4
+    },
+    {
+      "id": 2,
+      "date": "2013-10-31",
+      "index": "CSDI",
+      "value": 1
+    },
+    {
+      "id": 2,
+      "date": "2013-10-31",
+      "index": "T10p",
+      "value": 9.23
+    },
+    {
+      "id": 2,
+      "date": "2013-10-31",
+      "index": "T90p",
+      "value": 34.9
+    },
+    {
+      "id": 2,
+      "date": "2013-11-04",
+      "index": "maxDT",
+      "value": 34.9
+    },
+    {
+      "id": 2,
+      "date": "2013-11-04",
+      "index": "minDT",
+      "value": 34.8
+    },
+    {
+      "id": 2,
+      "date": "2013-11-04",
+      "index": "maxNT",
+      "value": 9.1
+    },
+    {
+      "id": 2,
+      "date": "2013-11-04",
+      "index": "minNT",
+      "value": 8.9
+    },
+    {
+      "id": 2,
+      "date": "2013-11-04",
+      "index": "DTR",
+      "value": 25.825
+    },
+    {
+      "id": 2,
+      "date": "2013-11-04",
+      "index": "SU",
+      "value": 4
+    },
+    {
+      "id": 2,
+      "date": "2013-11-04",
+      "index": "TR",
+      "value": 0
+    },
+    {
+      "id": 2,
+      "date": "2013-11-04",
+      "index": "CFD",
+      "value": 0
+    },
+    {
+      "id": 2,
+      "date": "2013-11-04",
+      "index": "WSDI",
+      "value": 1
+    },
+    {
+      "id": 2,
+      "date": "2013-11-04",
+      "index": "CSDI",
+      "value": 1
+    },
+    {
+      "id": 2,
+      "date": "2013-11-04",
+      "index": "T10p",
+      "value": 8.93
+    },
+    {
+      "id": 2,
+      "date": "2013-11-04",
+      "index": "T90p",
+      "value": 34.87
+    },
+    {
+      "id": 3,
+      "date": "2013-10-27",
+      "index": "maxDT",
+      "value": 31.9
+    },
+    {
+      "id": 3,
+      "date": "2013-10-27",
+      "index": "minDT",
+      "value": 31.6
+    },
+    {
+      "id": 3,
+      "date": "2013-10-27",
+      "index": "maxNT",
+      "value": 8.5
+    },
+    {
+      "id": 3,
+      "date": "2013-10-27",
+      "index": "minNT",
+      "value": 8.5
+    },
+    {
+      "id": 3,
+      "date": "2013-10-27",
+      "index": "DTR",
+      "value": 23.25
+    },
+    {
+      "id": 3,
+      "date": "2013-10-27",
+      "index": "SU",
+      "value": 4
+    },
+    {
+      "id": 3,
+      "date": "2013-10-27",
+      "index": "TR",
+      "value": 0
+    },
+    {
+      "id": 3,
+      "date": "2013-10-27",
+      "index": "CFD",
+      "value": 0
+    },
+    {
+      "id": 3,
+      "date": "2013-10-27",
+      "index": "WSDI",
+      "value": 1
+    },
+    {
+      "id": 3,
+      "date": "2013-10-27",
+      "index": "CSDI",
+      "value": 4
+    },
+    {
+      "id": 3,
+      "date": "2013-10-27",
+      "index": "T10p",
+      "value": 8.5
+    },
+    {
+      "id": 3,
+      "date": "2013-10-27",
+      "index": "T90p",
+      "value": 31.87
+    },
+    {
+      "id": 3,
+      "date": "2013-10-31",
+      "index": "maxDT",
+      "value": 32
+    },
+    {
+      "id": 3,
+      "date": "2013-10-31",
+      "index": "minDT",
+      "value": 31.9
+    },
+    {
+      "id": 3,
+      "date": "2013-10-31",
+      "index": "maxNT",
+      "value": 8.4
+    },
+    {
+      "id": 3,
+      "date": "2013-10-31",
+      "index": "minNT",
+      "value": 8.2
+    },
+    {
+      "id": 3,
+      "date": "2013-10-31",
+      "index": "DTR",
+      "value": 23.65
+    },
+    {
+      "id": 3,
+      "date": "2013-10-31",
+      "index": "SU",
+      "value": 4
+    },
+    {
+      "id": 3,
+      "date": "2013-10-31",
+      "index": "TR",
+      "value": 0
+    },
+    {
+      "id": 3,
+      "date": "2013-10-31",
+      "index": "CFD",
+      "value": 0
+    },
+    {
+      "id": 3,
+      "date": "2013-10-31",
+      "index": "WSDI",
+      "value": 3
+    },
+    {
+      "id": 3,
+      "date": "2013-10-31",
+      "index": "CSDI",
+      "value": 1
+    },
+    {
+      "id": 3,
+      "date": "2013-10-31",
+      "index": "T10p",
+      "value": 8.23
+    },
+    {
+      "id": 3,
+      "date": "2013-10-31",
+      "index": "T90p",
+      "value": 32
+    },
+    {
+      "id": 3,
+      "date": "2013-11-04",
+      "index": "maxDT",
+      "value": 32
+    },
+    {
+      "id": 3,
+      "date": "2013-11-04",
+      "index": "minDT",
+      "value": 32
+    },
+    {
+      "id": 3,
+      "date": "2013-11-04",
+      "index": "maxNT",
+      "value": 8.2
+    },
+    {
+      "id": 3,
+      "date": "2013-11-04",
+      "index": "minNT",
+      "value": 8
+    },
+    {
+      "id": 3,
+      "date": "2013-11-04",
+      "index": "DTR",
+      "value": 23.9
+    },
+    {
+      "id": 3,
+      "date": "2013-11-04",
+      "index": "SU",
+      "value": 4
+    },
+    {
+      "id": 3,
+      "date": "2013-11-04",
+      "index": "TR",
+      "value": 0
+    },
+    {
+      "id": 3,
+      "date": "2013-11-04",
+      "index": "CFD",
+      "value": 0
+    },
+    {
+      "id": 3,
+      "date": "2013-11-04",
+      "index": "WSDI",
+      "value": 4
+    },
+    {
+      "id": 3,
+      "date": "2013-11-04",
+      "index": "CSDI",
+      "value": 1
+    },
+    {
+      "id": 3,
+      "date": "2013-11-04",
+      "index": "T10p",
+      "value": 8.03
+    },
+    {
+      "id": 3,
+      "date": "2013-11-04",
+      "index": "T90p",
+      "value": 32
+    },
+    {
+      "id": 4,
+      "date": "2013-10-27",
+      "index": "maxDT",
+      "value": 27.7
+    },
+    {
+      "id": 4,
+      "date": "2013-10-27",
+      "index": "minDT",
+      "value": 27.2
+    },
+    {
+      "id": 4,
+      "date": "2013-10-27",
+      "index": "maxNT",
+      "value": 1.6
+    },
+    {
+      "id": 4,
+      "date": "2013-10-27",
+      "index": "minNT",
+      "value": 1.5
+    },
+    {
+      "id": 4,
+      "date": "2013-10-27",
+      "index": "DTR",
+      "value": 25.9
+    },
+    {
+      "id": 4,
+      "date": "2013-10-27",
+      "index": "SU",
+      "value": 0
+    },
+    {
+      "id": 4,
+      "date": "2013-10-27",
+      "index": "TR",
+      "value": 0
+    },
+    {
+      "id": 4,
+      "date": "2013-10-27",
+      "index": "CFD",
+      "value": 0
+    },
+    {
+      "id": 4,
+      "date": "2013-10-27",
+      "index": "WSDI",
+      "value": 1
+    },
+    {
+      "id": 4,
+      "date": "2013-10-27",
+      "index": "CSDI",
+      "value": 2
+    },
+    {
+      "id": 4,
+      "date": "2013-10-27",
+      "index": "T10p",
+      "value": 1.5
+    },
+    {
+      "id": 4,
+      "date": "2013-10-27",
+      "index": "T90p",
+      "value": 27.64
+    },
+    {
+      "id": 4,
+      "date": "2013-10-31",
+      "index": "maxDT",
+      "value": 27.1
+    },
+    {
+      "id": 4,
+      "date": "2013-10-31",
+      "index": "minDT",
+      "value": 27
+    },
+    {
+      "id": 4,
+      "date": "2013-10-31",
+      "index": "maxNT",
+      "value": 1.7
+    },
+    {
+      "id": 4,
+      "date": "2013-10-31",
+      "index": "minNT",
+      "value": 1.6
+    },
+    {
+      "id": 4,
+      "date": "2013-10-31",
+      "index": "DTR",
+      "value": 25.425
+    },
+    {
+      "id": 4,
+      "date": "2013-10-31",
+      "index": "SU",
+      "value": 0
+    },
+    {
+      "id": 4,
+      "date": "2013-10-31",
+      "index": "TR",
+      "value": 0
+    },
+    {
+      "id": 4,
+      "date": "2013-10-31",
+      "index": "CFD",
+      "value": 0
+    },
+    {
+      "id": 4,
+      "date": "2013-10-31",
+      "index": "WSDI",
+      "value": 3
+    },
+    {
+      "id": 4,
+      "date": "2013-10-31",
+      "index": "CSDI",
+      "value": 2
+    },
+    {
+      "id": 4,
+      "date": "2013-10-31",
+      "index": "T10p",
+      "value": 1.6
+    },
+    {
+      "id": 4,
+      "date": "2013-10-31",
+      "index": "T90p",
+      "value": 27.1
+    },
+    {
+      "id": 4,
+      "date": "2013-11-04",
+      "index": "maxDT",
+      "value": 27
+    },
+    {
+      "id": 4,
+      "date": "2013-11-04",
+      "index": "minDT",
+      "value": 26.9
+    },
+    {
+      "id": 4,
+      "date": "2013-11-04",
+      "index": "maxNT",
+      "value": 1.9
+    },
+    {
+      "id": 4,
+      "date": "2013-11-04",
+      "index": "minNT",
+      "value": 1.7
+    },
+    {
+      "id": 4,
+      "date": "2013-11-04",
+      "index": "DTR",
+      "value": 25.15
+    },
+    {
+      "id": 4,
+      "date": "2013-11-04",
+      "index": "SU",
+      "value": 0
+    },
+    {
+      "id": 4,
+      "date": "2013-11-04",
+      "index": "TR",
+      "value": 0
+    },
+    {
+      "id": 4,
+      "date": "2013-11-04",
+      "index": "CFD",
+      "value": 0
+    },
+    {
+      "id": 4,
+      "date": "2013-11-04",
+      "index": "WSDI",
+      "value": 2
+    },
+    {
+      "id": 4,
+      "date": "2013-11-04",
+      "index": "CSDI",
+      "value": 1
+    },
+    {
+      "id": 4,
+      "date": "2013-11-04",
+      "index": "T10p",
+      "value": 1.73
+    },
+    {
+      "id": 4,
+      "date": "2013-11-04",
+      "index": "T90p",
+      "value": 27
+    },
+    {
+      "id": 5,
+      "date": "2013-10-27",
+      "index": "maxDT",
+      "value": 33
+    },
+    {
+      "id": 5,
+      "date": "2013-10-27",
+      "index": "minDT",
+      "value": 32.4
+    },
+    {
+      "id": 5,
+      "date": "2013-10-27",
+      "index": "maxNT",
+      "value": 5.7
+    },
+    {
+      "id": 5,
+      "date": "2013-10-27",
+      "index": "minNT",
+      "value": 5.6
+    },
+    {
+      "id": 5,
+      "date": "2013-10-27",
+      "index": "DTR",
+      "value": 27.025
+    },
+    {
+      "id": 5,
+      "date": "2013-10-27",
+      "index": "SU",
+      "value": 4
+    },
+    {
+      "id": 5,
+      "date": "2013-10-27",
+      "index": "TR",
+      "value": 0
+    },
+    {
+      "id": 5,
+      "date": "2013-10-27",
+      "index": "CFD",
+      "value": 0
+    },
+    {
+      "id": 5,
+      "date": "2013-10-27",
+      "index": "WSDI",
+      "value": 1
+    },
+    {
+      "id": 5,
+      "date": "2013-10-27",
+      "index": "CSDI",
+      "value": 1
+    },
+    {
+      "id": 5,
+      "date": "2013-10-27",
+      "index": "T10p",
+      "value": 5.63
+    },
+    {
+      "id": 5,
+      "date": "2013-10-27",
+      "index": "T90p",
+      "value": 32.94
+    },
+    {
+      "id": 5,
+      "date": "2013-10-31",
+      "index": "maxDT",
+      "value": 32.4
+    },
+    {
+      "id": 5,
+      "date": "2013-10-31",
+      "index": "minDT",
+      "value": 32.2
+    },
+    {
+      "id": 5,
+      "date": "2013-10-31",
+      "index": "maxNT",
+      "value": 6
+    },
+    {
+      "id": 5,
+      "date": "2013-10-31",
+      "index": "minNT",
+      "value": 5.8
+    },
+    {
+      "id": 5,
+      "date": "2013-10-31",
+      "index": "DTR",
+      "value": 26.4
+    },
+    {
+      "id": 5,
+      "date": "2013-10-31",
+      "index": "SU",
+      "value": 4
+    },
+    {
+      "id": 5,
+      "date": "2013-10-31",
+      "index": "TR",
+      "value": 0
+    },
+    {
+      "id": 5,
+      "date": "2013-10-31",
+      "index": "CFD",
+      "value": 0
+    },
+    {
+      "id": 5,
+      "date": "2013-10-31",
+      "index": "WSDI",
+      "value": 1
+    },
+    {
+      "id": 5,
+      "date": "2013-10-31",
+      "index": "CSDI",
+      "value": 1
+    },
+    {
+      "id": 5,
+      "date": "2013-10-31",
+      "index": "T10p",
+      "value": 5.83
+    },
+    {
+      "id": 5,
+      "date": "2013-10-31",
+      "index": "T90p",
+      "value": 32.37
+    },
+    {
+      "id": 5,
+      "date": "2013-11-04",
+      "index": "maxDT",
+      "value": 32.2
+    },
+    {
+      "id": 5,
+      "date": "2013-11-04",
+      "index": "minDT",
+      "value": 32.1
+    },
+    {
+      "id": 5,
+      "date": "2013-11-04",
+      "index": "maxNT",
+      "value": 6.3
+    },
+    {
+      "id": 5,
+      "date": "2013-11-04",
+      "index": "minNT",
+      "value": 6.1
+    },
+    {
+      "id": 5,
+      "date": "2013-11-04",
+      "index": "DTR",
+      "value": 25.925
+    },
+    {
+      "id": 5,
+      "date": "2013-11-04",
+      "index": "SU",
+      "value": 4
+    },
+    {
+      "id": 5,
+      "date": "2013-11-04",
+      "index": "TR",
+      "value": 0
+    },
+    {
+      "id": 5,
+      "date": "2013-11-04",
+      "index": "CFD",
+      "value": 0
+    },
+    {
+      "id": 5,
+      "date": "2013-11-04",
+      "index": "WSDI",
+      "value": 1
+    },
+    {
+      "id": 5,
+      "date": "2013-11-04",
+      "index": "CSDI",
+      "value": 1
+    },
+    {
+      "id": 5,
+      "date": "2013-11-04",
+      "index": "T10p",
+      "value": 6.13
+    },
+    {
+      "id": 5,
+      "date": "2013-11-04",
+      "index": "T90p",
+      "value": 32.17
+    },
+    {
+      "id": 6,
+      "date": "2013-10-27",
+      "index": "maxDT",
+      "value": 27.8
+    },
+    {
+      "id": 6,
+      "date": "2013-10-27",
+      "index": "minDT",
+      "value": 27.3
+    },
+    {
+      "id": 6,
+      "date": "2013-10-27",
+      "index": "maxNT",
+      "value": 6.1
+    },
+    {
+      "id": 6,
+      "date": "2013-10-27",
+      "index": "minNT",
+      "value": 5.9
+    },
+    {
+      "id": 6,
+      "date": "2013-10-27",
+      "index": "DTR",
+      "value": 21.55
+    },
+    {
+      "id": 6,
+      "date": "2013-10-27",
+      "index": "SU",
+      "value": 0
+    },
+    {
+      "id": 6,
+      "date": "2013-10-27",
+      "index": "TR",
+      "value": 0
+    },
+    {
+      "id": 6,
+      "date": "2013-10-27",
+      "index": "CFD",
+      "value": 0
+    },
+    {
+      "id": 6,
+      "date": "2013-10-27",
+      "index": "WSDI",
+      "value": 1
+    },
+    {
+      "id": 6,
+      "date": "2013-10-27",
+      "index": "CSDI",
+      "value": 2
+    },
+    {
+      "id": 6,
+      "date": "2013-10-27",
+      "index": "T10p",
+      "value": 5.9
+    },
+    {
+      "id": 6,
+      "date": "2013-10-27",
+      "index": "T90p",
+      "value": 27.74
+    },
+    {
+      "id": 6,
+      "date": "2013-10-31",
+      "index": "maxDT",
+      "value": 27.2
+    },
+    {
+      "id": 6,
+      "date": "2013-10-31",
+      "index": "minDT",
+      "value": 27.1
+    },
+    {
+      "id": 6,
+      "date": "2013-10-31",
+      "index": "maxNT",
+      "value": 6.3
+    },
+    {
+      "id": 6,
+      "date": "2013-10-31",
+      "index": "minNT",
+      "value": 6.1
+    },
+    {
+      "id": 6,
+      "date": "2013-10-31",
+      "index": "DTR",
+      "value": 20.925
+    },
+    {
+      "id": 6,
+      "date": "2013-10-31",
+      "index": "SU",
+      "value": 0
+    },
+    {
+      "id": 6,
+      "date": "2013-10-31",
+      "index": "TR",
+      "value": 0
+    },
+    {
+      "id": 6,
+      "date": "2013-10-31",
+      "index": "CFD",
+      "value": 0
+    },
+    {
+      "id": 6,
+      "date": "2013-10-31",
+      "index": "WSDI",
+      "value": 1
+    },
+    {
+      "id": 6,
+      "date": "2013-10-31",
+      "index": "CSDI",
+      "value": 1
+    },
+    {
+      "id": 6,
+      "date": "2013-10-31",
+      "index": "T10p",
+      "value": 6.13
+    },
+    {
+      "id": 6,
+      "date": "2013-10-31",
+      "index": "T90p",
+      "value": 27.17
+    },
+    {
+      "id": 6,
+      "date": "2013-11-04",
+      "index": "maxDT",
+      "value": 27
+    },
+    {
+      "id": 6,
+      "date": "2013-11-04",
+      "index": "minDT",
+      "value": 26.9
+    },
+    {
+      "id": 6,
+      "date": "2013-11-04",
+      "index": "maxNT",
+      "value": 6.5
+    },
+    {
+      "id": 6,
+      "date": "2013-11-04",
+      "index": "minNT",
+      "value": 6.3
+    },
+    {
+      "id": 6,
+      "date": "2013-11-04",
+      "index": "DTR",
+      "value": 20.55
+    },
+    {
+      "id": 6,
+      "date": "2013-11-04",
+      "index": "SU",
+      "value": 0
+    },
+    {
+      "id": 6,
+      "date": "2013-11-04",
+      "index": "TR",
+      "value": 0
+    },
+    {
+      "id": 6,
+      "date": "2013-11-04",
+      "index": "CFD",
+      "value": 0
+    },
+    {
+      "id": 6,
+      "date": "2013-11-04",
+      "index": "WSDI",
+      "value": 2
+    },
+    {
+      "id": 6,
+      "date": "2013-11-04",
+      "index": "CSDI",
+      "value": 1
+    },
+    {
+      "id": 6,
+      "date": "2013-11-04",
+      "index": "T10p",
+      "value": 6.33
+    },
+    {
+      "id": 6,
+      "date": "2013-11-04",
+      "index": "T90p",
+      "value": 27
+    },
+    {
+      "id": 7,
+      "date": "2013-10-27",
+      "index": "maxDT",
+      "value": 33
+    },
+    {
+      "id": 7,
+      "date": "2013-10-27",
+      "index": "minDT",
+      "value": 32.4
+    },
+    {
+      "id": 7,
+      "date": "2013-10-27",
+      "index": "maxNT",
+      "value": 5.7
+    },
+    {
+      "id": 7,
+      "date": "2013-10-27",
+      "index": "minNT",
+      "value": 5.6
+    },
+    {
+      "id": 7,
+      "date": "2013-10-27",
+      "index": "DTR",
+      "value": 27.025
+    },
+    {
+      "id": 7,
+      "date": "2013-10-27",
+      "index": "SU",
+      "value": 4
+    },
+    {
+      "id": 7,
+      "date": "2013-10-27",
+      "index": "TR",
+      "value": 0
+    },
+    {
+      "id": 7,
+      "date": "2013-10-27",
+      "index": "CFD",
+      "value": 0
+    },
+    {
+      "id": 7,
+      "date": "2013-10-27",
+      "index": "WSDI",
+      "value": 1
+    },
+    {
+      "id": 7,
+      "date": "2013-10-27",
+      "index": "CSDI",
+      "value": 1
+    },
+    {
+      "id": 7,
+      "date": "2013-10-27",
+      "index": "T10p",
+      "value": 5.63
+    },
+    {
+      "id": 7,
+      "date": "2013-10-27",
+      "index": "T90p",
+      "value": 32.94
+    },
+    {
+      "id": 7,
+      "date": "2013-10-31",
+      "index": "maxDT",
+      "value": 32.4
+    },
+    {
+      "id": 7,
+      "date": "2013-10-31",
+      "index": "minDT",
+      "value": 32.2
+    },
+    {
+      "id": 7,
+      "date": "2013-10-31",
+      "index": "maxNT",
+      "value": 6
+    },
+    {
+      "id": 7,
+      "date": "2013-10-31",
+      "index": "minNT",
+      "value": 5.8
+    },
+    {
+      "id": 7,
+      "date": "2013-10-31",
+      "index": "DTR",
+      "value": 26.4
+    },
+    {
+      "id": 7,
+      "date": "2013-10-31",
+      "index": "SU",
+      "value": 4
+    },
+    {
+      "id": 7,
+      "date": "2013-10-31",
+      "index": "TR",
+      "value": 0
+    },
+    {
+      "id": 7,
+      "date": "2013-10-31",
+      "index": "CFD",
+      "value": 0
+    },
+    {
+      "id": 7,
+      "date": "2013-10-31",
+      "index": "WSDI",
+      "value": 1
+    },
+    {
+      "id": 7,
+      "date": "2013-10-31",
+      "index": "CSDI",
+      "value": 1
+    },
+    {
+      "id": 7,
+      "date": "2013-10-31",
+      "index": "T10p",
+      "value": 5.83
+    },
+    {
+      "id": 7,
+      "date": "2013-10-31",
+      "index": "T90p",
+      "value": 32.37
+    },
+    {
+      "id": 7,
+      "date": "2013-11-04",
+      "index": "maxDT",
+      "value": 32.2
+    },
+    {
+      "id": 7,
+      "date": "2013-11-04",
+      "index": "minDT",
+      "value": 32.1
+    },
+    {
+      "id": 7,
+      "date": "2013-11-04",
+      "index": "maxNT",
+      "value": 6.3
+    },
+    {
+      "id": 7,
+      "date": "2013-11-04",
+      "index": "minNT",
+      "value": 6.1
+    },
+    {
+      "id": 7,
+      "date": "2013-11-04",
+      "index": "DTR",
+      "value": 25.925
+    },
+    {
+      "id": 7,
+      "date": "2013-11-04",
+      "index": "SU",
+      "value": 4
+    },
+    {
+      "id": 7,
+      "date": "2013-11-04",
+      "index": "TR",
+      "value": 0
+    },
+    {
+      "id": 7,
+      "date": "2013-11-04",
+      "index": "CFD",
+      "value": 0
+    },
+    {
+      "id": 7,
+      "date": "2013-11-04",
+      "index": "WSDI",
+      "value": 1
+    },
+    {
+      "id": 7,
+      "date": "2013-11-04",
+      "index": "CSDI",
+      "value": 1
+    },
+    {
+      "id": 7,
+      "date": "2013-11-04",
+      "index": "T10p",
+      "value": 6.13
+    },
+    {
+      "id": 7,
+      "date": "2013-11-04",
+      "index": "T90p",
+      "value": 32.17
+    },
+    {
+      "id": 8,
+      "date": "2013-10-27",
+      "index": "maxDT",
+      "value": 32.2
+    },
+    {
+      "id": 8,
+      "date": "2013-10-27",
+      "index": "minDT",
+      "value": 31.3
+    },
+    {
+      "id": 8,
+      "date": "2013-10-27",
+      "index": "maxNT",
+      "value": 4.7
+    },
+    {
+      "id": 8,
+      "date": "2013-10-27",
+      "index": "minNT",
+      "value": 4.5
+    },
+    {
+      "id": 8,
+      "date": "2013-10-27",
+      "index": "DTR",
+      "value": 27.15
+    },
+    {
+      "id": 8,
+      "date": "2013-10-27",
+      "index": "SU",
+      "value": 4
+    },
+    {
+      "id": 8,
+      "date": "2013-10-27",
+      "index": "TR",
+      "value": 0
+    },
+    {
+      "id": 8,
+      "date": "2013-10-27",
+      "index": "CFD",
+      "value": 0
+    },
+    {
+      "id": 8,
+      "date": "2013-10-27",
+      "index": "WSDI",
+      "value": 1
+    },
+    {
+      "id": 8,
+      "date": "2013-10-27",
+      "index": "CSDI",
+      "value": 1
+    },
+    {
+      "id": 8,
+      "date": "2013-10-27",
+      "index": "T10p",
+      "value": 4.53
+    },
+    {
+      "id": 8,
+      "date": "2013-10-27",
+      "index": "T90p",
+      "value": 32.11
+    },
+    {
+      "id": 8,
+      "date": "2013-10-31",
+      "index": "maxDT",
+      "value": 31.2
+    },
+    {
+      "id": 8,
+      "date": "2013-10-31",
+      "index": "minDT",
+      "value": 31.1
+    },
+    {
+      "id": 8,
+      "date": "2013-10-31",
+      "index": "maxNT",
+      "value": 4.7
+    },
+    {
+      "id": 8,
+      "date": "2013-10-31",
+      "index": "minNT",
+      "value": 4.7
+    },
+    {
+      "id": 8,
+      "date": "2013-10-31",
+      "index": "DTR",
+      "value": 26.45
+    },
+    {
+      "id": 8,
+      "date": "2013-10-31",
+      "index": "SU",
+      "value": 4
+    },
+    {
+      "id": 8,
+      "date": "2013-10-31",
+      "index": "TR",
+      "value": 0
+    },
+    {
+      "id": 8,
+      "date": "2013-10-31",
+      "index": "CFD",
+      "value": 0
+    },
+    {
+      "id": 8,
+      "date": "2013-10-31",
+      "index": "WSDI",
+      "value": 2
+    },
+    {
+      "id": 8,
+      "date": "2013-10-31",
+      "index": "CSDI",
+      "value": 4
+    },
+    {
+      "id": 8,
+      "date": "2013-10-31",
+      "index": "T10p",
+      "value": 4.7
+    },
+    {
+      "id": 8,
+      "date": "2013-10-31",
+      "index": "T90p",
+      "value": 31.2
+    },
+    {
+      "id": 8,
+      "date": "2013-11-04",
+      "index": "maxDT",
+      "value": 31.1
+    },
+    {
+      "id": 8,
+      "date": "2013-11-04",
+      "index": "minDT",
+      "value": 31
+    },
+    {
+      "id": 8,
+      "date": "2013-11-04",
+      "index": "maxNT",
+      "value": 4.8
+    },
+    {
+      "id": 8,
+      "date": "2013-11-04",
+      "index": "minNT",
+      "value": 4.8
+    },
+    {
+      "id": 8,
+      "date": "2013-11-04",
+      "index": "DTR",
+      "value": 26.275
+    },
+    {
+      "id": 8,
+      "date": "2013-11-04",
+      "index": "SU",
+      "value": 4
+    },
+    {
+      "id": 8,
+      "date": "2013-11-04",
+      "index": "TR",
+      "value": 0
+    },
+    {
+      "id": 8,
+      "date": "2013-11-04",
+      "index": "CFD",
+      "value": 0
+    },
+    {
+      "id": 8,
+      "date": "2013-11-04",
+      "index": "WSDI",
+      "value": 3
+    },
+    {
+      "id": 8,
+      "date": "2013-11-04",
+      "index": "CSDI",
+      "value": 4
+    },
+    {
+      "id": 8,
+      "date": "2013-11-04",
+      "index": "T10p",
+      "value": 4.8
+    },
+    {
+      "id": 8,
+      "date": "2013-11-04",
+      "index": "T90p",
+      "value": 31.1
+    },
+    {
+      "id": 9,
+      "date": "2013-10-27",
+      "index": "maxDT",
+      "value": 32.8
+    },
+    {
+      "id": 9,
+      "date": "2013-10-27",
+      "index": "minDT",
+      "value": 32
+    },
+    {
+      "id": 9,
+      "date": "2013-10-27",
+      "index": "maxNT",
+      "value": 4.3
+    },
+    {
+      "id": 9,
+      "date": "2013-10-27",
+      "index": "minNT",
+      "value": 4.3
+    },
+    {
+      "id": 9,
+      "date": "2013-10-27",
+      "index": "DTR",
+      "value": 28.125
+    },
+    {
+      "id": 9,
+      "date": "2013-10-27",
+      "index": "SU",
+      "value": 4
+    },
+    {
+      "id": 9,
+      "date": "2013-10-27",
+      "index": "TR",
+      "value": 0
+    },
+    {
+      "id": 9,
+      "date": "2013-10-27",
+      "index": "CFD",
+      "value": 0
+    },
+    {
+      "id": 9,
+      "date": "2013-10-27",
+      "index": "WSDI",
+      "value": 1
+    },
+    {
+      "id": 9,
+      "date": "2013-10-27",
+      "index": "CSDI",
+      "value": 4
+    },
+    {
+      "id": 9,
+      "date": "2013-10-27",
+      "index": "T10p",
+      "value": 4.3
+    },
+    {
+      "id": 9,
+      "date": "2013-10-27",
+      "index": "T90p",
+      "value": 32.74
+    },
+    {
+      "id": 9,
+      "date": "2013-10-31",
+      "index": "maxDT",
+      "value": 31.9
+    },
+    {
+      "id": 9,
+      "date": "2013-10-31",
+      "index": "minDT",
+      "value": 31.7
+    },
+    {
+      "id": 9,
+      "date": "2013-10-31",
+      "index": "maxNT",
+      "value": 4.6
+    },
+    {
+      "id": 9,
+      "date": "2013-10-31",
+      "index": "minNT",
+      "value": 4.4
+    },
+    {
+      "id": 9,
+      "date": "2013-10-31",
+      "index": "DTR",
+      "value": 27.3
+    },
+    {
+      "id": 9,
+      "date": "2013-10-31",
+      "index": "SU",
+      "value": 4
+    },
+    {
+      "id": 9,
+      "date": "2013-10-31",
+      "index": "TR",
+      "value": 0
+    },
+    {
+      "id": 9,
+      "date": "2013-10-31",
+      "index": "CFD",
+      "value": 0
+    },
+    {
+      "id": 9,
+      "date": "2013-10-31",
+      "index": "WSDI",
+      "value": 1
+    },
+    {
+      "id": 9,
+      "date": "2013-10-31",
+      "index": "CSDI",
+      "value": 2
+    },
+    {
+      "id": 9,
+      "date": "2013-10-31",
+      "index": "T10p",
+      "value": 4.4
+    },
+    {
+      "id": 9,
+      "date": "2013-10-31",
+      "index": "T90p",
+      "value": 31.87
+    },
+    {
+      "id": 9,
+      "date": "2013-11-04",
+      "index": "maxDT",
+      "value": 31.6
+    },
+    {
+      "id": 9,
+      "date": "2013-11-04",
+      "index": "minDT",
+      "value": 31.4
+    },
+    {
+      "id": 9,
+      "date": "2013-11-04",
+      "index": "maxNT",
+      "value": 4.8
+    },
+    {
+      "id": 9,
+      "date": "2013-11-04",
+      "index": "minNT",
+      "value": 4.6
+    },
+    {
+      "id": 9,
+      "date": "2013-11-04",
+      "index": "DTR",
+      "value": 26.8
+    },
+    {
+      "id": 9,
+      "date": "2013-11-04",
+      "index": "SU",
+      "value": 4
+    },
+    {
+      "id": 9,
+      "date": "2013-11-04",
+      "index": "TR",
+      "value": 0
+    },
+    {
+      "id": 9,
+      "date": "2013-11-04",
+      "index": "CFD",
+      "value": 0
+    },
+    {
+      "id": 9,
+      "date": "2013-11-04",
+      "index": "WSDI",
+      "value": 1
+    },
+    {
+      "id": 9,
+      "date": "2013-11-04",
+      "index": "CSDI",
+      "value": 1
+    },
+    {
+      "id": 9,
+      "date": "2013-11-04",
+      "index": "T10p",
+      "value": 4.63
+    },
+    {
+      "id": 9,
+      "date": "2013-11-04",
+      "index": "T90p",
+      "value": 31.57
+    },
+    {
+      "id": 10,
+      "date": "2013-10-27",
+      "index": "maxDT",
+      "value": 28.9
+    },
+    {
+      "id": 10,
+      "date": "2013-10-27",
+      "index": "minDT",
+      "value": 28.3
+    },
+    {
+      "id": 10,
+      "date": "2013-10-27",
+      "index": "maxNT",
+      "value": 2.9
+    },
+    {
+      "id": 10,
+      "date": "2013-10-27",
+      "index": "minNT",
+      "value": 2.7
+    },
+    {
+      "id": 10,
+      "date": "2013-10-27",
+      "index": "DTR",
+      "value": 25.825
+    },
+    {
+      "id": 10,
+      "date": "2013-10-27",
+      "index": "SU",
+      "value": 0
+    },
+    {
+      "id": 10,
+      "date": "2013-10-27",
+      "index": "TR",
+      "value": 0
+    },
+    {
+      "id": 10,
+      "date": "2013-10-27",
+      "index": "CFD",
+      "value": 0
+    },
+    {
+      "id": 10,
+      "date": "2013-10-27",
+      "index": "WSDI",
+      "value": 1
+    },
+    {
+      "id": 10,
+      "date": "2013-10-27",
+      "index": "CSDI",
+      "value": 2
+    },
+    {
+      "id": 10,
+      "date": "2013-10-27",
+      "index": "T10p",
+      "value": 2.7
+    },
+    {
+      "id": 10,
+      "date": "2013-10-27",
+      "index": "T90p",
+      "value": 28.84
+    },
+    {
+      "id": 10,
+      "date": "2013-10-31",
+      "index": "maxDT",
+      "value": 28.2
+    },
+    {
+      "id": 10,
+      "date": "2013-10-31",
+      "index": "minDT",
+      "value": 28.1
+    },
+    {
+      "id": 10,
+      "date": "2013-10-31",
+      "index": "maxNT",
+      "value": 3.5
+    },
+    {
+      "id": 10,
+      "date": "2013-10-31",
+      "index": "minNT",
+      "value": 3
+    },
+    {
+      "id": 10,
+      "date": "2013-10-31",
+      "index": "DTR",
+      "value": 24.9
+    },
+    {
+      "id": 10,
+      "date": "2013-10-31",
+      "index": "SU",
+      "value": 0
+    },
+    {
+      "id": 10,
+      "date": "2013-10-31",
+      "index": "TR",
+      "value": 0
+    },
+    {
+      "id": 10,
+      "date": "2013-10-31",
+      "index": "CFD",
+      "value": 0
+    },
+    {
+      "id": 10,
+      "date": "2013-10-31",
+      "index": "WSDI",
+      "value": 3
+    },
+    {
+      "id": 10,
+      "date": "2013-10-31",
+      "index": "CSDI",
+      "value": 1
+    },
+    {
+      "id": 10,
+      "date": "2013-10-31",
+      "index": "T10p",
+      "value": 3.06
+    },
+    {
+      "id": 10,
+      "date": "2013-10-31",
+      "index": "T90p",
+      "value": 28.2
+    },
+    {
+      "id": 10,
+      "date": "2013-11-04",
+      "index": "maxDT",
+      "value": 28.1
+    },
+    {
+      "id": 10,
+      "date": "2013-11-04",
+      "index": "minDT",
+      "value": 28
+    },
+    {
+      "id": 10,
+      "date": "2013-11-04",
+      "index": "maxNT",
+      "value": 4.2
+    },
+    {
+      "id": 10,
+      "date": "2013-11-04",
+      "index": "minNT",
+      "value": 3.7
+    },
+    {
+      "id": 10,
+      "date": "2013-11-04",
+      "index": "DTR",
+      "value": 24.1
+    },
+    {
+      "id": 10,
+      "date": "2013-11-04",
+      "index": "SU",
+      "value": 0
+    },
+    {
+      "id": 10,
+      "date": "2013-11-04",
+      "index": "TR",
+      "value": 0
+    },
+    {
+      "id": 10,
+      "date": "2013-11-04",
+      "index": "CFD",
+      "value": 0
+    },
+    {
+      "id": 10,
+      "date": "2013-11-04",
+      "index": "WSDI",
+      "value": 2
+    },
+    {
+      "id": 10,
+      "date": "2013-11-04",
+      "index": "CSDI",
+      "value": 1
+    },
+    {
+      "id": 10,
+      "date": "2013-11-04",
+      "index": "T10p",
+      "value": 3.76
+    },
+    {
+      "id": 10,
+      "date": "2013-11-04",
+      "index": "T90p",
+      "value": 28.1
+    }
+  ],
+  "ex_latefrost_array": [
+    {
+      "id": 1,
+      "date": "2013-10-27",
+      "gdd": 25.8,
+      "event": "warming",
+      "duration": 15
+    },
+    {
+      "id": 2,
+      "date": "2013-10-27",
+      "gdd": 36.05,
+      "event": "warming",
+      "duration": 15
+    },
+    {
+      "id": 3,
+      "date": "2013-10-27",
+      "gdd": 15.35,
+      "event": "warming",
+      "duration": 15
+    },
+    {
+      "id": 4,
+      "date": "2013-10-27",
+      "gdd": 0,
+      "event": "latent",
+      "duration": 15
+    },
+    {
+      "id": 5,
+      "date": "2013-10-27",
+      "gdd": 17.2,
+      "event": "warming",
+      "duration": 15
+    },
+    {
+      "id": 6,
+      "date": "2013-10-27",
+      "gdd": 0,
+      "event": "latent",
+      "duration": 15
+    },
+    {
+      "id": 7,
+      "date": "2013-10-27",
+      "gdd": 17.2,
+      "event": "warming",
+      "duration": 15
+    },
+    {
+      "id": 8,
+      "date": "2013-10-27",
+      "gdd": 9.40000000000001,
+      "event": "warming",
+      "duration": 15
+    },
+    {
+      "id": 9,
+      "date": "2013-10-27",
+      "gdd": 13.3,
+      "event": "warming",
+      "duration": 15
+    },
+    {
+      "id": 10,
+      "date": "2013-10-27",
+      "gdd": 0,
+      "event": "latent",
+      "duration": 15
+    }
+  ],
+  "ex_ts_matrix": [
+    {
+      "id": 1,
+      "date": "2013-10-27",
+      "value": 0
+    },
+    {
+      "id": 1,
+      "date": "2013-10-28",
+      "value": 0
+    },
+    {
+      "id": 1,
+      "date": "2013-10-29",
+      "value": 0
+    },
+    {
+      "id": 1,
+      "date": "2013-10-30",
+      "value": 0
+    },
+    {
+      "id": 1,
+      "date": "2013-10-31",
+      "value": 0
+    },
+    {
+      "id": 2,
+      "date": "2013-10-27",
+      "value": 0
+    },
+    {
+      "id": 2,
+      "date": "2013-10-28",
+      "value": 0
+    },
+    {
+      "id": 2,
+      "date": "2013-10-29",
+      "value": 0
+    },
+    {
+      "id": 2,
+      "date": "2013-10-30",
+      "value": 0
+    },
+    {
+      "id": 2,
+      "date": "2013-10-31",
+      "value": 0
+    },
+    {
+      "id": 3,
+      "date": "2013-10-27",
+      "value": 0
+    },
+    {
+      "id": 3,
+      "date": "2013-10-28",
+      "value": 0
+    },
+    {
+      "id": 3,
+      "date": "2013-10-29",
+      "value": 0
+    },
+    {
+      "id": 3,
+      "date": "2013-10-30",
+      "value": 0
+    },
+    {
+      "id": 3,
+      "date": "2013-10-31",
+      "value": 0
+    },
+    {
+      "id": 4,
+      "date": "2013-10-27",
+      "value": 0
+    },
+    {
+      "id": 4,
+      "date": "2013-10-28",
+      "value": 0
+    },
+    {
+      "id": 4,
+      "date": "2013-10-29",
+      "value": 0
+    },
+    {
+      "id": 4,
+      "date": "2013-10-30",
+      "value": 0
+    },
+    {
+      "id": 4,
+      "date": "2013-10-31",
+      "value": 0
+    },
+    {
+      "id": 5,
+      "date": "2013-10-27",
+      "value": 0
+    },
+    {
+      "id": 5,
+      "date": "2013-10-28",
+      "value": 0
+    },
+    {
+      "id": 5,
+      "date": "2013-10-29",
+      "value": 0
+    },
+    {
+      "id": 5,
+      "date": "2013-10-30",
+      "value": 0
+    },
+    {
+      "id": 5,
+      "date": "2013-10-31",
+      "value": 0
+    },
+    {
+      "id": 6,
+      "date": "2013-10-27",
+      "value": 0
+    },
+    {
+      "id": 6,
+      "date": "2013-10-28",
+      "value": 0
+    },
+    {
+      "id": 6,
+      "date": "2013-10-29",
+      "value": 0
+    },
+    {
+      "id": 6,
+      "date": "2013-10-30",
+      "value": 0
+    },
+    {
+      "id": 6,
+      "date": "2013-10-31",
+      "value": 0
+    },
+    {
+      "id": 7,
+      "date": "2013-10-27",
+      "value": 0
+    },
+    {
+      "id": 7,
+      "date": "2013-10-28",
+      "value": 0
+    },
+    {
+      "id": 7,
+      "date": "2013-10-29",
+      "value": 0
+    },
+    {
+      "id": 7,
+      "date": "2013-10-30",
+      "value": 0
+    },
+    {
+      "id": 7,
+      "date": "2013-10-31",
+      "value": 0
+    },
+    {
+      "id": 8,
+      "date": "2013-10-27",
+      "value": 0
+    },
+    {
+      "id": 8,
+      "date": "2013-10-28",
+      "value": 0
+    },
+    {
+      "id": 8,
+      "date": "2013-10-29",
+      "value": 0
+    },
+    {
+      "id": 8,
+      "date": "2013-10-30",
+      "value": 0
+    },
+    {
+      "id": 8,
+      "date": "2013-10-31",
+      "value": 0
+    },
+    {
+      "id": 9,
+      "date": "2013-10-27",
+      "value": 0
+    },
+    {
+      "id": 9,
+      "date": "2013-10-28",
+      "value": 0
+    },
+    {
+      "id": 9,
+      "date": "2013-10-29",
+      "value": 0
+    },
+    {
+      "id": 9,
+      "date": "2013-10-30",
+      "value": 0
+    },
+    {
+      "id": 9,
+      "date": "2013-10-31",
+      "value": 0
+    },
+    {
+      "id": 10,
+      "date": "2013-10-27",
+      "value": 0
+    },
+    {
+      "id": 10,
+      "date": "2013-10-28",
+      "value": 0
+    },
+    {
+      "id": 10,
+      "date": "2013-10-29",
+      "value": 0
+    },
+    {
+      "id": 10,
+      "date": "2013-10-30",
+      "value": 0
+    },
+    {
+      "id": 10,
+      "date": "2013-10-31",
+      "value": 0
+    }
+  ],
+  "ex_cumrain": [0, 0, 1, 2, 3, 4, 5, 6, 6, 6, 6, 6, 6, 6, 6, 6, 7, 7],
+  "ex_cumrain2": [1, 1, 1, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3],
+  "ex_cumdrought": [1, 2, 3, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5],
+  "commonbean_temp": [
+    {
+      "maxDT": 28.2844498321522,
+      "minDT": 25.79,
+      "maxNT": 15.8345057814249,
+      "minNT": 15.312797463633,
+      "DTR": 11.0845178830453,
+      "SU": 0,
+      "TR": 0,
+      "CFD": 0,
+      "WSDI": 5,
+      "CSDI": 5,
+      "T10p": 15.3407720999627,
+      "T90p": 28.0516337187617
+    },
+    {
+      "maxDT": 32.923696381947,
+      "minDT": 30.0936329727714,
+      "maxNT": 19.205076464006,
+      "minNT": 18.8108355091384,
+      "DTR": 12.1499306229019,
+      "SU": 45,
+      "TR": 0,
+      "CFD": 0,
+      "WSDI": 5,
+      "CSDI": 5,
+      "T10p": 18.8279559865722,
+      "T90p": 32.4187057068258
+    },
+    {
+      "maxDT": 28.7023685192092,
+      "minDT": 25.6032413278628,
+      "maxNT": 16.3423908989184,
+      "minNT": 15.696311077956,
+      "DTR": 10.9234817854034,
+      "SU": 0,
+      "TR": 0,
+      "CFD": 0,
+      "WSDI": 5,
+      "CSDI": 5,
+      "T10p": 15.7223737411414,
+      "T90p": 28.4130585602387
+    },
+    {
+      "maxDT": 28.5320216337188,
+      "minDT": 26.0345057814249,
+      "maxNT": 16.3846437896307,
+      "minNT": 15.794908616188,
+      "DTR": 11.0490271457582,
+      "SU": 0,
+      "TR": 0,
+      "CFD": 0,
+      "WSDI": 5,
+      "CSDI": 5,
+      "T10p": 15.8305386049982,
+      "T90p": 28.2572808653487
+    },
+    {
+      "maxDT": 28.5772137262216,
+      "minDT": 26.9334539350989,
+      "maxNT": 16.6079112271541,
+      "minNT": 15.915609847072,
+      "DTR": 11.3405366985785,
+      "SU": 0,
+      "TR": 0,
+      "CFD": 0,
+      "WSDI": 5,
+      "CSDI": 5,
+      "T10p": 15.9639500186498,
+      "T90p": 28.3002648265572
+    },
+    {
+      "maxDT": 28.6478366281239,
+      "minDT": 26.1199067512122,
+      "maxNT": 16.3490824319284,
+      "minNT": 15.794908616188,
+      "DTR": 11.1654100045588,
+      "SU": 0,
+      "TR": 0,
+      "CFD": 0,
+      "WSDI": 5,
+      "CSDI": 5,
+      "T10p": 15.8305386049982,
+      "T90p": 28.3930436404326
+    },
+    {
+      "maxDT": 27.9237709809773,
+      "minDT": 26.3314621409922,
+      "maxNT": 16.1462625885864,
+      "minNT": 15.716311077956,
+      "DTR": 11.0627634796303,
+      "SU": 0,
+      "TR": 0,
+      "CFD": 0,
+      "WSDI": 5,
+      "CSDI": 5,
+      "T10p": 15.7423737411414,
+      "T90p": 27.7022118612458
+    },
+    {
+      "maxDT": 27.3251436031332,
+      "minDT": 25.3606602014174,
+      "maxNT": 16.0141029466617,
+      "minNT": 15.411402461768,
+      "DTR": 10.5261870777902,
+      "SU": 0,
+      "TR": 0,
+      "CFD": 0,
+      "WSDI": 5,
+      "CSDI": 5,
+      "T10p": 15.4285229392018,
+      "T90p": 27.1344311823947
+    },
+    {
+      "maxDT": 27.9334091756808,
+      "minDT": 26.5329541215965,
+      "maxNT": 16.1444498321522,
+      "minNT": 15.532103692652,
+      "DTR": 11.3776506278752,
+      "SU": 0,
+      "TR": 0,
+      "CFD": 0,
+      "WSDI": 5,
+      "CSDI": 5,
+      "T10p": 15.5577844088027,
+      "T90p": 27.7229280119359
+    },
+    {
+      "maxDT": 28.1131182394629,
+      "minDT": 25.4545057814249,
+      "maxNT": 16.3639425587468,
+      "minNT": 15.874207385304,
+      "DTR": 10.4693029135066,
+      "SU": 0,
+      "TR": 0,
+      "CFD": 0,
+      "WSDI": 5,
+      "CSDI": 5,
+      "T10p": 15.9132152182022,
+      "T90p": 27.7715889593435
+    },
+    {
+      "maxDT": 30.4416747482283,
+      "minDT": 27.2798619917941,
+      "maxNT": 16.5040917568072,
+      "minNT": 15.971402461768,
+      "DTR": 12.28561863318,
+      "SU": 6,
+      "TR": 0,
+      "CFD": 0,
+      "WSDI": 5,
+      "CSDI": 5,
+      "T10p": 15.9885229392018,
+      "T90p": 30.1245095113764
+    },
+    {
+      "maxDT": 28.6541029466617,
+      "minDT": 26.6756322267811,
+      "maxNT": 16.5493211488251,
+      "minNT": 16.11350615442,
+      "DTR": 11.205456504621,
+      "SU": 0,
+      "TR": 0,
+      "CFD": 0,
+      "WSDI": 5,
+      "CSDI": 5,
+      "T10p": 16.1379179410668,
+      "T90p": 28.444405072734
+    },
+    {
+      "maxDT": 31.7768183513614,
+      "minDT": 28.9753562103693,
+      "maxNT": 16.0911264453562,
+      "minNT": 15.731402461768,
+      "DTR": 14.1739135480127,
+      "SU": 22,
+      "TR": 0,
+      "CFD": 0,
+      "WSDI": 5,
+      "CSDI": 5,
+      "T10p": 15.7485229392018,
+      "T90p": 31.3544311823946
+    },
+    {
+      "maxDT": 30.7953599403208,
+      "minDT": 27.3473107049609,
+      "maxNT": 16.5040917568072,
+      "minNT": 15.9711040656472,
+      "DTR": 12.7032281487007,
+      "SU": 11,
+      "TR": 0,
+      "CFD": 0,
+      "WSDI": 5,
+      "CSDI": 3,
+      "T10p": 15.9810093248788,
+      "T90p": 30.4779298769116
+    },
+    {
+      "maxDT": 30.5020999627005,
+      "minDT": 27.2969563595673,
+      "maxNT": 16.5040917568072,
+      "minNT": 15.971402461768,
+      "DTR": 12.3661366820009,
+      "SU": 7,
+      "TR": 0,
+      "CFD": 0,
+      "WSDI": 5,
+      "CSDI": 5,
+      "T10p": 15.9885229392018,
+      "T90p": 30.2302133532264
+    },
+    {
+      "maxDT": 30.9099291309213,
+      "minDT": 27.5969563595674,
+      "maxNT": 16.3290152928012,
+      "minNT": 15.7528049235361,
+      "DTR": 12.9285818724356,
+      "SU": 10,
+      "TR": 0,
+      "CFD": 0,
+      "WSDI": 5,
+      "CSDI": 5,
+      "T10p": 15.7715121223425,
+      "T90p": 30.6494546810892
+    },
+    {
+      "maxDT": 28.0629541215964,
+      "minDT": 26.2155650876539,
+      "maxNT": 16.8463483774711,
+      "minNT": 15.6790824319284,
+      "DTR": 10.8008368353433,
+      "SU": 0,
+      "TR": 0,
+      "CFD": 0,
+      "WSDI": 5,
+      "CSDI": 5,
+      "T10p": 15.7138470719881,
+      "T90p": 27.7416933979858
+    },
+    {
+      "maxDT": 30.3812495337561,
+      "minDT": 27.257202536367,
+      "maxNT": 16.5040917568072,
+      "minNT": 15.971402461768,
+      "DTR": 12.2055481785403,
+      "SU": 5,
+      "TR": 0,
+      "CFD": 0,
+      "WSDI": 5,
+      "CSDI": 5,
+      "T10p": 15.9885229392018,
+      "T90p": 29.9734464751958
+    },
+    {
+      "maxDT": 30.6782991421112,
+      "minDT": 27.40772845953,
+      "maxNT": 16.4054755688176,
+      "minNT": 15.7528049235361,
+      "DTR": 12.5802833105392,
+      "SU": 6,
+      "TR": 0,
+      "CFD": 0,
+      "WSDI": 5,
+      "CSDI": 5,
+      "T10p": 15.7715121223425,
+      "T90p": 30.118254382693
+    },
+    {
+      "maxDT": 30.3812495337561,
+      "minDT": 27.257202536367,
+      "maxNT": 16.5040917568072,
+      "minNT": 15.971402461768,
+      "DTR": 12.2055481785403,
+      "SU": 5,
+      "TR": 0,
+      "CFD": 0,
+      "WSDI": 5,
+      "CSDI": 5,
+      "T10p": 15.9885229392018,
+      "T90p": 29.9734464751958
+    }
+  ],
+  "commonbean_gdd": [
+    {
+      "gdd": 27
+    },
+    {
+      "gdd": 20
+    },
+    {
+      "gdd": 27
+    },
+    {
+      "gdd": 26
+    },
+    {
+      "gdd": 25
+    },
+    {
+      "gdd": 26
+    },
+    {
+      "gdd": 26
+    },
+    {
+      "gdd": 28
+    },
+    {
+      "gdd": 26
+    },
+    {
+      "gdd": 27
+    },
+    {
+      "gdd": 25
+    },
+    {
+      "gdd": 25
+    },
+    {
+      "gdd": 23
+    },
+    {
+      "gdd": 24
+    },
+    {
+      "gdd": 25
+    },
+    {
+      "gdd": 24
+    },
+    {
+      "gdd": 26
+    },
+    {
+      "gdd": 25
+    },
+    {
+      "gdd": 25
+    },
+    {
+      "gdd": 25
+    }
+  ]
+}
