@@ -114,3 +114,14 @@ def test_series_with_no_data_give_na():
     r = crop_sensitive([np.nan, np.nan], [np.nan, np.nan])
     assert np.isnan(r["hse_31"].iloc[0])
     assert np.isnan(r["hse_ms_31"].iloc[0])
+
+
+def test_gdd_equation_a_equals_the_default():
+    # documented in climatrends: every equation sets negative daily values
+    # to 0, so "default" and "a" give the same values
+    from pyclimatrends.datasets import innlandet
+    i = innlandet()
+    for ra in ("daily", "acc"):
+        a = GDD(i["tmax"], i["tmin"], tbase=2, equation="a", return_as=ra)
+        d = GDD(i["tmax"], i["tmin"], tbase=2, return_as=ra)
+        assert a.equals(d)

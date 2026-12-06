@@ -55,7 +55,7 @@ rain = from_environment_data("rain.parquet")
 rainfall(rain, day_one=planting_dates, span=45)
 ```
 
-The vignette in [docs/overview.md](docs/overview.md) runs every example of the R Overview vignette and shows how to build climate covariates for each plot of a tricot trial. [docs/r-to-python.md](docs/r-to-python.md) lists each R function with its Python counterpart.
+The vignette in [docs/overview.md](docs/overview.md) runs every example of the R Overview vignette and shows how to build climate covariates for each plot of a tricot trial. [docs/r-to-python.md](docs/r-to-python.md) lists each R function with its Python counterpart. [docs/compatibility.md](docs/compatibility.md) gives the status of each function against R: verified, deliberately different or not ported.
 
 ## What is ported
 
