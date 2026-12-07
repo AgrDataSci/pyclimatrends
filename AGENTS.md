@@ -18,7 +18,9 @@ agents that cannot run R can compute climate covariates in Python.
   `tests/fixtures/r_reference.json`. Never edit the JSON by hand.
 - Tests mirror `tests/testthat` of the R package, one Python file per R
   file. Keep the test names close to the R ones.
-- The code is MIT, as the R package.
+- The code is MIT, as the R package. The copyright line names the
+  International Plant Genetic Resources Institute (IPGRI) and Kauê de
+  Sousa. Keep it in LICENSE and the README.
 - pyclimatrends does not fetch data. Daily weather for points comes from
   environment-data (https://github.com/AgrDataSci/environment-data), the
   environment layer of maniva, read with `from_environment_data()`. Do not
