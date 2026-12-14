@@ -1,6 +1,7 @@
 # pyclimatrends
 
 <!-- badges: start -->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25200125.svg)](https://doi.org/10.5281/zenodo.25200125)
 [![tests](https://github.com/AgrDataSci/pyclimatrends/actions/workflows/tests.yml/badge.svg)](https://github.com/AgrDataSci/pyclimatrends/actions/workflows/tests.yml)
 [![Project Status: WIP](https://www.repostatus.org/badges/latest/wip.svg)](https://www.repostatus.org/#wip)
 [![Lifecycle: experimental](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](https://lifecycle.r-lib.org/articles/stages.html#experimental)
@@ -18,6 +19,10 @@ climatrends is the work of **Kauê de Sousa, Jacob van Etten, Magne Neby and Sve
 > de Sousa, K., van Etten, J., Neby, M. and Solberg, S. Ø. (2023). Climate variability indices for ecological and crop models in R: the climatrends package. *Journal of Open Source Software*, 8(85), 4405. <https://doi.org/10.21105/joss.04405>
 
 pyclimatrends is part of the analysis layer of [maniva](https://github.com/AgrDataSci/maniva), an open commons for agricultural research. It computes the climate covariates of tricot trials in Python, for people and AI agents that cannot run R.
+
+Cite this port as
+
+> de Sousa, K. (2026). pyclimatrends. Climate variability indices for ecological and crop models in Python. Version 1.3.0.0. Zenodo. <https://doi.org/10.5281/zenodo.25200125>
 
 ## Install
 
